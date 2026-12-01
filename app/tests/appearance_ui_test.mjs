@@ -210,7 +210,7 @@ assert.match(css, /\.top-appearance:has\(select:focus-visible\)/, 'mobile icon t
 for (const [entry, markup] of [['library', html], ['setup', setup], ['manage', setup]]) {
   assert(markup.indexOf('/ui/appearance.js') >= 0, entry + ' loads appearance');
   assert(markup.indexOf('/ui/appearance.js') < markup.indexOf('/ui/app.css'), entry + ' resolves before CSS');
-  assert.match(markup, /<select data-appearance[^>]*><optgroup label="Appearance"><option value="system">System<\/option><option value="light">Light<\/option><option value="dark">Dark<\/option><\/optgroup><\/select>/, entry + ' wraps options in Appearance optgroup');
+  assert.match(markup, /<select data-appearance[^>]*><optgroup label="Appearance"><option value="system"[^>]*>System<\/option><option value="light"[^>]*>Light<\/option><option value="dark"[^>]*>Dark<\/option><\/optgroup><\/select>/, entry + ' wraps options in Appearance optgroup');
   for (const [saved, systemDark, expected] of [[null, true, 'dark'], [null, false, 'light'], ['light', true, 'light'], ['dark', false, 'dark']]) {
     assert.equal(run(saved, systemDark).firstPaint.theme, expected, entry + ' applies saved/system choice');
   }
