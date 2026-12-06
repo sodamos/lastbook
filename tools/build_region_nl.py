@@ -886,6 +886,12 @@ def ferry_terminals(gpkg):
 OVERPASS = ['https://overpass-api.de/api/interpreter', 'https://overpass.private.coffee/api/interpreter',
             'https://maps.mail.ru/osm/tools/overpass/api/interpreter']
 OVERPASS_ROUNDS = 3
+# An instance can keep answering from a copy of OpenStreetMap that stopped updating: on 28 November 2026 one answered
+# for Utrecht with data of 28 July. Each answer says how recent its data is (osm3s.timestamp_osm_base); an answer older
+# than this many days at the moment of asking is refused and the next instance asked. A healthy instance is minutes
+# behind. --max-age sets another limit on purpose, and the receipt records the limit used.
+OVERPASS_MAX_AGE = 2.0
+OVERPASS_MAX_AGE_DEFAULT = OVERPASS_MAX_AGE
 AED_QUERY = ('[out:json][timeout:180];'
              'area["ISO3166-2"="{region}"]["boundary"="administrative"]->.province;'
              'nwr["emergency"="defibrillator"](area.province);out center tags;')
@@ -918,6 +924,23 @@ def aed_points(answer):
     return points, private
 
 
+def utc_now():
+    """Seconds since the epoch; one place for the tests to set the clock."""
+    return time.time()
+
+
+def overpass_age_days(answer):
+    """How many days old the answer's OpenStreetMap data were when it was received, or None if it does not say."""
+    stamp = (answer.get('osm3s') or {}).get('timestamp_osm_base')
+    if not stamp:
+        return None
+    try:
+        then = datetime.datetime.fromisoformat(stamp.replace('Z', '+00:00')).timestamp()
+    except ValueError:
+        return None
+    return (utc_now() - then) / 86400
+
+
 def fetch_aeds(force=False):
     """This province's AEDs, saved to source/aeds.json; a list younger than OSM_MAX_AGE days is used again unless force
     (--refresh). Returns what was saved."""
@@ -930,8 +953,9 @@ def fetch_aeds(force=False):
     query = AED_QUERY.format(region=REGION)
     log('AEDs (OpenStreetMap, Overpass API)', REGION)
     body = urllib.parse.urlencode({'data': query}).encode('utf-8')
-    answer, served_by, failures = None, None, []
+    answer, served_by, failures, refused = None, None, [], []
     for round_ in range(OVERPASS_ROUNDS):
+        stale_this_round = 0
         if round_:
             log('every Overpass instance busy or unreachable; trying them again in', 60 * round_, 's')
             time.sleep(60 * round_)
@@ -941,6 +965,16 @@ def fetch_aeds(force=False):
                 with urllib.request.urlopen(request, timeout=200) as response:   # the query's own limit is 180 s
                     raw = response.read()
                 answer = json.loads(raw.decode('utf-8'))
+                age = overpass_age_days(answer)
+                if age is not None and age > OVERPASS_MAX_AGE:
+                    host = urllib.parse.urlsplit(url).hostname
+                    stamp = answer['osm3s']['timestamp_osm_base']
+                    refused.append({'url': url, 'osm_as_of': stamp, 'days_old': round(age, 1)})
+                    failures.append(f'{host}: data of {stamp}, {age:.1f} days old')
+                    log('Overpass', host, f'answered with data of {stamp} ({age:.1f} days old, more than '
+                        f'{OVERPASS_MAX_AGE:g}): not used, asking the next instance')
+                    answer, stale_this_round = None, stale_this_round + 1
+                    continue
                 served_by = url
                 break
             # OSError covers a refused or dropped connection and, on Python 3.9, socket.timeout (a busy instance that
@@ -951,6 +985,10 @@ def fetch_aeds(force=False):
                 log('Overpass', host, 'busy or unreachable:', error)
         if answer is not None:
             break
+        if stale_this_round == len(OVERPASS):     # every instance answered, all from old data: waiting won't help
+            raise SystemExit(f'{REGION}: every Overpass instance answered with data older than {OVERPASS_MAX_AGE:g} days '
+                             f'({"; ".join(failures[-len(OVERPASS):])}). Nothing saved; the list already there is kept. '
+                             f'Try aed --province {CODE} later, or accept older data on purpose with --max-age DAYS.')
     if answer is None:
         raise SystemExit(f'{REGION}: no Overpass instance answered ({"; ".join(failures[-len(OVERPASS):])}); '
                          f'run aed --province {CODE} later')
@@ -967,6 +1005,9 @@ def fetch_aeds(force=False):
              'licence': AED_LICENCE, 'attribution': '© OpenStreetMap contributors',
              'answer': {'file': 'source/aeds-answer.json', 'bytes': len(raw), 'sha256': sha256_bytes(raw),
                         'elements': len(answer.get('elements') or [])},
+             'max_age_days': OVERPASS_MAX_AGE,
+             **({'max_age_set_by_hand': True} if OVERPASS_MAX_AGE != OVERPASS_MAX_AGE_DEFAULT else {}),
+             **({'refused_as_stale': refused} if refused else {}),
              'not_public_left_out': private, 'points': [list(p) for p in points]}
     path.write_text(json.dumps(saved, ensure_ascii=False), encoding='utf-8')
     log('AEDs in', NAME, len(points), f'({private} marked private, left out)')
@@ -977,6 +1018,7 @@ def aed_source(saved):
     """What build.json records about the AED list: where and when it was asked, the query, the raw answer as kept
     (source/aeds-answer.json: size, SHA-256, elements), and the size and SHA-256 of the list read from it."""
     info = {k: saved.get(k) for k in ('url', 'query', 'osm_as_of', 'fetched', 'licence', 'attribution', 'not_public_left_out')}
+    info.update({k: saved[k] for k in ('max_age_days', 'max_age_set_by_hand', 'refused_as_stale') if k in saved})
     info['points'] = len(saved.get('points') or [])
     info['answer'] = saved.get('answer') or 'not kept: fetched before answers were saved (aed --refresh keeps it)'
     path = SOURCE / 'aeds.json'
@@ -1791,12 +1833,20 @@ def main():
     parser.add_argument('--province', required=True, help='two-letter code (' + ', '.join(PROVINCES) + ') or all')
     parser.add_argument('--refresh', action='store_true', help='fetch, aed, seh: download the OpenStreetMap extract, the AEDs and the SEH list even if recent; receipts: ask for the boundaries and Geofabrik\'s outline again')
     parser.add_argument('--overpass', help='fetch, aed: the Overpass instance to ask first (its .../api/interpreter URL)')
+    parser.add_argument('--max-age', type=float, metavar='DAYS',
+                        help=f'fetch, aed: accept Overpass data up to this many days old (default {OVERPASS_MAX_AGE_DEFAULT:g}); '
+                             'an older answer is refused and the next instance asked')
     args = parser.parse_args()
     if args.step == 'merge':      # the provinces already built, as one map of the whole country
         merge(None if args.province.lower() == 'all' else [c.strip().upper().removeprefix('NL-') for c in args.province.split(',')])
         return
     global REFRESH
     REFRESH = args.refresh
+    if args.max_age is not None:
+        if args.max_age <= 0:
+            parser.error('--max-age must be more than 0 days')
+        global OVERPASS_MAX_AGE
+        OVERPASS_MAX_AGE = args.max_age
     if args.overpass:
         OVERPASS[:] = [args.overpass] + [u for u in OVERPASS if u != args.overpass]
     codes = list(PROVINCES) if args.province.lower() == 'all' else [args.province]

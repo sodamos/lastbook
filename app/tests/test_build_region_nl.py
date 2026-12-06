@@ -5,6 +5,7 @@ No network: the BAG and boundary services are stand-ins that answer as PDOK does
 small GeoPackage written here, so whole builds and their checks run on made-up provinces: Zuid-Holland around Delft,
 and Fryslân with Leeuwarden and the four Frisian Wadden islands."""
 import gzip
+import datetime
 import hashlib
 import json
 import sqlite3
@@ -781,6 +782,13 @@ class AEDs(unittest.TestCase):
         patcher = mock.patch.multiple(nl, BASE=self.base, SOURCE=self.base / 'source', DATA=self.base / 'data')
         patcher.start()
         self.addCleanup(patcher.stop)
+        # The clock five minutes after ANSWER's data, so its age is the same whenever the tests run.
+        patcher = mock.patch.object(nl, 'utc_now', lambda: self.NOW)
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
+    NOW = datetime.datetime(2026, 11, 26, 18, 0, tzinfo=datetime.timezone.utc).timestamp()
+    STALE = {'osm3s': {'timestamp_osm_base': '2026-07-28T02:16:18Z'}, 'elements': ANSWER['elements']}
 
     def overpass(self, *answers):
         """A stand-in for urlopen: each call takes the next answer, an exception is raised."""
@@ -873,6 +881,51 @@ class AEDs(unittest.TestCase):
         self.assertEqual(len(calls), nl.OVERPASS_ROUNDS * len(nl.OVERPASS))
         self.assertIn('aed --province FR later', str(stopped.exception))
         self.assertFalse((self.base / 'source' / 'aeds.json').exists())
+
+    def test_an_answer_from_old_data_hands_over_to_the_next(self):
+        """As on 28 November 2026: one instance answered for Utrecht with data of 28 July."""
+        urlopen, calls = self.overpass(self.STALE, self.ANSWER)
+        with mock.patch.object(nl.urllib.request, 'urlopen', urlopen), mock.patch.object(nl.time, 'sleep') as slept:
+            saved = nl.fetch_aeds()
+        self.assertEqual([url for url, _ in calls], nl.OVERPASS[:2])
+        slept.assert_not_called()
+        self.assertEqual(saved['url'], nl.OVERPASS[1])
+        self.assertEqual(saved['osm_as_of'], '2026-11-26T17:55:00Z')
+        self.assertEqual(saved['max_age_days'], nl.OVERPASS_MAX_AGE_DEFAULT)
+        self.assertNotIn('max_age_set_by_hand', saved)
+        self.assertEqual(saved['refused_as_stale'], [{'url': nl.OVERPASS[0], 'osm_as_of': '2026-07-28T02:16:18Z',
+                                                      'days_old': 121.7}])
+        self.assertEqual(nl.aed_source(saved)['refused_as_stale'], saved['refused_as_stale'])
+
+    def test_a_day_behind_is_still_fresh(self):
+        day_old = {'osm3s': {'timestamp_osm_base': '2026-11-25T18:00:00Z'}, 'elements': self.ANSWER['elements']}
+        urlopen, calls = self.overpass(day_old)
+        with mock.patch.object(nl.urllib.request, 'urlopen', urlopen):
+            saved = nl.fetch_aeds()
+        self.assertEqual(len(calls), 1)
+        self.assertNotIn('refused_as_stale', saved)
+
+    def test_all_answers_from_old_data_save_nothing_and_keep_the_list(self):
+        (self.base / 'source').mkdir(parents=True)
+        (self.base / 'source' / 'aeds.json').write_text('{"points": []}', encoding='utf-8')
+        urlopen, calls = self.overpass(*[self.STALE] * len(nl.OVERPASS))
+        with mock.patch.object(nl.urllib.request, 'urlopen', urlopen), mock.patch.object(nl.time, 'sleep') as slept, \
+                self.assertRaises(SystemExit) as stopped:
+            nl.fetch_aeds(force=True)
+        self.assertEqual(len(calls), len(nl.OVERPASS))         # one round: waiting does not make old data new
+        slept.assert_not_called()
+        self.assertIn('--max-age', str(stopped.exception))
+        self.assertEqual((self.base / 'source' / 'aeds.json').read_text(encoding='utf-8'), '{"points": []}')
+        self.assertFalse((self.base / 'source' / 'aeds-answer.json').exists())
+
+    def test_max_age_accepts_older_data_on_purpose_and_says_so(self):
+        urlopen, calls = self.overpass(self.STALE)
+        with mock.patch.object(nl.urllib.request, 'urlopen', urlopen), mock.patch.object(nl, 'OVERPASS_MAX_AGE', 200.0):
+            saved = nl.fetch_aeds()
+        self.assertEqual(len(calls), 1)
+        self.assertEqual(saved['osm_as_of'], '2026-07-28T02:16:18Z')
+        self.assertEqual(saved['max_age_days'], 200.0)
+        self.assertTrue(saved['max_age_set_by_hand'])
 
     def test_no_aeds_at_all_means_the_boundary_was_not_found(self):
         urlopen, _ = self.overpass({'osm3s': {}, 'elements': []})

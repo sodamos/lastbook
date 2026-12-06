@@ -152,6 +152,13 @@ how many rows it had and its SHA-256, and `build.json` points to it:
 | AEDs | `source/aeds-answer.json` (the Overpass answer) and `source/aeds.json` (the list read from it) | instance, query, OSM data date, elements, points, size and SHA-256 of both |
 | RIVM emergency departments | `NL-shared/seh.zip` and `seh.xlsx` | URL, title, locations, size and SHA-256 of both |
 
+An Overpass instance can go on answering from a copy of OpenStreetMap that stopped updating: on 28 November 2026 one
+answered for Utrecht with data of 28 July. The answer says how recent its data is (`osm3s.timestamp_osm_base`), so
+`aed` refuses an answer more than 2 days old at the moment of asking and asks the next instance. When every instance
+answers from old data it stops, keeps the list it had and says so; `--max-age DAYS` accepts older data on purpose. The
+receipt records the limit used (`max_age_days`, and `max_age_set_by_hand` when it was not the default) and any answer
+refused (`refused_as_stale`: instance, data date, age in days).
+
 A cell fetched before receipts were kept gets one without a served time. For a map already built:
 
 ```sh

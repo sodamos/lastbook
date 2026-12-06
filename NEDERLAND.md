@@ -67,6 +67,11 @@ python3 tools/build_region_nl.py merge --province all
 
 Bonnetjes, zodat iemand anders je bouw kan narekenen: elk opgehaald bestand en elk antwoord van PDOK en Overpass wordt
 bewaard met wat er gevraagd is, wanneer, hoeveel rijen en een SHA-256 (uitleg en tabel in [docs/MAP-NL.md](docs/MAP-NL.md)).
+Een Overpass-server kan blijven antwoorden uit een kopie van OpenStreetMap die niet meer bijgewerkt wordt (op 28 november
+2026 gaf er een voor Utrecht gegevens van 28 juli). Daarom weigert `aed` een antwoord waarvan de gegevens meer dan 2 dagen
+oud zijn, en vraagt dan de volgende server. Zijn alle servers verouderd, dan stopt hij en houdt hij de lijst die er al
+was. Bewust ouder accepteren kan met `--max-age DAGEN`; het bonnetje legt dat vast.
+
 Voor kaarten die al gebouwd zijn:
 
 ```sh
