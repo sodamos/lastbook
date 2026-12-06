@@ -1,0 +1,188 @@
+{
+ "region": "NL-GE",
+ "province": "Gelderland",
+ "built": "2026-11-26T13:32:50",
+ "bbox": [
+  4.9839,
+  51.7236,
+  6.8428,
+  52.532
+ ],
+ "sources": {
+  "fetched": "2026-11-26T07:19:15+00:00",
+  "files": {
+   "osm.gpkg.zip": {
+    "url": "https://download.geofabrik.de/europe/netherlands/gelderland-latest-free.gpkg.zip",
+    "name": "gelderland-latest-free.gpkg.zip",
+    "data_as_of": "2026-11-24T21:21:23Z",
+    "licence": "Open Database License 1.0 (ODbL)",
+    "attribution": "© OpenStreetMap contributors",
+    "bytes": 326350300,
+    "sha256": "c1a2255066906014add5b72005d2a8b418dd839b540c89f3c623505c5e7e51aa",
+    "cut": {
+     "by": "Geofabrik's own outline of the province (its extract)",
+     "extract": "gelderland-latest-free.gpkg.zip",
+     "outline": {
+      "url": "https://download.geofabrik.de/europe/netherlands/gelderland.poly",
+      "file": "source/osm.poly",
+      "bytes": 12787,
+      "sha256": "01a8c338d2089113daac3f94176b3897a9afe9bdfd4276da44d9e81d9aa451aa",
+      "last_modified": "Sat, 28 Nov 2026 02:24:07 GMT",
+      "fetched": "2026-11-28T16:52:32+00:00"
+     },
+     "places_labelled_by": "the official outlines, Kadaster BRK Bestuurlijke Gebieden provinciegebied (CC BY 4.0, served 2026-11-28T16:52:14Z)",
+     "outside_label": "outside the Dutch provinces",
+     "help_points": "kept as the extract has them: a help point across the border is still one"
+    }
+   },
+   "bag": {
+    "url": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items",
+    "collection": "adres",
+    "province": "Gelderland",
+    "box": [
+     4.9839,
+     51.7236,
+     6.8428,
+     52.532
+    ],
+    "cells": 646,
+    "served_at": "2026-11-26T07:38:07Z",
+    "rows": 1250394,
+    "holes": [],
+    "licence": "Public domain (PDOK: Public Domain Mark 1.0; BAG downloads: CC0 1.0)",
+    "attribution": "Kadaster, Basisregistratie Adressen en Gebouwen (BAG)",
+    "cut": {
+     "by": "the record's own province field, not the box",
+     "field": "provincie_afkorting",
+     "value": "GE",
+     "compared": "without case",
+     "as_written": "Ge",
+     "or_field": "provincie_naam",
+     "or_value": "Gelderland",
+     "or_compared": "without case or accents",
+     "or_as_written": "Gelderland",
+     "box_used_for": "which BAG cells to ask for"
+    },
+    "cell_receipts": {
+     "file": "bag-cells.json",
+     "cells": 646,
+     "rows_in_cells": 3161407,
+     "kept": 1250394,
+     "served_at": null,
+     "cells_without_served_time": 646,
+     "bytes": 384869,
+     "sha256": "4494b182e9a66a4f5890b76f97f2311440f4fcd7af03152cf7627a88409146bf"
+    }
+   },
+   "boundary": {
+    "url": "https://api.pdok.nl/kadaster/brk-bestuurlijke-gebieden/ogc/v1/collections/provinciegebied/items",
+    "licence": "CC BY 4.0 (Kadaster, BRK Bestuurlijke Gebieden)",
+    "served_at": "2026-11-28T16:52:14Z",
+    "used_for": "the box of BAG cells to fetch, and which province an OpenStreetMap place is in",
+    "official_box": true,
+    "fetched": "2026-11-28T16:52:14+00:00",
+    "answer": {
+     "file": "NL-shared/boundaries-answer.json",
+     "request": "https://api.pdok.nl/kadaster/brk-bestuurlijke-gebieden/ogc/v1/collections/provinciegebied/items?f=json&limit=50",
+     "bytes": 5469895,
+     "sha256": "2646564af72061366c38978a8f2989ac42fb50b9553013b930a85089b735d095",
+     "features": 12
+    },
+    "outlines": {
+     "file": "NL-shared/outlines.json",
+     "bytes": 5467349,
+     "sha256": "914a42fd4fee52eb8793605776837b13b37b2b1b517f5273d274c1c4c595d1e8"
+    }
+   },
+   "aeds.json": {
+    "url": "https://overpass-api.de/api/interpreter",
+    "osm_as_of": "2026-11-28T16:39:36Z",
+    "fetched": "2026-11-28T16:40:39+00:00",
+    "licence": "Open Database License 1.0 (ODbL)",
+    "attribution": "© OpenStreetMap contributors",
+    "not_public_left_out": 6,
+    "query": "[out:json][timeout:180];area[\"ISO3166-2\"=\"NL-GE\"][\"boundary\"=\"administrative\"]->.province;nwr[\"emergency\"=\"defibrillator\"](area.province);out center tags;",
+    "points": 651,
+    "file": "source/aeds.json",
+    "bytes": 40140,
+    "sha256": "b3a23cb75cc30dbec6cfbe6fd740e5814a059a14d52134ab9cb7e061e6385a21",
+    "answer": {
+     "file": "source/aeds-answer.json",
+     "bytes": 228570,
+     "sha256": "e015f019f64cdf558f7d5aef7b41b32f014b282cbe3d5e824d18c6bb3bd4eada",
+     "elements": 657
+    }
+   },
+   "seh.xlsx": {
+    "url": "https://data.rivm.nl/meta/srv/api/records/afbdf4b9-00f0-4d4e-a67e-fd3bbc8c833c/attachments/Antwoorden%20vragenlijst%202026%20tbv%20data.rivm.nl.zip",
+    "title": "RIVM, Vragenlijst aanbod SEH's en Acute Verloskunde 2026",
+    "licence": "Public Domain Mark 1.0",
+    "file": "Antwoorden vragenlijst 2026 tbv data.rivm.nl.xlsx",
+    "fetched": "2026-11-26T19:18:46+00:00",
+    "locations": 79,
+    "archive": {
+     "file": "NL-shared/seh.zip",
+     "bytes": 106628,
+     "sha256": "f9a77dd58d85d59c5f80af18cc827a4518bece364b6ef7b526fe7fadf33ce433"
+    },
+    "xlsx": {
+     "file": "NL-shared/seh.xlsx",
+     "bytes": 112300,
+     "sha256": "20de0ebc46281038300c45e83f16dcf4ca8dabe7c9f19ff55def5f5a2bc641ee"
+    }
+   }
+  }
+ },
+ "counts": {
+  "ferry_terminals": 143,
+  "transport_layer": true,
+  "points_outside_dropped": 5,
+  "addresses": 1250394,
+  "address_records_without_house_number_or_point": 0,
+  "addresses_without_postcode": 44040,
+  "addresses_with_malformed_postcode": 0,
+  "places": {
+   "place": 335,
+   "municipality": 51,
+   "postcode_area": 501,
+   "postcode": 60747,
+   "street": 32485,
+   "osm_point": 6290,
+   "osm_place": 1264
+  },
+  "aeds": 651,
+  "seh": 10,
+  "osm_places_outside": {
+   "other_province": 69,
+   "outside_provinces": 34
+  },
+  "exclaves": {}
+ },
+ "outputs": {
+  "derived/geo/addresses/NL-GE.sqlite": {
+   "bytes": 160464896,
+   "sha256": "c4b236a2ad2df42779daf8f8c4111849e334da3f02fbdcececb0a2759bcd0bd1"
+  },
+  "derived/geo/map.sqlite": {
+   "bytes": 32768,
+   "sha256": "6c6a7a5a3e229b6a40f47a9ac16c7cf1b5dad3809b4992e80eb7ebd24b0a45b6"
+  },
+  "derived/geo/national.sqlite": {
+   "bytes": 448135168,
+   "sha256": "fc9e26f10c8d1cab5bf6595ebfc71cc6ab48ced337d25c8b019b27b717e2fbfc"
+  },
+  "derived/geo/places.sqlite": {
+   "bytes": 10530816,
+   "sha256": "1e740308fb7580d6d959e8302bf08c6fc60cc01b53a05c05c5a63f0eafccba20"
+  },
+  "map-set.json": {
+   "bytes": 192,
+   "sha256": "aaa49034b12b10eddad69243ffa4ccd208eee5ca48542d2a79eb38ae06df77f6"
+  },
+  "bag-cells.json": {
+   "bytes": 384869,
+   "sha256": "4494b182e9a66a4f5890b76f97f2311440f4fcd7af03152cf7627a88409146bf"
+  }
+ },
+ "note": "map-set.json lists the map files; the address index is a separate sidecar, as for US states."
+}

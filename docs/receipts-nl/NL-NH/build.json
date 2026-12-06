@@ -1,0 +1,188 @@
+{
+ "region": "NL-NH",
+ "province": "Noord-Holland",
+ "built": "2026-11-26T13:34:33",
+ "bbox": [
+  4.4676,
+  52.1559,
+  5.3873,
+  53.2243
+ ],
+ "sources": {
+  "fetched": "2026-11-26T07:40:47+00:00",
+  "files": {
+   "osm.gpkg.zip": {
+    "url": "https://download.geofabrik.de/europe/netherlands/noord-holland-latest-free.gpkg.zip",
+    "name": "noord-holland-latest-free.gpkg.zip",
+    "data_as_of": "2026-11-24T21:21:23Z",
+    "licence": "Open Database License 1.0 (ODbL)",
+    "attribution": "© OpenStreetMap contributors",
+    "bytes": 317977875,
+    "sha256": "312ca997bd046b16a73786bc919a85f6b447705bee1b0627a02a771a2dee6bdf",
+    "cut": {
+     "by": "Geofabrik's own outline of the province (its extract)",
+     "extract": "noord-holland-latest-free.gpkg.zip",
+     "outline": {
+      "url": "https://download.geofabrik.de/europe/netherlands/noord-holland.poly",
+      "file": "source/osm.poly",
+      "bytes": 3859,
+      "sha256": "22d48aea280811d274171fb048a8e947a453597f937f8c233de6225cd7556bf4",
+      "last_modified": "Sat, 28 Nov 2026 02:24:00 GMT",
+      "fetched": "2026-11-28T16:52:50+00:00"
+     },
+     "places_labelled_by": "the official outlines, Kadaster BRK Bestuurlijke Gebieden provinciegebied (CC BY 4.0, served 2026-11-28T16:52:14Z)",
+     "outside_label": "outside the Dutch provinces",
+     "help_points": "kept as the extract has them: a help point across the border is still one"
+    }
+   },
+   "bag": {
+    "url": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items",
+    "collection": "adres",
+    "province": "Noord-Holland",
+    "box": [
+     4.4676,
+     52.1559,
+     5.3873,
+     53.2243
+    ],
+    "cells": 418,
+    "served_at": "2026-11-26T09:11:26Z",
+    "rows": 1879854,
+    "holes": [],
+    "licence": "Public domain (PDOK: Public Domain Mark 1.0; BAG downloads: CC0 1.0)",
+    "attribution": "Kadaster, Basisregistratie Adressen en Gebouwen (BAG)",
+    "cut": {
+     "by": "the record's own province field, not the box",
+     "field": "provincie_afkorting",
+     "value": "NH",
+     "compared": "without case",
+     "as_written": "NH",
+     "or_field": "provincie_naam",
+     "or_value": "Noord-Holland",
+     "or_compared": "without case or accents",
+     "or_as_written": "Noord-Holland",
+     "box_used_for": "which BAG cells to ask for"
+    },
+    "cell_receipts": {
+     "file": "bag-cells.json",
+     "cells": 418,
+     "rows_in_cells": 2339948,
+     "kept": 1879854,
+     "served_at": null,
+     "cells_without_served_time": 418,
+     "bytes": 247934,
+     "sha256": "aa56c65ce097d6be1d10cb76bd5e9a8c65d0e891c646cc53c89dd8dbcf93ebea"
+    }
+   },
+   "boundary": {
+    "url": "https://api.pdok.nl/kadaster/brk-bestuurlijke-gebieden/ogc/v1/collections/provinciegebied/items",
+    "licence": "CC BY 4.0 (Kadaster, BRK Bestuurlijke Gebieden)",
+    "served_at": "2026-11-28T16:52:14Z",
+    "used_for": "the box of BAG cells to fetch, and which province an OpenStreetMap place is in",
+    "official_box": true,
+    "fetched": "2026-11-28T16:52:14+00:00",
+    "answer": {
+     "file": "NL-shared/boundaries-answer.json",
+     "request": "https://api.pdok.nl/kadaster/brk-bestuurlijke-gebieden/ogc/v1/collections/provinciegebied/items?f=json&limit=50",
+     "bytes": 5469895,
+     "sha256": "2646564af72061366c38978a8f2989ac42fb50b9553013b930a85089b735d095",
+     "features": 12
+    },
+    "outlines": {
+     "file": "NL-shared/outlines.json",
+     "bytes": 5467349,
+     "sha256": "914a42fd4fee52eb8793605776837b13b37b2b1b517f5273d274c1c4c595d1e8"
+    }
+   },
+   "seh.xlsx": {
+    "url": "https://data.rivm.nl/meta/srv/api/records/afbdf4b9-00f0-4d4e-a67e-fd3bbc8c833c/attachments/Antwoorden%20vragenlijst%202026%20tbv%20data.rivm.nl.zip",
+    "title": "RIVM, Vragenlijst aanbod SEH's en Acute Verloskunde 2026",
+    "licence": "Public Domain Mark 1.0",
+    "file": "Antwoorden vragenlijst 2026 tbv data.rivm.nl.xlsx",
+    "fetched": "2026-11-26T19:18:46+00:00",
+    "locations": 79,
+    "archive": {
+     "file": "NL-shared/seh.zip",
+     "bytes": 106628,
+     "sha256": "f9a77dd58d85d59c5f80af18cc827a4518bece364b6ef7b526fe7fadf33ce433"
+    },
+    "xlsx": {
+     "file": "NL-shared/seh.xlsx",
+     "bytes": 112300,
+     "sha256": "20de0ebc46281038300c45e83f16dcf4ca8dabe7c9f19ff55def5f5a2bc641ee"
+    }
+   },
+   "aeds.json": {
+    "url": "https://overpass-api.de/api/interpreter",
+    "osm_as_of": "2026-12-02T19:18:59Z",
+    "fetched": "2026-12-02T19:20:10+00:00",
+    "licence": "Open Database License 1.0 (ODbL)",
+    "attribution": "© OpenStreetMap contributors",
+    "not_public_left_out": 12,
+    "query": "[out:json][timeout:180];area[\"ISO3166-2\"=\"NL-NH\"][\"boundary\"=\"administrative\"]->.province;nwr[\"emergency\"=\"defibrillator\"](area.province);out center tags;",
+    "points": 473,
+    "file": "source/aeds.json",
+    "bytes": 24702,
+    "sha256": "14ac09aeae06beba7f7722b6b952b4d5f18065b32927d191a317733cf3c2ec41",
+    "answer": {
+     "file": "source/aeds-answer.json",
+     "bytes": 110754,
+     "sha256": "363600545ee98e426615ae04f9dac891e70219d9ab2e00acc8f3bd0a9445d7b9",
+     "elements": 485
+    }
+   }
+  }
+ },
+ "counts": {
+  "ferry_terminals": 207,
+  "transport_layer": true,
+  "points_outside_dropped": 3,
+  "addresses": 1879854,
+  "address_records_without_house_number_or_point": 0,
+  "addresses_without_postcode": 76885,
+  "addresses_with_malformed_postcode": 0,
+  "places": {
+   "place": 239,
+   "municipality": 44,
+   "postcode_area": 477,
+   "postcode": 71758,
+   "street": 30000,
+   "osm_point": 7387,
+   "osm_place": 768
+  },
+  "seh": 14,
+  "aeds": 473,
+  "osm_places_outside": {
+   "other_province": 38,
+   "outside_provinces": 0
+  },
+  "exclaves": {}
+ },
+ "outputs": {
+  "derived/geo/addresses/NL-NH.sqlite": {
+   "bytes": 251478016,
+   "sha256": "84e28331ef14a2ecaeb7b06c15c3f283d3d1910ed2937c5b9e9f61b5b1e1d37a"
+  },
+  "derived/geo/map.sqlite": {
+   "bytes": 32768,
+   "sha256": "425bba8444309f18cd701da0a5e9e2aa3c6b46e7ada54ad898e93e113d2917ad"
+  },
+  "derived/geo/national.sqlite": {
+   "bytes": 438145024,
+   "sha256": "d02f495f65760c3dff4d28233dc99427766c121aaa9e134394694d357a8be551"
+  },
+  "derived/geo/places.sqlite": {
+   "bytes": 12386304,
+   "sha256": "c508f1e86bbc929a457bcf9bcc2f54f9c933dc0e6fba51f2927970c8d5752651"
+  },
+  "map-set.json": {
+   "bytes": 192,
+   "sha256": "520c58397ef31a5f4ac8ce371317747505fe78418ac5de8c37158a5099368441"
+  },
+  "bag-cells.json": {
+   "bytes": 247934,
+   "sha256": "aa56c65ce097d6be1d10cb76bd5e9a8c65d0e891c646cc53c89dd8dbcf93ebea"
+  }
+ },
+ "note": "map-set.json lists the map files; the address index is a separate sidecar, as for US states."
+}

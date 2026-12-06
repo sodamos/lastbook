@@ -1,0 +1,22 @@
+{
+ "region": "NL",
+ "merged": [
+  "NL-GR",
+  "NL-FR",
+  "NL-DR",
+  "NL-OV",
+  "NL-FL",
+  "NL-GE",
+  "NL-UT",
+  "NL-NH",
+  "NL-ZH",
+  "NL-ZE",
+  "NL-NB",
+  "NL-LI"
+ ],
+ "not_built": [],
+ "help_points": 87990,
+ "help_points_in_two_provinces": 678,
+ "places": 784356,
+ "seconds": 77
+}

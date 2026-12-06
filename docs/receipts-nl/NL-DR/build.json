@@ -1,0 +1,188 @@
+{
+ "region": "NL-DR",
+ "province": "Drenthe",
+ "built": "2026-11-26T13:30:54",
+ "bbox": [
+  6.1098,
+  52.6022,
+  7.1027,
+  53.2138
+ ],
+ "sources": {
+  "fetched": "2026-11-26T06:39:22+00:00",
+  "files": {
+   "osm.gpkg.zip": {
+    "url": "https://download.geofabrik.de/europe/netherlands/drenthe-261124-free.gpkg.zip",
+    "name": "drenthe-261124-free.gpkg.zip",
+    "data_as_of": "2026-11-24T21:21:23Z",
+    "licence": "Open Database License 1.0 (ODbL)",
+    "attribution": "© OpenStreetMap contributors",
+    "bytes": 112540636,
+    "sha256": "8e70cd4422c86e4d3f74b91d24afd944281e9846d7d6564464111b71a9612893",
+    "cut": {
+     "by": "Geofabrik's own outline of the province (its extract)",
+     "extract": "drenthe-261124-free.gpkg.zip",
+     "outline": {
+      "url": "https://download.geofabrik.de/europe/netherlands/drenthe.poly",
+      "file": "source/osm.poly",
+      "bytes": 5006,
+      "sha256": "b5a814c28cd781aeb5597f5bad113d2984d2a92a991d03792fd172d4a688a9e8",
+      "last_modified": "Sat, 28 Nov 2026 02:24:05 GMT",
+      "fetched": "2026-11-28T16:52:20+00:00"
+     },
+     "places_labelled_by": "the official outlines, Kadaster BRK Bestuurlijke Gebieden provinciegebied (CC BY 4.0, served 2026-11-28T16:52:14Z)",
+     "outside_label": "outside the Dutch provinces",
+     "help_points": "kept as the extract has them: a help point across the border is still one"
+    }
+   },
+   "bag": {
+    "url": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items",
+    "collection": "adres",
+    "province": "Drenthe",
+    "box": [
+     6.1098,
+     52.6022,
+     7.1027,
+     53.2138
+    ],
+    "cells": 273,
+    "served_at": null,
+    "rows": 299633,
+    "holes": [],
+    "licence": "Public domain (PDOK: Public Domain Mark 1.0; BAG downloads: CC0 1.0)",
+    "attribution": "Kadaster, Basisregistratie Adressen en Gebouwen (BAG)",
+    "cut": {
+     "by": "the record's own province field, not the box",
+     "field": "provincie_afkorting",
+     "value": "DR",
+     "compared": "without case",
+     "as_written": "Dr",
+     "or_field": "provincie_naam",
+     "or_value": "Drenthe",
+     "or_compared": "without case or accents",
+     "or_as_written": "Drenthe",
+     "box_used_for": "which BAG cells to ask for"
+    },
+    "cell_receipts": {
+     "file": "bag-cells.json",
+     "cells": 273,
+     "rows_in_cells": 681373,
+     "kept": 299633,
+     "served_at": null,
+     "cells_without_served_time": 273,
+     "bytes": 162706,
+     "sha256": "5cdff37a6dfaf49472cd7fd93b173e99297bd8e5520019bf091601cd4ba67544"
+    }
+   },
+   "boundary": {
+    "url": "https://api.pdok.nl/kadaster/brk-bestuurlijke-gebieden/ogc/v1/collections/provinciegebied/items",
+    "licence": "CC BY 4.0 (Kadaster, BRK Bestuurlijke Gebieden)",
+    "served_at": "2026-11-28T16:52:14Z",
+    "used_for": "the box of BAG cells to fetch, and which province an OpenStreetMap place is in",
+    "official_box": true,
+    "fetched": "2026-11-28T16:52:14+00:00",
+    "answer": {
+     "file": "NL-shared/boundaries-answer.json",
+     "request": "https://api.pdok.nl/kadaster/brk-bestuurlijke-gebieden/ogc/v1/collections/provinciegebied/items?f=json&limit=50",
+     "bytes": 5469895,
+     "sha256": "2646564af72061366c38978a8f2989ac42fb50b9553013b930a85089b735d095",
+     "features": 12
+    },
+    "outlines": {
+     "file": "NL-shared/outlines.json",
+     "bytes": 5467349,
+     "sha256": "914a42fd4fee52eb8793605776837b13b37b2b1b517f5273d274c1c4c595d1e8"
+    }
+   },
+   "aeds.json": {
+    "url": "https://overpass-api.de/api/interpreter",
+    "osm_as_of": "2026-11-28T16:36:34Z",
+    "fetched": "2026-11-28T16:38:41+00:00",
+    "licence": "Open Database License 1.0 (ODbL)",
+    "attribution": "© OpenStreetMap contributors",
+    "not_public_left_out": 6,
+    "query": "[out:json][timeout:180];area[\"ISO3166-2\"=\"NL-DR\"][\"boundary\"=\"administrative\"]->.province;nwr[\"emergency\"=\"defibrillator\"](area.province);out center tags;",
+    "points": 108,
+    "file": "source/aeds.json",
+    "bytes": 7758,
+    "sha256": "83f3c9fa0d2404f25193f2d456a6f25cf2f5d2dfc10e57f4f561fb4e4f5b0fef",
+    "answer": {
+     "file": "source/aeds-answer.json",
+     "bytes": 36526,
+     "sha256": "eee3c4523cc0e99d32753abe5407859f82e052fd8b6b249e9de089ae277b7a30",
+     "elements": 114
+    }
+   },
+   "seh.xlsx": {
+    "url": "https://data.rivm.nl/meta/srv/api/records/afbdf4b9-00f0-4d4e-a67e-fd3bbc8c833c/attachments/Antwoorden%20vragenlijst%202026%20tbv%20data.rivm.nl.zip",
+    "title": "RIVM, Vragenlijst aanbod SEH's en Acute Verloskunde 2026",
+    "licence": "Public Domain Mark 1.0",
+    "file": "Antwoorden vragenlijst 2026 tbv data.rivm.nl.xlsx",
+    "fetched": "2026-11-26T19:18:46+00:00",
+    "locations": 79,
+    "archive": {
+     "file": "NL-shared/seh.zip",
+     "bytes": 106628,
+     "sha256": "f9a77dd58d85d59c5f80af18cc827a4518bece364b6ef7b526fe7fadf33ce433"
+    },
+    "xlsx": {
+     "file": "NL-shared/seh.xlsx",
+     "bytes": 112300,
+     "sha256": "20de0ebc46281038300c45e83f16dcf4ca8dabe7c9f19ff55def5f5a2bc641ee"
+    }
+   }
+  }
+ },
+ "counts": {
+  "ferry_terminals": 18,
+  "transport_layer": true,
+  "points_outside_dropped": 0,
+  "addresses": 299633,
+  "address_records_without_house_number_or_point": 0,
+  "addresses_without_postcode": 12734,
+  "addresses_with_malformed_postcode": 0,
+  "places": {
+   "place": 227,
+   "municipality": 12,
+   "postcode_area": 264,
+   "postcode": 15760,
+   "street": 8618,
+   "osm_point": 1728,
+   "osm_place": 504
+  },
+  "aeds": 108,
+  "seh": 3,
+  "osm_places_outside": {
+   "other_province": 19,
+   "outside_provinces": 3
+  },
+  "exclaves": {}
+ },
+ "outputs": {
+  "derived/geo/addresses/NL-DR.sqlite": {
+   "bytes": 37765120,
+   "sha256": "5a07a90eb4e4cbb2db04b5ec90f9ea98d1f5829f6fcfa953fff1be7481b39c94"
+  },
+  "derived/geo/map.sqlite": {
+   "bytes": 32768,
+   "sha256": "95a363a7cf44feffb1daab8813a9f9c1ab0d3bbf964bec712c24127502a72aad"
+  },
+  "derived/geo/national.sqlite": {
+   "bytes": 146853888,
+   "sha256": "4279aae9dafedfd5970105c9fcaa4769f08c6cebab689d106100fe027369bcca"
+  },
+  "derived/geo/places.sqlite": {
+   "bytes": 2732032,
+   "sha256": "49cb3cc0619e73fa61823c3ff692abd7c84450956bd48ee3fc24bfe6752d4e67"
+  },
+  "map-set.json": {
+   "bytes": 191,
+   "sha256": "75eab719c436f64a7e4024103a93d313a6a60f986cc55209f043a3afbca79aa1"
+  },
+  "bag-cells.json": {
+   "bytes": 162706,
+   "sha256": "5cdff37a6dfaf49472cd7fd93b173e99297bd8e5520019bf091601cd4ba67544"
+  }
+ },
+ "note": "map-set.json lists the map files; the address index is a separate sidecar, as for US states."
+}

@@ -1,0 +1,9246 @@
+{
+"province": "Limburg",
+"region": "NL-LI",
+"cells": [
+{
+"cell": [
+111,
+1014
+],
+"box": [
+5.55,
+50.7,
+5.6,
+50.75
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.55%2C50.7%2C5.6%2C50.75",
+"boxes_asked": [
+[
+5.55,
+50.7,
+5.6,
+50.75
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:48:28+00:00",
+"rows": 0,
+"holes": [],
+"file": "111_1014.ndjson.gz",
+"bytes": 49,
+"sha256": "0d00e01bdfa164d1258c8023e4ba5bde442627866ce4de90407bc7f0ebbb6e73",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+112,
+1014
+],
+"box": [
+5.6,
+50.7,
+5.65,
+50.75
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.6%2C50.7%2C5.65%2C50.75",
+"boxes_asked": [
+[
+5.6,
+50.7,
+5.65,
+50.75
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:48:28+00:00",
+"rows": 0,
+"holes": [],
+"file": "112_1014.ndjson.gz",
+"bytes": 49,
+"sha256": "6592bf70450090b74a52bf1eb5098c1d032fd23664de64b443872515919650c7",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+113,
+1014
+],
+"box": [
+5.65,
+50.7,
+5.7,
+50.75
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.65%2C50.7%2C5.7%2C50.75",
+"boxes_asked": [
+[
+5.65,
+50.7,
+5.7,
+50.75
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:48:28+00:00",
+"rows": 0,
+"holes": [],
+"file": "113_1014.ndjson.gz",
+"bytes": 49,
+"sha256": "d27a1e4a268d8ee543810c6d7f0bc8dc67d40757400d2893360bfdc678fb019b",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+114,
+1014
+],
+"box": [
+5.7,
+50.7,
+5.75,
+50.75
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.7%2C50.7%2C5.75%2C50.75",
+"boxes_asked": [
+[
+5.7,
+50.7,
+5.75,
+50.75
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:48:28+00:00",
+"rows": 0,
+"holes": [],
+"file": "114_1014.ndjson.gz",
+"bytes": 49,
+"sha256": "7fc63247075bb8a49dcc949a4a463d8ee4975ff07531a9b79e2562e9d15bbdaa",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+115,
+1014
+],
+"box": [
+5.75,
+50.7,
+5.8,
+50.75
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.75%2C50.7%2C5.8%2C50.75",
+"boxes_asked": [
+[
+5.75,
+50.7,
+5.8,
+50.75
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:48:28+00:00",
+"rows": 0,
+"holes": [],
+"file": "115_1014.ndjson.gz",
+"bytes": 49,
+"sha256": "1be048a2db5a57d0e6a1a216267fc025bde293f59324d407c9fb72a3c13ea95b",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+116,
+1014
+],
+"box": [
+5.8,
+50.7,
+5.85,
+50.75
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.8%2C50.7%2C5.85%2C50.75",
+"boxes_asked": [
+[
+5.8,
+50.7,
+5.85,
+50.75
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:48:28+00:00",
+"rows": 0,
+"holes": [],
+"file": "116_1014.ndjson.gz",
+"bytes": 49,
+"sha256": "2e000b654f04473d950d1df4fe0ebeca177c5f3cf60e5e939b7e8fbddd368ebe",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+117,
+1014
+],
+"box": [
+5.85,
+50.7,
+5.9,
+50.75
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.85%2C50.7%2C5.9%2C50.75",
+"boxes_asked": [
+[
+5.85,
+50.7,
+5.9,
+50.75
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:48:28+00:00",
+"rows": 0,
+"holes": [],
+"file": "117_1014.ndjson.gz",
+"bytes": 49,
+"sha256": "ffb516d2d1ae1f5acebad9d04359979327eab3484fb0cfa89bc4b3a1569ebcf8",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+118,
+1014
+],
+"box": [
+5.9,
+50.7,
+5.95,
+50.75
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.9%2C50.7%2C5.95%2C50.75",
+"boxes_asked": [
+[
+5.9,
+50.7,
+5.95,
+50.75
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:48:28+00:00",
+"rows": 0,
+"holes": [],
+"file": "118_1014.ndjson.gz",
+"bytes": 49,
+"sha256": "5d2f6712dbda0cf6c902feca6913d0a819f4aa2e8d6bd681cf98731cbc56ee9e",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+119,
+1014
+],
+"box": [
+5.95,
+50.7,
+6.0,
+50.75
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.95%2C50.7%2C6.0%2C50.75",
+"boxes_asked": [
+[
+5.95,
+50.7,
+6.0,
+50.75
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:48:28+00:00",
+"rows": 0,
+"holes": [],
+"file": "119_1014.ndjson.gz",
+"bytes": 49,
+"sha256": "75d724c6baf14cb66cba0a7a5d94645a53bf4147f509dee0dca17e6a5dff3284",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+120,
+1014
+],
+"box": [
+6.0,
+50.7,
+6.05,
+50.75
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.0%2C50.7%2C6.05%2C50.75",
+"boxes_asked": [
+[
+6.0,
+50.7,
+6.05,
+50.75
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:48:28+00:00",
+"rows": 0,
+"holes": [],
+"file": "120_1014.ndjson.gz",
+"bytes": 49,
+"sha256": "f41aa582c9afa5cf10b078cdeed13121a42a82fc427feceae72a40f40ab4e8f2",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+121,
+1014
+],
+"box": [
+6.05,
+50.7,
+6.1,
+50.75
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.05%2C50.7%2C6.1%2C50.75",
+"boxes_asked": [
+[
+6.05,
+50.7,
+6.1,
+50.75
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:48:28+00:00",
+"rows": 0,
+"holes": [],
+"file": "121_1014.ndjson.gz",
+"bytes": 49,
+"sha256": "d98cb9007f04d67cf26b685a155efb454972bfb83cd89570e7c568a66c889857",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+122,
+1014
+],
+"box": [
+6.1,
+50.7,
+6.15,
+50.75
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.1%2C50.7%2C6.15%2C50.75",
+"boxes_asked": [
+[
+6.1,
+50.7,
+6.15,
+50.75
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:48:28+00:00",
+"rows": 0,
+"holes": [],
+"file": "122_1014.ndjson.gz",
+"bytes": 49,
+"sha256": "447c7408a2a3db1454225fcfaafcf5f7ed358d7fc94f6c5945b154a9cd0e46ab",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+123,
+1014
+],
+"box": [
+6.15,
+50.7,
+6.2,
+50.75
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.15%2C50.7%2C6.2%2C50.75",
+"boxes_asked": [
+[
+6.15,
+50.7,
+6.2,
+50.75
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:48:28+00:00",
+"rows": 0,
+"holes": [],
+"file": "123_1014.ndjson.gz",
+"bytes": 49,
+"sha256": "930f936d767da2d5c3bbf71c0f1f27e1edcf1c20d58a9ebc0854652cd5ea3bca",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+124,
+1014
+],
+"box": [
+6.2,
+50.7,
+6.25,
+50.75
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.2%2C50.7%2C6.25%2C50.75",
+"boxes_asked": [
+[
+6.2,
+50.7,
+6.25,
+50.75
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:48:28+00:00",
+"rows": 0,
+"holes": [],
+"file": "124_1014.ndjson.gz",
+"bytes": 49,
+"sha256": "fe4320b73e07ff22487ef2185dd0acfcbc04c2f8f26c65b3419dae8b5b5c5fd0",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+111,
+1015
+],
+"box": [
+5.55,
+50.75,
+5.6,
+50.8
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.55%2C50.75%2C5.6%2C50.8",
+"boxes_asked": [
+[
+5.55,
+50.75,
+5.6,
+50.8
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:48:29+00:00",
+"rows": 0,
+"holes": [],
+"file": "111_1015.ndjson.gz",
+"bytes": 49,
+"sha256": "0441aad90917e9a507d79b68e391944dfdde9c2759ac7d93be8d0aba51adbb32",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+112,
+1015
+],
+"box": [
+5.6,
+50.75,
+5.65,
+50.8
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.6%2C50.75%2C5.65%2C50.8",
+"boxes_asked": [
+[
+5.6,
+50.75,
+5.65,
+50.8
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:48:28+00:00",
+"rows": 0,
+"holes": [],
+"file": "112_1015.ndjson.gz",
+"bytes": 49,
+"sha256": "a29b00c1bc20d4813cb5b4f5c0073cc27468a5a46ca3f273c243d071544757c1",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+113,
+1015
+],
+"box": [
+5.65,
+50.75,
+5.7,
+50.8
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.65%2C50.75%2C5.7%2C50.8",
+"boxes_asked": [
+[
+5.65,
+50.75,
+5.7,
+50.8
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:48:29+00:00",
+"rows": 60,
+"holes": [],
+"file": "113_1015.ndjson.gz",
+"bytes": 1856,
+"sha256": "fb8556646f6e866006ea9c01432e8cc9f4828d8875d94c58b93e0833f3d5cd40",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 60
+},
+{
+"cell": [
+114,
+1015
+],
+"box": [
+5.7,
+50.75,
+5.75,
+50.8
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.7%2C50.75%2C5.75%2C50.8",
+"boxes_asked": [
+[
+5.7,
+50.75,
+5.75,
+50.8
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:51:53+00:00",
+"rows": 5412,
+"holes": [],
+"file": "114_1015.ndjson.gz",
+"bytes": 137557,
+"sha256": "f5c06288312a74edb78ab0702537b5e4ba2b2437e142bcf1296e1c6ad131ef78",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 5412
+},
+{
+"cell": [
+115,
+1015
+],
+"box": [
+5.75,
+50.75,
+5.8,
+50.8
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.75%2C50.75%2C5.8%2C50.8",
+"boxes_asked": [
+[
+5.75,
+50.75,
+5.8,
+50.8
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:48:49+00:00",
+"rows": 1193,
+"holes": [],
+"file": "115_1015.ndjson.gz",
+"bytes": 31575,
+"sha256": "a5d0b23875f804c7953dbf5ab7e5306d3a0b94e09f2d4c09a882c6b5625780da",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 1193
+},
+{
+"cell": [
+116,
+1015
+],
+"box": [
+5.8,
+50.75,
+5.85,
+50.8
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.8%2C50.75%2C5.85%2C50.8",
+"boxes_asked": [
+[
+5.8,
+50.75,
+5.85,
+50.8
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:48:53+00:00",
+"rows": 1507,
+"holes": [],
+"file": "116_1015.ndjson.gz",
+"bytes": 39814,
+"sha256": "3f3183b843e61b542071ef70350dbe93b69d581156a944482c7efbd93ce257a1",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 1507
+},
+{
+"cell": [
+117,
+1015
+],
+"box": [
+5.85,
+50.75,
+5.9,
+50.8
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.85%2C50.75%2C5.9%2C50.8",
+"boxes_asked": [
+[
+5.85,
+50.75,
+5.9,
+50.8
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:48:30+00:00",
+"rows": 603,
+"holes": [],
+"file": "117_1015.ndjson.gz",
+"bytes": 16580,
+"sha256": "13827c33698ecae208860b74425b30936e1edb1b0113a6cefba8d162770fc01b",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 603
+},
+{
+"cell": [
+118,
+1015
+],
+"box": [
+5.9,
+50.75,
+5.95,
+50.8
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.9%2C50.75%2C5.95%2C50.8",
+"boxes_asked": [
+[
+5.9,
+50.75,
+5.95,
+50.8
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:48:58+00:00",
+"rows": 1868,
+"holes": [],
+"file": "118_1015.ndjson.gz",
+"bytes": 50505,
+"sha256": "7f5fa91bb6cf242871f0e6233faf7fb2c641fd4cf1b5855951826148699d33bb",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 1868
+},
+{
+"cell": [
+119,
+1015
+],
+"box": [
+5.95,
+50.75,
+6.0,
+50.8
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.95%2C50.75%2C6.0%2C50.8",
+"boxes_asked": [
+[
+5.95,
+50.75,
+6.0,
+50.8
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:48:43+00:00",
+"rows": 1488,
+"holes": [],
+"file": "119_1015.ndjson.gz",
+"bytes": 38230,
+"sha256": "b0a7c130564248bdfbb1ecdacfcbe25af4372afaf6556a1d36bc4e8ea8df97ef",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 1488
+},
+{
+"cell": [
+120,
+1015
+],
+"box": [
+6.0,
+50.75,
+6.05,
+50.8
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.0%2C50.75%2C6.05%2C50.8",
+"boxes_asked": [
+[
+6.0,
+50.75,
+6.05,
+50.8
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:51:16+00:00",
+"rows": 6174,
+"holes": [],
+"file": "120_1015.ndjson.gz",
+"bytes": 131756,
+"sha256": "85dd450a11e9fb35b20b928ab6c211a166909f7412f5fcae95edf34c28ed1955",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 6174
+},
+{
+"cell": [
+121,
+1015
+],
+"box": [
+6.05,
+50.75,
+6.1,
+50.8
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.05%2C50.75%2C6.1%2C50.8",
+"boxes_asked": [
+[
+6.05,
+50.75,
+6.1,
+50.8
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:48:43+00:00",
+"rows": 0,
+"holes": [],
+"file": "121_1015.ndjson.gz",
+"bytes": 49,
+"sha256": "18048b8277c31383b7de83dcc0c50ab85a193dcfa90da8b9265a6feeb566d6c6",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+122,
+1015
+],
+"box": [
+6.1,
+50.75,
+6.15,
+50.8
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.1%2C50.75%2C6.15%2C50.8",
+"boxes_asked": [
+[
+6.1,
+50.75,
+6.15,
+50.8
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:48:43+00:00",
+"rows": 0,
+"holes": [],
+"file": "122_1015.ndjson.gz",
+"bytes": 49,
+"sha256": "fbdea33b26157b6012697a607cf9858b178b7537357ffc032deb231fe7eebccd",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+123,
+1015
+],
+"box": [
+6.15,
+50.75,
+6.2,
+50.8
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.15%2C50.75%2C6.2%2C50.8",
+"boxes_asked": [
+[
+6.15,
+50.75,
+6.2,
+50.8
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:48:44+00:00",
+"rows": 0,
+"holes": [],
+"file": "123_1015.ndjson.gz",
+"bytes": 49,
+"sha256": "61b7a67289ed2d3c3b432d3f05f54dba53113b781c0417007fd3d04209b7da14",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+124,
+1015
+],
+"box": [
+6.2,
+50.75,
+6.25,
+50.8
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.2%2C50.75%2C6.25%2C50.8",
+"boxes_asked": [
+[
+6.2,
+50.75,
+6.25,
+50.8
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:48:44+00:00",
+"rows": 0,
+"holes": [],
+"file": "124_1015.ndjson.gz",
+"bytes": 49,
+"sha256": "5f52e76357c1da42d71f0864644f82473f72622708c5b4af661cda93be4b0d83",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+111,
+1016
+],
+"box": [
+5.55,
+50.8,
+5.6,
+50.85
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.55%2C50.8%2C5.6%2C50.85",
+"boxes_asked": [
+[
+5.55,
+50.8,
+5.6,
+50.85
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:48:44+00:00",
+"rows": 0,
+"holes": [],
+"file": "111_1016.ndjson.gz",
+"bytes": 49,
+"sha256": "8a50ccde964cf41fcab1ed2ef7db7971bd580fb5298356e39b76a83e39ecbfb1",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+112,
+1016
+],
+"box": [
+5.6,
+50.8,
+5.65,
+50.85
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.6%2C50.8%2C5.65%2C50.85",
+"boxes_asked": [
+[
+5.6,
+50.8,
+5.65,
+50.85
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:49:15+00:00",
+"rows": 2415,
+"holes": [],
+"file": "112_1016.ndjson.gz",
+"bytes": 51966,
+"sha256": "7935e09799341db4f3b8c38b21705a979372e10de8008960b81479b07adb1391",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 2415
+},
+{
+"cell": [
+113,
+1016
+],
+"box": [
+5.65,
+50.8,
+5.7,
+50.85
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.65%2C50.8%2C5.7%2C50.85",
+"boxes_asked": [
+[
+5.65,
+50.8,
+5.7,
+50.85
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:50:01+00:00",
+"rows": 21549,
+"holes": [],
+"file": "113_1016.ndjson.gz",
+"bytes": 461903,
+"sha256": "877e15260877527dc1f2e82e0d0105e1d2e049ec616e7445c5d21bad11935e14",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 21549
+},
+{
+"cell": [
+114,
+1016
+],
+"box": [
+5.7,
+50.8,
+5.75,
+50.85
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.7%2C50.8%2C5.75%2C50.85",
+"boxes_asked": [
+[
+5.7,
+50.8,
+5.75,
+50.85
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:54:20+00:00",
+"rows": 26518,
+"holes": [],
+"file": "114_1016.ndjson.gz",
+"bytes": 533341,
+"sha256": "c66828504674b6f8fd88ba5ff6b874080e2aefc53ed03c0e693f65df2ce92ae2",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 26518
+},
+{
+"cell": [
+115,
+1016
+],
+"box": [
+5.75,
+50.8,
+5.8,
+50.85
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.75%2C50.8%2C5.8%2C50.85",
+"boxes_asked": [
+[
+5.75,
+50.8,
+5.8,
+50.85
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:49:42+00:00",
+"rows": 2720,
+"holes": [],
+"file": "115_1016.ndjson.gz",
+"bytes": 71135,
+"sha256": "ca915254c7aa5fbb5082ec476e549362acccbaa3c7121bd77ce797db8d2f08eb",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 2720
+},
+{
+"cell": [
+116,
+1016
+],
+"box": [
+5.8,
+50.8,
+5.85,
+50.85
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.8%2C50.8%2C5.85%2C50.85",
+"boxes_asked": [
+[
+5.8,
+50.8,
+5.85,
+50.85
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:50:43+00:00",
+"rows": 3262,
+"holes": [],
+"file": "116_1016.ndjson.gz",
+"bytes": 86300,
+"sha256": "3919938152fd3fb9e9dc5c5d42adaf92441a91af3b7a98f1c9dba1371ab304c3",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 3262
+},
+{
+"cell": [
+117,
+1016
+],
+"box": [
+5.85,
+50.8,
+5.9,
+50.85
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.85%2C50.8%2C5.9%2C50.85",
+"boxes_asked": [
+[
+5.85,
+50.8,
+5.9,
+50.85
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:51:25+00:00",
+"rows": 4353,
+"holes": [],
+"file": "117_1016.ndjson.gz",
+"bytes": 119015,
+"sha256": "e957bae8acdd34a86c3cbb323f266d61a5ac17f42b124a68f1e84b48887fc1cd",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 4353
+},
+{
+"cell": [
+118,
+1016
+],
+"box": [
+5.9,
+50.8,
+5.95,
+50.85
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.9%2C50.8%2C5.95%2C50.85",
+"boxes_asked": [
+[
+5.9,
+50.8,
+5.95,
+50.85
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:50:12+00:00",
+"rows": 1775,
+"holes": [],
+"file": "118_1016.ndjson.gz",
+"bytes": 48742,
+"sha256": "ddadf8cedd545c49c30fe6761d14556196211027e203412ea86295dfde6caa21",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 1775
+},
+{
+"cell": [
+119,
+1016
+],
+"box": [
+5.95,
+50.8,
+6.0,
+50.85
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.95%2C50.8%2C6.0%2C50.85",
+"boxes_asked": [
+[
+5.95,
+50.8,
+6.0,
+50.85
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:51:15+00:00",
+"rows": 4539,
+"holes": [],
+"file": "119_1016.ndjson.gz",
+"bytes": 124476,
+"sha256": "3ff48e92421f8ddc53ff004e7d448faa94f905455b9ed06cb040a391b3d27b20",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 4539
+},
+{
+"cell": [
+120,
+1016
+],
+"box": [
+6.0,
+50.8,
+6.05,
+50.85
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.0%2C50.8%2C6.05%2C50.85",
+"boxes_asked": [
+[
+6.0,
+50.8,
+6.05,
+50.85
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:51:25+00:00",
+"rows": 3271,
+"holes": [],
+"file": "120_1016.ndjson.gz",
+"bytes": 85386,
+"sha256": "ddf1afacae1ccdf155d7b7de5977ea65b930ed2b3f110a6bd5b4ab08988e4fcc",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 3271
+},
+{
+"cell": [
+121,
+1016
+],
+"box": [
+6.05,
+50.8,
+6.1,
+50.85
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.05%2C50.8%2C6.1%2C50.85",
+"boxes_asked": [
+[
+6.05,
+50.8,
+6.1,
+50.85
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:51:16+00:00",
+"rows": 531,
+"holes": [],
+"file": "121_1016.ndjson.gz",
+"bytes": 13004,
+"sha256": "38c76a4a833bed98c120d6d317b98508bfffe957447cd5e313874d3953d37c6d",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 531
+},
+{
+"cell": [
+122,
+1016
+],
+"box": [
+6.1,
+50.8,
+6.15,
+50.85
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.1%2C50.8%2C6.15%2C50.85",
+"boxes_asked": [
+[
+6.1,
+50.8,
+6.15,
+50.85
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:51:16+00:00",
+"rows": 0,
+"holes": [],
+"file": "122_1016.ndjson.gz",
+"bytes": 49,
+"sha256": "35ec6df1f8581dc2fb023991b713162a66f38798bfe85ec0a1ba5fed8621a651",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+123,
+1016
+],
+"box": [
+6.15,
+50.8,
+6.2,
+50.85
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.15%2C50.8%2C6.2%2C50.85",
+"boxes_asked": [
+[
+6.15,
+50.8,
+6.2,
+50.85
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:51:16+00:00",
+"rows": 0,
+"holes": [],
+"file": "123_1016.ndjson.gz",
+"bytes": 49,
+"sha256": "2652f7e8b636d090b7b1491dac8a52209c2244c4e6ff731e709fb6d338041e3a",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+124,
+1016
+],
+"box": [
+6.2,
+50.8,
+6.25,
+50.85
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.2%2C50.8%2C6.25%2C50.85",
+"boxes_asked": [
+[
+6.2,
+50.8,
+6.25,
+50.85
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:51:16+00:00",
+"rows": 0,
+"holes": [],
+"file": "124_1016.ndjson.gz",
+"bytes": 49,
+"sha256": "35a279b50603722ed8c1edcfde31b348f8e5e4c14ba2bf2aa87ecd3f260544d8",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+111,
+1017
+],
+"box": [
+5.55,
+50.85,
+5.6,
+50.9
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.55%2C50.85%2C5.6%2C50.9",
+"boxes_asked": [
+[
+5.55,
+50.85,
+5.6,
+50.9
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:51:16+00:00",
+"rows": 0,
+"holes": [],
+"file": "111_1017.ndjson.gz",
+"bytes": 49,
+"sha256": "1d2ef51a06e2d3b0b88c798258c8b9403b97e623736bd96f6994b04e5a2790eb",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+112,
+1017
+],
+"box": [
+5.6,
+50.85,
+5.65,
+50.9
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.6%2C50.85%2C5.65%2C50.9",
+"boxes_asked": [
+[
+5.6,
+50.85,
+5.65,
+50.9
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:51:25+00:00",
+"rows": 1077,
+"holes": [],
+"file": "112_1017.ndjson.gz",
+"bytes": 22628,
+"sha256": "33a2eadbe41dc673ba42be7636d50746f17b90611435a5348256f783388c500c",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 1077
+},
+{
+"cell": [
+113,
+1017
+],
+"box": [
+5.65,
+50.85,
+5.7,
+50.9
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.65%2C50.85%2C5.7%2C50.9",
+"boxes_asked": [
+[
+5.65,
+50.85,
+5.7,
+50.9
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:52:59+00:00",
+"rows": 20406,
+"holes": [],
+"file": "113_1017.ndjson.gz",
+"bytes": 416252,
+"sha256": "8415302cdbcdbb21ca867b049c1cb7a7fc39b26051f13d3a8c299815f7788066",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 20406
+},
+{
+"cell": [
+114,
+1017
+],
+"box": [
+5.7,
+50.85,
+5.75,
+50.9
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.7%2C50.85%2C5.75%2C50.9",
+"boxes_asked": [
+[
+5.7,
+50.85,
+5.75,
+50.9
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:55:13+00:00",
+"rows": 19243,
+"holes": [],
+"file": "114_1017.ndjson.gz",
+"bytes": 436604,
+"sha256": "bc16ef30b1cd57332ff43ace44dd8a5c0d48681a3a6f5dea40d46b73fa6830e3",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 19243
+},
+{
+"cell": [
+115,
+1017
+],
+"box": [
+5.75,
+50.85,
+5.8,
+50.9
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.75%2C50.85%2C5.8%2C50.9",
+"boxes_asked": [
+[
+5.75,
+50.85,
+5.8,
+50.9
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:53:59+00:00",
+"rows": 4870,
+"holes": [],
+"file": "115_1017.ndjson.gz",
+"bytes": 122301,
+"sha256": "6e5570ee95ed7068961094f918bd5aed16f49a0965ff3091929ee119cdbd9605",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 4870
+},
+{
+"cell": [
+116,
+1017
+],
+"box": [
+5.8,
+50.85,
+5.85,
+50.9
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.8%2C50.85%2C5.85%2C50.9",
+"boxes_asked": [
+[
+5.8,
+50.85,
+5.85,
+50.9
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:58:09+00:00",
+"rows": 7177,
+"holes": [],
+"file": "116_1017.ndjson.gz",
+"bytes": 198252,
+"sha256": "8454f78263fcb96769f4a9809e85b2d85e3efc004e871381ff071656fd5fa178",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 7177
+},
+{
+"cell": [
+117,
+1017
+],
+"box": [
+5.85,
+50.85,
+5.9,
+50.9
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.85%2C50.85%2C5.9%2C50.9",
+"boxes_asked": [
+[
+5.85,
+50.85,
+5.9,
+50.9
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:56:09+00:00",
+"rows": 4628,
+"holes": [],
+"file": "117_1017.ndjson.gz",
+"bytes": 123510,
+"sha256": "189040a3a8957f03e5932aab6a1ed68b075e4fb76c5b4a32f1ceb20ac3bbcc20",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 4628
+},
+{
+"cell": [
+118,
+1017
+],
+"box": [
+5.9,
+50.85,
+5.95,
+50.9
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.9%2C50.85%2C5.95%2C50.9",
+"boxes_asked": [
+[
+5.9,
+50.85,
+5.95,
+50.9
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:54:29+00:00",
+"rows": 4657,
+"holes": [],
+"file": "118_1017.ndjson.gz",
+"bytes": 125538,
+"sha256": "1f7762da7dbb8fad2e502e599a3fed4caf98f1382350145caffdd3cf1406af43",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 4657
+},
+{
+"cell": [
+119,
+1017
+],
+"box": [
+5.95,
+50.85,
+6.0,
+50.9
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.95%2C50.85%2C6.0%2C50.9",
+"boxes_asked": [
+[
+5.95,
+50.85,
+6.0,
+50.9
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:56:01+00:00",
+"rows": 26902,
+"holes": [],
+"file": "119_1017.ndjson.gz",
+"bytes": 580821,
+"sha256": "772ac22116ee4224deab60798cdd175031eeb18b2e5b6d52aa5d932598e3a454",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 26902
+},
+{
+"cell": [
+120,
+1017
+],
+"box": [
+6.0,
+50.85,
+6.05,
+50.9
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.0%2C50.85%2C6.05%2C50.9",
+"boxes_asked": [
+[
+6.0,
+50.85,
+6.05,
+50.9
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:59:37+00:00",
+"rows": 22943,
+"holes": [],
+"file": "120_1017.ndjson.gz",
+"bytes": 575770,
+"sha256": "7aebf2445f60bfaf3ce6de45880a2a3fb2f88a067d3400f918b086a79b963565",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 22943
+},
+{
+"cell": [
+121,
+1017
+],
+"box": [
+6.05,
+50.85,
+6.1,
+50.9
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.05%2C50.85%2C6.1%2C50.9",
+"boxes_asked": [
+[
+6.05,
+50.85,
+6.1,
+50.9
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:56:55+00:00",
+"rows": 21822,
+"holes": [],
+"file": "121_1017.ndjson.gz",
+"bytes": 476431,
+"sha256": "bb2daec59b9ad09de57ae01fc8a61733b9b87f8acefdb2d4a821912b17d44c82",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 21822
+},
+{
+"cell": [
+122,
+1017
+],
+"box": [
+6.1,
+50.85,
+6.15,
+50.9
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.1%2C50.85%2C6.15%2C50.9",
+"boxes_asked": [
+[
+6.1,
+50.85,
+6.15,
+50.9
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:55:13+00:00",
+"rows": 0,
+"holes": [],
+"file": "122_1017.ndjson.gz",
+"bytes": 49,
+"sha256": "31f655f074e205e21e98944ea8059c903f01ca8d764cece4d71c949fc642bc4a",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+123,
+1017
+],
+"box": [
+6.15,
+50.85,
+6.2,
+50.9
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.15%2C50.85%2C6.2%2C50.9",
+"boxes_asked": [
+[
+6.15,
+50.85,
+6.2,
+50.9
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:55:13+00:00",
+"rows": 0,
+"holes": [],
+"file": "123_1017.ndjson.gz",
+"bytes": 49,
+"sha256": "932cbc2f8187226eb7bc06879a0ead10032e69c7ea1f1fe32ffdd7ec6bdc781a",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+124,
+1017
+],
+"box": [
+6.2,
+50.85,
+6.25,
+50.9
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.2%2C50.85%2C6.25%2C50.9",
+"boxes_asked": [
+[
+6.2,
+50.85,
+6.25,
+50.9
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:55:13+00:00",
+"rows": 0,
+"holes": [],
+"file": "124_1017.ndjson.gz",
+"bytes": 49,
+"sha256": "22918f9d902eab6d5295a3bfe5f81a33df4b3035015c2601e87b355e3d888c64",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+111,
+1018
+],
+"box": [
+5.55,
+50.9,
+5.6,
+50.95
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.55%2C50.9%2C5.6%2C50.95",
+"boxes_asked": [
+[
+5.55,
+50.9,
+5.6,
+50.95
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:55:13+00:00",
+"rows": 0,
+"holes": [],
+"file": "111_1018.ndjson.gz",
+"bytes": 49,
+"sha256": "8918261045723422b95f09d78222506056807b2ea293234100ee43b6465f10d7",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+112,
+1018
+],
+"box": [
+5.6,
+50.9,
+5.65,
+50.95
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.6%2C50.9%2C5.65%2C50.95",
+"boxes_asked": [
+[
+5.6,
+50.9,
+5.65,
+50.95
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:55:13+00:00",
+"rows": 0,
+"holes": [],
+"file": "112_1018.ndjson.gz",
+"bytes": 49,
+"sha256": "cc11a80ebd9da5a4be24f4c66847c6881036da71d33a3e4e7c952cb7ffc62ad5",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+113,
+1018
+],
+"box": [
+5.65,
+50.9,
+5.7,
+50.95
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.65%2C50.9%2C5.7%2C50.95",
+"boxes_asked": [
+[
+5.65,
+50.9,
+5.7,
+50.95
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:55:13+00:00",
+"rows": 2,
+"holes": [],
+"file": "113_1018.ndjson.gz",
+"bytes": 276,
+"sha256": "c8e09b37048096f8b8b3fdb1934395be52174f2b77f8fec765bb9bc8412fd5dc",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 2
+},
+{
+"cell": [
+114,
+1018
+],
+"box": [
+5.7,
+50.9,
+5.75,
+50.95
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.7%2C50.9%2C5.75%2C50.95",
+"boxes_asked": [
+[
+5.7,
+50.9,
+5.75,
+50.95
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:55:35+00:00",
+"rows": 1063,
+"holes": [],
+"file": "114_1018.ndjson.gz",
+"bytes": 27393,
+"sha256": "378483e437759a54d00adb8b54cda1c0329c34fa5259220a1c1055957f30bf42",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 1063
+},
+{
+"cell": [
+115,
+1018
+],
+"box": [
+5.75,
+50.9,
+5.8,
+50.95
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.75%2C50.9%2C5.8%2C50.95",
+"boxes_asked": [
+[
+5.75,
+50.9,
+5.8,
+50.95
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:56:05+00:00",
+"rows": 8875,
+"holes": [],
+"file": "115_1018.ndjson.gz",
+"bytes": 212298,
+"sha256": "c7139e300370cf178ecb009f0a26920e52d7a8d8c617fa45f4e180956f7c7314",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 8875
+},
+{
+"cell": [
+116,
+1018
+],
+"box": [
+5.8,
+50.9,
+5.85,
+50.95
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.8%2C50.9%2C5.85%2C50.95",
+"boxes_asked": [
+[
+5.8,
+50.9,
+5.85,
+50.95
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:00:54+00:00",
+"rows": 6078,
+"holes": [],
+"file": "116_1018.ndjson.gz",
+"bytes": 149281,
+"sha256": "28e664b52785cbf2e1946488b5e6448b3b9ff6d793f1ed54009e5a89a8ae71f4",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 6078
+},
+{
+"cell": [
+117,
+1018
+],
+"box": [
+5.85,
+50.9,
+5.9,
+50.95
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.85%2C50.9%2C5.9%2C50.95",
+"boxes_asked": [
+[
+5.85,
+50.9,
+5.9,
+50.95
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:59:54+00:00",
+"rows": 5950,
+"holes": [],
+"file": "117_1018.ndjson.gz",
+"bytes": 155423,
+"sha256": "81c22b9fbed22ca84d69a2f09c5761443e6d5ef6c51b328bd0952ce974593c69",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 5950
+},
+{
+"cell": [
+118,
+1018
+],
+"box": [
+5.9,
+50.9,
+5.95,
+50.95
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.9%2C50.9%2C5.95%2C50.95",
+"boxes_asked": [
+[
+5.9,
+50.9,
+5.95,
+50.95
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:59:05+00:00",
+"rows": 21256,
+"holes": [],
+"file": "118_1018.ndjson.gz",
+"bytes": 516803,
+"sha256": "384ee66058f2724a4eb594efc313b504908ed9ee429a4ecc58baf328a925c821",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 21256
+},
+{
+"cell": [
+119,
+1018
+],
+"box": [
+5.95,
+50.9,
+6.0,
+50.95
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.95%2C50.9%2C6.0%2C50.95",
+"boxes_asked": [
+[
+5.95,
+50.9,
+6.0,
+50.95
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:58:56+00:00",
+"rows": 24647,
+"holes": [],
+"file": "119_1018.ndjson.gz",
+"bytes": 581833,
+"sha256": "fb5088f244cd3706ad70e158bcfe41c64162e88bb56adac24580134a4012e5ae",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 24647
+},
+{
+"cell": [
+120,
+1018
+],
+"box": [
+6.0,
+50.9,
+6.05,
+50.95
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.0%2C50.9%2C6.05%2C50.95",
+"boxes_asked": [
+[
+6.0,
+50.9,
+6.05,
+50.95
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:58:50+00:00",
+"rows": 11823,
+"holes": [],
+"file": "120_1018.ndjson.gz",
+"bytes": 364238,
+"sha256": "fa6f11053c802d663d819da97cb877f913529cabe178b4a2576c1802842e12e2",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 11823
+},
+{
+"cell": [
+121,
+1018
+],
+"box": [
+6.05,
+50.9,
+6.1,
+50.95
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.05%2C50.9%2C6.1%2C50.95",
+"boxes_asked": [
+[
+6.05,
+50.9,
+6.1,
+50.95
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:59:03+00:00",
+"rows": 2687,
+"holes": [],
+"file": "121_1018.ndjson.gz",
+"bytes": 72441,
+"sha256": "8e21864eafb0963ad8004060c2823b5e276b6c4dffac85de2b66643a770b4dbb",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 2687
+},
+{
+"cell": [
+122,
+1018
+],
+"box": [
+6.1,
+50.9,
+6.15,
+50.95
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.1%2C50.9%2C6.15%2C50.95",
+"boxes_asked": [
+[
+6.1,
+50.9,
+6.15,
+50.95
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:58:56+00:00",
+"rows": 0,
+"holes": [],
+"file": "122_1018.ndjson.gz",
+"bytes": 49,
+"sha256": "8948d907647f998dd074ab5429318a44d3e7c44212907b5ba86d8f46cc9a9010",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+123,
+1018
+],
+"box": [
+6.15,
+50.9,
+6.2,
+50.95
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.15%2C50.9%2C6.2%2C50.95",
+"boxes_asked": [
+[
+6.15,
+50.9,
+6.2,
+50.95
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:58:56+00:00",
+"rows": 0,
+"holes": [],
+"file": "123_1018.ndjson.gz",
+"bytes": 49,
+"sha256": "e3e3a5cd9769a5292a65ed664c7e7878ad72d376f8469c6e967589cb4cc7e982",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+124,
+1018
+],
+"box": [
+6.2,
+50.9,
+6.25,
+50.95
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.2%2C50.9%2C6.25%2C50.95",
+"boxes_asked": [
+[
+6.2,
+50.9,
+6.25,
+50.95
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:58:56+00:00",
+"rows": 0,
+"holes": [],
+"file": "124_1018.ndjson.gz",
+"bytes": 49,
+"sha256": "cdd276db3927039fbe728e79fd1f2761f6890c9166d2c416558807a4b6a2b992",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+111,
+1019
+],
+"box": [
+5.55,
+50.95,
+5.6,
+51.0
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.55%2C50.95%2C5.6%2C51.0",
+"boxes_asked": [
+[
+5.55,
+50.95,
+5.6,
+51.0
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:58:57+00:00",
+"rows": 0,
+"holes": [],
+"file": "111_1019.ndjson.gz",
+"bytes": 49,
+"sha256": "e5bb66ccf369e825ee0e0ad23f905d4dcbd25ad0a4e3d28060fc21742d95d1fb",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+112,
+1019
+],
+"box": [
+5.6,
+50.95,
+5.65,
+51.0
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.6%2C50.95%2C5.65%2C51.0",
+"boxes_asked": [
+[
+5.6,
+50.95,
+5.65,
+51.0
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:58:57+00:00",
+"rows": 0,
+"holes": [],
+"file": "112_1019.ndjson.gz",
+"bytes": 49,
+"sha256": "d19bd990ec85fff85ef9ed94a8731f897a1aae6c09307799fd9030f6a4952de9",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+113,
+1019
+],
+"box": [
+5.65,
+50.95,
+5.7,
+51.0
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.65%2C50.95%2C5.7%2C51.0",
+"boxes_asked": [
+[
+5.65,
+50.95,
+5.7,
+51.0
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:58:57+00:00",
+"rows": 0,
+"holes": [],
+"file": "113_1019.ndjson.gz",
+"bytes": 49,
+"sha256": "2be0bcdb7428042770d2a0126fbe7e88c5678bc53c851489cfad54286ac0bba0",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+114,
+1019
+],
+"box": [
+5.7,
+50.95,
+5.75,
+51.0
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.7%2C50.95%2C5.75%2C51.0",
+"boxes_asked": [
+[
+5.7,
+50.95,
+5.75,
+51.0
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:59:10+00:00",
+"rows": 625,
+"holes": [],
+"file": "114_1019.ndjson.gz",
+"bytes": 16225,
+"sha256": "9c138a4b88fdd5516d2f403ca6440b518491e509d05b1851371ef4e3ee34f0ec",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 625
+},
+{
+"cell": [
+115,
+1019
+],
+"box": [
+5.75,
+50.95,
+5.8,
+51.0
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.75%2C50.95%2C5.8%2C51.0",
+"boxes_asked": [
+[
+5.75,
+50.95,
+5.8,
+51.0
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:59:57+00:00",
+"rows": 10326,
+"holes": [],
+"file": "115_1019.ndjson.gz",
+"bytes": 269189,
+"sha256": "3b372f695a545c93dabdc8ce01a080809f6863524bfff598f21157fc4502296c",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 10326
+},
+{
+"cell": [
+116,
+1019
+],
+"box": [
+5.8,
+50.95,
+5.85,
+51.0
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.8%2C50.95%2C5.85%2C51.0",
+"boxes_asked": [
+[
+5.8,
+50.95,
+5.85,
+51.0
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:01:00+00:00",
+"rows": 22927,
+"holes": [],
+"file": "116_1019.ndjson.gz",
+"bytes": 573543,
+"sha256": "030180e631aa4b2c2a0e6b9f87319e5be6c3c23f67005775e6c0cab25da9643f",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 22927
+},
+{
+"cell": [
+117,
+1019
+],
+"box": [
+5.85,
+50.95,
+5.9,
+51.0
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.85%2C50.95%2C5.9%2C51.0",
+"boxes_asked": [
+[
+5.85,
+50.95,
+5.9,
+51.0
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:29:54+00:00",
+"rows": 14915,
+"holes": [],
+"file": "117_1019.ndjson.gz",
+"bytes": 363989,
+"sha256": "1e9e0a23869db5614765075f8c5d9cf019e6f0e1722bef53268f9b113c8eb270",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 14915
+},
+{
+"cell": [
+118,
+1019
+],
+"box": [
+5.9,
+50.95,
+5.95,
+51.0
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.9%2C50.95%2C5.95%2C51.0",
+"boxes_asked": [
+[
+5.9,
+50.95,
+5.95,
+51.0
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:01:16+00:00",
+"rows": 3356,
+"holes": [],
+"file": "118_1019.ndjson.gz",
+"bytes": 89083,
+"sha256": "6d2b2efc98ced5ee29b642fb18ce86d6fe6381b32ba7b5ea1022c04c6a9aec85",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 3356
+},
+{
+"cell": [
+119,
+1019
+],
+"box": [
+5.95,
+50.95,
+6.0,
+51.0
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.95%2C50.95%2C6.0%2C51.0",
+"boxes_asked": [
+[
+5.95,
+50.95,
+6.0,
+51.0
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:08:18+00:00",
+"rows": 6082,
+"holes": [],
+"file": "119_1019.ndjson.gz",
+"bytes": 153308,
+"sha256": "bd14bdcfe22c8d01cded21374bddd91a5889d81999a5acc125dbfa3b69fecce0",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 6082
+},
+{
+"cell": [
+120,
+1019
+],
+"box": [
+6.0,
+50.95,
+6.05,
+51.0
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.0%2C50.95%2C6.05%2C51.0",
+"boxes_asked": [
+[
+6.0,
+50.95,
+6.05,
+51.0
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:59:59+00:00",
+"rows": 51,
+"holes": [],
+"file": "120_1019.ndjson.gz",
+"bytes": 1663,
+"sha256": "3775a56559a8188f0f748970346364362e628f45bef2f9b116b66b6b44363ae8",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 51
+},
+{
+"cell": [
+121,
+1019
+],
+"box": [
+6.05,
+50.95,
+6.1,
+51.0
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.05%2C50.95%2C6.1%2C51.0",
+"boxes_asked": [
+[
+6.05,
+50.95,
+6.1,
+51.0
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:59:59+00:00",
+"rows": 0,
+"holes": [],
+"file": "121_1019.ndjson.gz",
+"bytes": 49,
+"sha256": "30145f02fce12d5bd39c814577d91ce892a0660cd59f1657d32d8f6a1a260edb",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+122,
+1019
+],
+"box": [
+6.1,
+50.95,
+6.15,
+51.0
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.1%2C50.95%2C6.15%2C51.0",
+"boxes_asked": [
+[
+6.1,
+50.95,
+6.15,
+51.0
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:59:59+00:00",
+"rows": 0,
+"holes": [],
+"file": "122_1019.ndjson.gz",
+"bytes": 49,
+"sha256": "cbfc22023c1d1b59cf6996ebcac9cae5a07622c5cb7d9ef5f3847dca8bf36d58",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+123,
+1019
+],
+"box": [
+6.15,
+50.95,
+6.2,
+51.0
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.15%2C50.95%2C6.2%2C51.0",
+"boxes_asked": [
+[
+6.15,
+50.95,
+6.2,
+51.0
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:00:00+00:00",
+"rows": 0,
+"holes": [],
+"file": "123_1019.ndjson.gz",
+"bytes": 49,
+"sha256": "ea6d87c54e0f0348a25bbf6083bc05a1a713c8bc33190d20384b1b51c519ced4",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+124,
+1019
+],
+"box": [
+6.2,
+50.95,
+6.25,
+51.0
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.2%2C50.95%2C6.25%2C51.0",
+"boxes_asked": [
+[
+6.2,
+50.95,
+6.25,
+51.0
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:00:00+00:00",
+"rows": 0,
+"holes": [],
+"file": "124_1019.ndjson.gz",
+"bytes": 49,
+"sha256": "067a6b25e13810b5b5f0bcadcc1935a1f79f55e4e51b66565d6603c22ba29a25",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+111,
+1020
+],
+"box": [
+5.55,
+51.0,
+5.6,
+51.05
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.55%2C51.0%2C5.6%2C51.05",
+"boxes_asked": [
+[
+5.55,
+51.0,
+5.6,
+51.05
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:00:00+00:00",
+"rows": 0,
+"holes": [],
+"file": "111_1020.ndjson.gz",
+"bytes": 49,
+"sha256": "3a45e15c2983dd2aef4f681805b8134d6caf00240200842deba71b9243b64d3a",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+112,
+1020
+],
+"box": [
+5.6,
+51.0,
+5.65,
+51.05
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.6%2C51.0%2C5.65%2C51.05",
+"boxes_asked": [
+[
+5.6,
+51.0,
+5.65,
+51.05
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:00:00+00:00",
+"rows": 0,
+"holes": [],
+"file": "112_1020.ndjson.gz",
+"bytes": 49,
+"sha256": "d0bbf381deee043f95e5ee4ccb385387c930feb7bd1d80d0a45162a71ec11b2c",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+113,
+1020
+],
+"box": [
+5.65,
+51.0,
+5.7,
+51.05
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.65%2C51.0%2C5.7%2C51.05",
+"boxes_asked": [
+[
+5.65,
+51.0,
+5.7,
+51.05
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:00:00+00:00",
+"rows": 0,
+"holes": [],
+"file": "113_1020.ndjson.gz",
+"bytes": 49,
+"sha256": "b0c82881c027d8c6b59e9a45da1685239740ddc6d637d88986d26dc687e7b8e3",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+114,
+1020
+],
+"box": [
+5.7,
+51.0,
+5.75,
+51.05
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.7%2C51.0%2C5.75%2C51.05",
+"boxes_asked": [
+[
+5.7,
+51.0,
+5.75,
+51.05
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:00:00+00:00",
+"rows": 0,
+"holes": [],
+"file": "114_1020.ndjson.gz",
+"bytes": 49,
+"sha256": "a8fc57437118119faf9a6c5c2bdde7fb3dcf2afbd014f409f98c26c5462b886b",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+115,
+1020
+],
+"box": [
+5.75,
+51.0,
+5.8,
+51.05
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.75%2C51.0%2C5.8%2C51.05",
+"boxes_asked": [
+[
+5.75,
+51.0,
+5.8,
+51.05
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:01:45+00:00",
+"rows": 3613,
+"holes": [],
+"file": "115_1020.ndjson.gz",
+"bytes": 92971,
+"sha256": "28a69d1422e7545ebe8da3877a83c68a59888be1f21afd9f67deef16e989f7e0",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 3613
+},
+{
+"cell": [
+116,
+1020
+],
+"box": [
+5.8,
+51.0,
+5.85,
+51.05
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.8%2C51.0%2C5.85%2C51.05",
+"boxes_asked": [
+[
+5.8,
+51.0,
+5.85,
+51.05
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:09:30+00:00",
+"rows": 7305,
+"holes": [],
+"file": "116_1020.ndjson.gz",
+"bytes": 189691,
+"sha256": "6b99159e4ceb020df5953044b18ae1a606aa816586596cec665b9835d8a0a14e",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 7305
+},
+{
+"cell": [
+117,
+1020
+],
+"box": [
+5.85,
+51.0,
+5.9,
+51.05
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.85%2C51.0%2C5.9%2C51.05",
+"boxes_asked": [
+[
+5.85,
+51.0,
+5.9,
+51.05
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:02:53+00:00",
+"rows": 13769,
+"holes": [],
+"file": "117_1020.ndjson.gz",
+"bytes": 329521,
+"sha256": "5751b29d6ba43eed1a16ba81045bcc251652e189b392f2efaaa9f50fee311885",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 13769
+},
+{
+"cell": [
+118,
+1020
+],
+"box": [
+5.9,
+51.0,
+5.95,
+51.05
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.9%2C51.0%2C5.95%2C51.05",
+"boxes_asked": [
+[
+5.9,
+51.0,
+5.95,
+51.05
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:01:17+00:00",
+"rows": 220,
+"holes": [],
+"file": "118_1020.ndjson.gz",
+"bytes": 5804,
+"sha256": "f71ddccdb192854faffa6a2f2d87c08fd4fdda35a1bcbc1abf6e28aa986f36db",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 220
+},
+{
+"cell": [
+119,
+1020
+],
+"box": [
+5.95,
+51.0,
+6.0,
+51.05
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.95%2C51.0%2C6.0%2C51.05",
+"boxes_asked": [
+[
+5.95,
+51.0,
+6.0,
+51.05
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:01:18+00:00",
+"rows": 113,
+"holes": [],
+"file": "119_1020.ndjson.gz",
+"bytes": 3248,
+"sha256": "6d100d9ab4a7de8e81710110ea69d6f684b6302c2958eb07f7da345ac32eab91",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 113
+},
+{
+"cell": [
+120,
+1020
+],
+"box": [
+6.0,
+51.0,
+6.05,
+51.05
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.0%2C51.0%2C6.05%2C51.05",
+"boxes_asked": [
+[
+6.0,
+51.0,
+6.05,
+51.05
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:01:19+00:00",
+"rows": 0,
+"holes": [],
+"file": "120_1020.ndjson.gz",
+"bytes": 49,
+"sha256": "7531e3c6a1ae38d04c1675f7ba47a04195f8a9b1f58bcde0b315338741bb7dcd",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+121,
+1020
+],
+"box": [
+6.05,
+51.0,
+6.1,
+51.05
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.05%2C51.0%2C6.1%2C51.05",
+"boxes_asked": [
+[
+6.05,
+51.0,
+6.1,
+51.05
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:01:19+00:00",
+"rows": 0,
+"holes": [],
+"file": "121_1020.ndjson.gz",
+"bytes": 49,
+"sha256": "5b8c237b814fa4f0acfca742711fcf9ee7ccf9b3ec15c58f59e5846a7970d10f",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+122,
+1020
+],
+"box": [
+6.1,
+51.0,
+6.15,
+51.05
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.1%2C51.0%2C6.15%2C51.05",
+"boxes_asked": [
+[
+6.1,
+51.0,
+6.15,
+51.05
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:01:19+00:00",
+"rows": 0,
+"holes": [],
+"file": "122_1020.ndjson.gz",
+"bytes": 49,
+"sha256": "81a0f40b2657a164475dbaf467958e11ad4c086d603d42fc4e9934f5713c3a6c",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+123,
+1020
+],
+"box": [
+6.15,
+51.0,
+6.2,
+51.05
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.15%2C51.0%2C6.2%2C51.05",
+"boxes_asked": [
+[
+6.15,
+51.0,
+6.2,
+51.05
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:01:19+00:00",
+"rows": 0,
+"holes": [],
+"file": "123_1020.ndjson.gz",
+"bytes": 49,
+"sha256": "93f53be3644b035f14308b3fc8b7f991357ad63fb702d0e75f6d8da3a4591731",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+124,
+1020
+],
+"box": [
+6.2,
+51.0,
+6.25,
+51.05
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.2%2C51.0%2C6.25%2C51.05",
+"boxes_asked": [
+[
+6.2,
+51.0,
+6.25,
+51.05
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:01:20+00:00",
+"rows": 0,
+"holes": [],
+"file": "124_1020.ndjson.gz",
+"bytes": 49,
+"sha256": "be1800b364f71c104e6b42ff4afb1364ea2270935397a48cbc0751c0b950456e",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+111,
+1021
+],
+"box": [
+5.55,
+51.05,
+5.6,
+51.1
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.55%2C51.05%2C5.6%2C51.1",
+"boxes_asked": [
+[
+5.55,
+51.05,
+5.6,
+51.1
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:01:20+00:00",
+"rows": 0,
+"holes": [],
+"file": "111_1021.ndjson.gz",
+"bytes": 49,
+"sha256": "711d893c9591ecf1643cdacaedcc25c6c5012cc29e2ce93586f5829d150d8ab7",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+112,
+1021
+],
+"box": [
+5.6,
+51.05,
+5.65,
+51.1
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.6%2C51.05%2C5.65%2C51.1",
+"boxes_asked": [
+[
+5.6,
+51.05,
+5.65,
+51.1
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:01:20+00:00",
+"rows": 0,
+"holes": [],
+"file": "112_1021.ndjson.gz",
+"bytes": 49,
+"sha256": "56f260bac6a789f78d241d70c295c2e509a015d79510478b38436eede381e3fc",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+113,
+1021
+],
+"box": [
+5.65,
+51.05,
+5.7,
+51.1
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.65%2C51.05%2C5.7%2C51.1",
+"boxes_asked": [
+[
+5.65,
+51.05,
+5.7,
+51.1
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:01:20+00:00",
+"rows": 0,
+"holes": [],
+"file": "113_1021.ndjson.gz",
+"bytes": 49,
+"sha256": "5f4c11b54600c770425f822d7ad35dffb60998c9f5b0b057a2d85a2e85585507",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+114,
+1021
+],
+"box": [
+5.7,
+51.05,
+5.75,
+51.1
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.7%2C51.05%2C5.75%2C51.1",
+"boxes_asked": [
+[
+5.7,
+51.05,
+5.75,
+51.1
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:01:20+00:00",
+"rows": 0,
+"holes": [],
+"file": "114_1021.ndjson.gz",
+"bytes": 49,
+"sha256": "bdef28c9b95e222cd2608e563aac3797349b42d8b1c5e2679a60b26884610ef9",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+115,
+1021
+],
+"box": [
+5.75,
+51.05,
+5.8,
+51.1
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.75%2C51.05%2C5.8%2C51.1",
+"boxes_asked": [
+[
+5.75,
+51.05,
+5.8,
+51.1
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:01:22+00:00",
+"rows": 27,
+"holes": [],
+"file": "115_1021.ndjson.gz",
+"bytes": 991,
+"sha256": "2e46232859a5c9100abf1fd6b092ece765442e3b2d2943b8fd6b51e6267a4329",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 27
+},
+{
+"cell": [
+116,
+1021
+],
+"box": [
+5.8,
+51.05,
+5.85,
+51.1
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.8%2C51.05%2C5.85%2C51.1",
+"boxes_asked": [
+[
+5.8,
+51.05,
+5.85,
+51.1
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:02:21+00:00",
+"rows": 2014,
+"holes": [],
+"file": "116_1021.ndjson.gz",
+"bytes": 54208,
+"sha256": "724c91e51a97cbe93b7df481fed2ecefd496816f9c98324246c0b8a8ca001bdb",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 2014
+},
+{
+"cell": [
+117,
+1021
+],
+"box": [
+5.85,
+51.05,
+5.9,
+51.1
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.85%2C51.05%2C5.9%2C51.1",
+"boxes_asked": [
+[
+5.85,
+51.05,
+5.9,
+51.1
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:09:33+00:00",
+"rows": 6783,
+"holes": [],
+"file": "117_1021.ndjson.gz",
+"bytes": 182196,
+"sha256": "155f1efee8d417954e83ea931f0632c8c0fa8b2cb5413cd3bddfd6b01d7ddb10",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 6783
+},
+{
+"cell": [
+118,
+1021
+],
+"box": [
+5.9,
+51.05,
+5.95,
+51.1
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.9%2C51.05%2C5.95%2C51.1",
+"boxes_asked": [
+[
+5.9,
+51.05,
+5.95,
+51.1
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:02:42+00:00",
+"rows": 683,
+"holes": [],
+"file": "118_1021.ndjson.gz",
+"bytes": 18821,
+"sha256": "e3f53eea0539ff96565fb6b4e20ef377889cfa73f1ac46466144ee0c664359b9",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 683
+},
+{
+"cell": [
+119,
+1021
+],
+"box": [
+5.95,
+51.05,
+6.0,
+51.1
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.95%2C51.05%2C6.0%2C51.1",
+"boxes_asked": [
+[
+5.95,
+51.05,
+6.0,
+51.1
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:03:05+00:00",
+"rows": 1102,
+"holes": [],
+"file": "119_1021.ndjson.gz",
+"bytes": 29714,
+"sha256": "1c8f2e4953aa08f569272f43b7fe3c7604670775f0514555c0f75c70564626ee",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 1102
+},
+{
+"cell": [
+120,
+1021
+],
+"box": [
+6.0,
+51.05,
+6.05,
+51.1
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.0%2C51.05%2C6.05%2C51.1",
+"boxes_asked": [
+[
+6.0,
+51.05,
+6.05,
+51.1
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:02:54+00:00",
+"rows": 25,
+"holes": [],
+"file": "120_1021.ndjson.gz",
+"bytes": 1031,
+"sha256": "9d30bec1dff4cce1aaa9f45ad1db2324d0027794ad6eae7acc36f289ddd82c3c",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 25
+},
+{
+"cell": [
+121,
+1021
+],
+"box": [
+6.05,
+51.05,
+6.1,
+51.1
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.05%2C51.05%2C6.1%2C51.1",
+"boxes_asked": [
+[
+6.05,
+51.05,
+6.1,
+51.1
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:02:54+00:00",
+"rows": 0,
+"holes": [],
+"file": "121_1021.ndjson.gz",
+"bytes": 49,
+"sha256": "0f6b85c31221c4fc979131bbd96ae5de575dcaa539c86290f642e419c0cd5f18",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+122,
+1021
+],
+"box": [
+6.1,
+51.05,
+6.15,
+51.1
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.1%2C51.05%2C6.15%2C51.1",
+"boxes_asked": [
+[
+6.1,
+51.05,
+6.15,
+51.1
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:02:54+00:00",
+"rows": 0,
+"holes": [],
+"file": "122_1021.ndjson.gz",
+"bytes": 49,
+"sha256": "a99ca4e2b13e209165010effce3f852fe442c608a5ead70f5dadad5062514524",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+123,
+1021
+],
+"box": [
+6.15,
+51.05,
+6.2,
+51.1
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.15%2C51.05%2C6.2%2C51.1",
+"boxes_asked": [
+[
+6.15,
+51.05,
+6.2,
+51.1
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:02:55+00:00",
+"rows": 0,
+"holes": [],
+"file": "123_1021.ndjson.gz",
+"bytes": 49,
+"sha256": "723261acac79e761c3aa10b0336df1710ba2ddcdeea56be9b707abb2d8f976bc",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+124,
+1021
+],
+"box": [
+6.2,
+51.05,
+6.25,
+51.1
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.2%2C51.05%2C6.25%2C51.1",
+"boxes_asked": [
+[
+6.2,
+51.05,
+6.25,
+51.1
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:02:55+00:00",
+"rows": 0,
+"holes": [],
+"file": "124_1021.ndjson.gz",
+"bytes": 49,
+"sha256": "ad5538a3632200bd6da1d414e00ac6ef2804deed03c1983e1292351aa37a963e",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+111,
+1022
+],
+"box": [
+5.55,
+51.1,
+5.6,
+51.15
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.55%2C51.1%2C5.6%2C51.15",
+"boxes_asked": [
+[
+5.55,
+51.1,
+5.6,
+51.15
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:02:55+00:00",
+"rows": 0,
+"holes": [],
+"file": "111_1022.ndjson.gz",
+"bytes": 49,
+"sha256": "033bc9a67bb86f0de85de93fa8babf9653f8e8b4f6c164321d71979bba4e2a1e",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+112,
+1022
+],
+"box": [
+5.6,
+51.1,
+5.65,
+51.15
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.6%2C51.1%2C5.65%2C51.15",
+"boxes_asked": [
+[
+5.6,
+51.1,
+5.65,
+51.15
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:02:55+00:00",
+"rows": 0,
+"holes": [],
+"file": "112_1022.ndjson.gz",
+"bytes": 49,
+"sha256": "d43ce8ad6fc912fd87f4258afbb550835eb60dd9540f805907aae477f5f5c4b1",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+113,
+1022
+],
+"box": [
+5.65,
+51.1,
+5.7,
+51.15
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.65%2C51.1%2C5.7%2C51.15",
+"boxes_asked": [
+[
+5.65,
+51.1,
+5.7,
+51.15
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:02:55+00:00",
+"rows": 0,
+"holes": [],
+"file": "113_1022.ndjson.gz",
+"bytes": 49,
+"sha256": "e5ebb10e772d546d2cfa21b56a9148d15e06e9545325a8c019ef2c60420ed318",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+114,
+1022
+],
+"box": [
+5.7,
+51.1,
+5.75,
+51.15
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.7%2C51.1%2C5.75%2C51.15",
+"boxes_asked": [
+[
+5.7,
+51.1,
+5.75,
+51.15
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:02:55+00:00",
+"rows": 0,
+"holes": [],
+"file": "114_1022.ndjson.gz",
+"bytes": 49,
+"sha256": "18c70d6db548b10a85959e783ce4a475699b57125b6e355e6a996b2a78675331",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+115,
+1022
+],
+"box": [
+5.75,
+51.1,
+5.8,
+51.15
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.75%2C51.1%2C5.8%2C51.15",
+"boxes_asked": [
+[
+5.75,
+51.1,
+5.8,
+51.15
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:02:56+00:00",
+"rows": 0,
+"holes": [],
+"file": "115_1022.ndjson.gz",
+"bytes": 49,
+"sha256": "063072e906a61c48558a78a2d205651ded83c22e379fee7e5e9b283d2b5b687e",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+116,
+1022
+],
+"box": [
+5.8,
+51.1,
+5.85,
+51.15
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.8%2C51.1%2C5.85%2C51.15",
+"boxes_asked": [
+[
+5.8,
+51.1,
+5.85,
+51.15
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:04:44+00:00",
+"rows": 1150,
+"holes": [],
+"file": "116_1022.ndjson.gz",
+"bytes": 31493,
+"sha256": "096f0065b5e7450f4e5ed70a2b7c3cb14d4d87c17aa4add072a3275ae9a4d0b8",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 1150
+},
+{
+"cell": [
+117,
+1022
+],
+"box": [
+5.85,
+51.1,
+5.9,
+51.15
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.85%2C51.1%2C5.9%2C51.15",
+"boxes_asked": [
+[
+5.85,
+51.1,
+5.9,
+51.15
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:06:03+00:00",
+"rows": 10119,
+"holes": [],
+"file": "117_1022.ndjson.gz",
+"bytes": 267918,
+"sha256": "1c6866a0ff954b3144f192beed128650353e6401325d7785a50f20de55d032d4",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 10119
+},
+{
+"cell": [
+118,
+1022
+],
+"box": [
+5.9,
+51.1,
+5.95,
+51.15
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.9%2C51.1%2C5.95%2C51.15",
+"boxes_asked": [
+[
+5.9,
+51.1,
+5.95,
+51.15
+]
+],
+"served_at": null,
+"written": "2026-11-25T21:06:00+00:00",
+"rows": 2186,
+"holes": [],
+"file": "118_1022.ndjson.gz",
+"bytes": 60398,
+"sha256": "7797f1ee8ea1ae63daa144d19a56dabccf2e7cba4402d14d608d9ae7ec8aced0",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 2186
+},
+{
+"cell": [
+119,
+1022
+],
+"box": [
+5.95,
+51.1,
+6.0,
+51.15
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.95%2C51.1%2C6.0%2C51.15",
+"boxes_asked": [
+[
+5.95,
+51.1,
+6.0,
+51.15
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:14:09+00:00",
+"rows": 1196,
+"holes": [],
+"file": "119_1022.ndjson.gz",
+"bytes": 35133,
+"sha256": "457d9cc6d58e284f41e5774ac325d0787beb76de734929904c3a19d7a3b005c4",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 1196
+},
+{
+"cell": [
+120,
+1022
+],
+"box": [
+6.0,
+51.1,
+6.05,
+51.15
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.0%2C51.1%2C6.05%2C51.15",
+"boxes_asked": [
+[
+6.0,
+51.1,
+6.05,
+51.15
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:19:23+00:00",
+"rows": 3629,
+"holes": [],
+"file": "120_1022.ndjson.gz",
+"bytes": 110662,
+"sha256": "42c65af26d5ff813e77998fe7077271003ab0b9c440d4e0585bca7dd84b0e85d",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 3629
+},
+{
+"cell": [
+121,
+1022
+],
+"box": [
+6.05,
+51.1,
+6.1,
+51.15
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.05%2C51.1%2C6.1%2C51.15",
+"boxes_asked": [
+[
+6.05,
+51.1,
+6.1,
+51.15
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:14:00+00:00",
+"rows": 1286,
+"holes": [],
+"file": "121_1022.ndjson.gz",
+"bytes": 37548,
+"sha256": "b605248d4bbcf3d5db9516a0100d518ab11567aab99f9de7e84ac8d6da48da3f",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 1286
+},
+{
+"cell": [
+122,
+1022
+],
+"box": [
+6.1,
+51.1,
+6.15,
+51.15
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.1%2C51.1%2C6.15%2C51.15",
+"boxes_asked": [
+[
+6.1,
+51.1,
+6.15,
+51.15
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:13:42+00:00",
+"rows": 95,
+"holes": [],
+"file": "122_1022.ndjson.gz",
+"bytes": 2849,
+"sha256": "ada485949fcc7287d092b158212b66df13cf6d1f1c9c0fef4242b0cfd4d756a4",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 95
+},
+{
+"cell": [
+123,
+1022
+],
+"box": [
+6.15,
+51.1,
+6.2,
+51.15
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.15%2C51.1%2C6.2%2C51.15",
+"boxes_asked": [
+[
+6.15,
+51.1,
+6.2,
+51.15
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:13:40+00:00",
+"rows": 0,
+"holes": [],
+"file": "123_1022.ndjson.gz",
+"bytes": 49,
+"sha256": "70c7133105c5f39bc0cba14c21828b03809fa060a39956aaed1b607fd65e7141",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+124,
+1022
+],
+"box": [
+6.2,
+51.1,
+6.25,
+51.15
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.2%2C51.1%2C6.25%2C51.15",
+"boxes_asked": [
+[
+6.2,
+51.1,
+6.25,
+51.15
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:13:40+00:00",
+"rows": 0,
+"holes": [],
+"file": "124_1022.ndjson.gz",
+"bytes": 49,
+"sha256": "3359c2daacfaea05cb88a74ef2e1b539f37f073dac16257ad084a29e17c62652",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+111,
+1023
+],
+"box": [
+5.55,
+51.15,
+5.6,
+51.2
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.55%2C51.15%2C5.6%2C51.2",
+"boxes_asked": [
+[
+5.55,
+51.15,
+5.6,
+51.2
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:13:40+00:00",
+"rows": 0,
+"holes": [],
+"file": "111_1023.ndjson.gz",
+"bytes": 49,
+"sha256": "3ca9bf0de9a71edd1d70d7253a46b7b90548a211804d31774fbfe276d3b6667e",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+112,
+1023
+],
+"box": [
+5.6,
+51.15,
+5.65,
+51.2
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.6%2C51.15%2C5.65%2C51.2",
+"boxes_asked": [
+[
+5.6,
+51.15,
+5.65,
+51.2
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:13:40+00:00",
+"rows": 0,
+"holes": [],
+"file": "112_1023.ndjson.gz",
+"bytes": 49,
+"sha256": "6543cbe56a18a9c4c9c9c1415fbf340c7edb11eed5b883915eefd4f3a530167b",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+113,
+1023
+],
+"box": [
+5.65,
+51.15,
+5.7,
+51.2
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.65%2C51.15%2C5.7%2C51.2",
+"boxes_asked": [
+[
+5.65,
+51.15,
+5.7,
+51.2
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:13:43+00:00",
+"rows": 196,
+"holes": [],
+"file": "113_1023.ndjson.gz",
+"bytes": 5392,
+"sha256": "95c2ffaf941dbf16435ded2df32496ce72b91b6948a6191253a2e123b9cfc12d",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 196
+},
+{
+"cell": [
+114,
+1023
+],
+"box": [
+5.7,
+51.15,
+5.75,
+51.2
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.7%2C51.15%2C5.75%2C51.2",
+"boxes_asked": [
+[
+5.7,
+51.15,
+5.75,
+51.2
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:15:29+00:00",
+"rows": 2628,
+"holes": [],
+"file": "114_1023.ndjson.gz",
+"bytes": 64640,
+"sha256": "a7089ae6f18fb75878aa3fb3da53de5023dae2adbbf73221b861412ffbf48268",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 2628
+},
+{
+"cell": [
+115,
+1023
+],
+"box": [
+5.75,
+51.15,
+5.8,
+51.2
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.75%2C51.15%2C5.8%2C51.2",
+"boxes_asked": [
+[
+5.75,
+51.15,
+5.8,
+51.2
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:13:48+00:00",
+"rows": 360,
+"holes": [],
+"file": "115_1023.ndjson.gz",
+"bytes": 9874,
+"sha256": "5c70d716b3a69edaf3a79f38fea35068de7c8ef574d0484a790a5a87252a4beb",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 360
+},
+{
+"cell": [
+116,
+1023
+],
+"box": [
+5.8,
+51.15,
+5.85,
+51.2
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.8%2C51.15%2C5.85%2C51.2",
+"boxes_asked": [
+[
+5.8,
+51.15,
+5.85,
+51.2
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:14:53+00:00",
+"rows": 3462,
+"holes": [],
+"file": "116_1023.ndjson.gz",
+"bytes": 90582,
+"sha256": "c4a8a2d69fd6c7e10e469505d32b5a6ce94c2a9399d156570992fb34947dfb15",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 3462
+},
+{
+"cell": [
+117,
+1023
+],
+"box": [
+5.85,
+51.15,
+5.9,
+51.2
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.85%2C51.15%2C5.9%2C51.2",
+"boxes_asked": [
+[
+5.85,
+51.15,
+5.9,
+51.2
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:16:13+00:00",
+"rows": 4864,
+"holes": [],
+"file": "117_1023.ndjson.gz",
+"bytes": 129853,
+"sha256": "04610f45835749edc94a02e357ff861486585c5d10cc02e727965a0952b1924a",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 4864
+},
+{
+"cell": [
+118,
+1023
+],
+"box": [
+5.9,
+51.15,
+5.95,
+51.2
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.9%2C51.15%2C5.95%2C51.2",
+"boxes_asked": [
+[
+5.9,
+51.15,
+5.95,
+51.2
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:16:54+00:00",
+"rows": 3559,
+"holes": [],
+"file": "118_1023.ndjson.gz",
+"bytes": 95324,
+"sha256": "4319c70ec690943efddd53e4b02e2dff1faa122fa1f60befe6124fa5f7ba75db",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 3559
+},
+{
+"cell": [
+119,
+1023
+],
+"box": [
+5.95,
+51.15,
+6.0,
+51.2
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.95%2C51.15%2C6.0%2C51.2",
+"boxes_asked": [
+[
+5.95,
+51.15,
+6.0,
+51.2
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:16:55+00:00",
+"rows": 17237,
+"holes": [],
+"file": "119_1023.ndjson.gz",
+"bytes": 459321,
+"sha256": "9a14bcfbf8f8532e8d9b80c889ee53d316476e2795c78e5b92c5de34005a8c76",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 17237
+},
+{
+"cell": [
+120,
+1023
+],
+"box": [
+6.0,
+51.15,
+6.05,
+51.2
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.0%2C51.15%2C6.05%2C51.2",
+"boxes_asked": [
+[
+6.0,
+51.15,
+6.05,
+51.2
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:17:03+00:00",
+"rows": 13925,
+"holes": [],
+"file": "120_1023.ndjson.gz",
+"bytes": 369672,
+"sha256": "82e33bde670a974bc1dde2905fd46308e1d4e89c27bbfd0eba2a342b5df612cf",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 13925
+},
+{
+"cell": [
+121,
+1023
+],
+"box": [
+6.05,
+51.15,
+6.1,
+51.2
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.05%2C51.15%2C6.1%2C51.2",
+"boxes_asked": [
+[
+6.05,
+51.15,
+6.1,
+51.2
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:19:36+00:00",
+"rows": 2530,
+"holes": [],
+"file": "121_1023.ndjson.gz",
+"bytes": 75048,
+"sha256": "bb6c4cd90f89eea51bd82f71984aa33c316b760ae4ef9ae5b80edad7410540a5",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 2530
+},
+{
+"cell": [
+122,
+1023
+],
+"box": [
+6.1,
+51.15,
+6.15,
+51.2
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.1%2C51.15%2C6.15%2C51.2",
+"boxes_asked": [
+[
+6.1,
+51.15,
+6.15,
+51.2
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:16:55+00:00",
+"rows": 4,
+"holes": [],
+"file": "122_1023.ndjson.gz",
+"bytes": 370,
+"sha256": "6be8da89827a09682b6e8b92d0de4532ee2d18b28d7fea267af4007c7fcc480b",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 4
+},
+{
+"cell": [
+123,
+1023
+],
+"box": [
+6.15,
+51.15,
+6.2,
+51.2
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.15%2C51.15%2C6.2%2C51.2",
+"boxes_asked": [
+[
+6.15,
+51.15,
+6.2,
+51.2
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:16:59+00:00",
+"rows": 108,
+"holes": [],
+"file": "123_1023.ndjson.gz",
+"bytes": 3066,
+"sha256": "064576d2cc918befee2d1d3d22e3a525cb4e60193e36be30d417381e985a4dfc",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 108
+},
+{
+"cell": [
+124,
+1023
+],
+"box": [
+6.2,
+51.15,
+6.25,
+51.2
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.2%2C51.15%2C6.25%2C51.2",
+"boxes_asked": [
+[
+6.2,
+51.15,
+6.25,
+51.2
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:16:55+00:00",
+"rows": 0,
+"holes": [],
+"file": "124_1023.ndjson.gz",
+"bytes": 49,
+"sha256": "e913f3d55e6aa6f23e1918777e50df99c3f705745afed7e07ed20a38187afab5",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+111,
+1024
+],
+"box": [
+5.55,
+51.2,
+5.6,
+51.25
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.55%2C51.2%2C5.6%2C51.25",
+"boxes_asked": [
+[
+5.55,
+51.2,
+5.6,
+51.25
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:26:58+00:00",
+"rows": 1157,
+"holes": [],
+"file": "111_1024.ndjson.gz",
+"bytes": 31028,
+"sha256": "5aaaa4f3c99ce5b2840f4036b27a492a077c3eaa97733fabf389d8e05bb43eb1",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 3
+},
+{
+"cell": [
+112,
+1024
+],
+"box": [
+5.6,
+51.2,
+5.65,
+51.25
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.6%2C51.2%2C5.65%2C51.25",
+"boxes_asked": [
+[
+5.6,
+51.2,
+5.65,
+51.25
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:26:50+00:00",
+"rows": 135,
+"holes": [],
+"file": "112_1024.ndjson.gz",
+"bytes": 3995,
+"sha256": "8ab5fb475b9d845466b6b79d51946672d7ae89627069b0afa577c911600b42f2",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 86
+},
+{
+"cell": [
+113,
+1024
+],
+"box": [
+5.65,
+51.2,
+5.7,
+51.25
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.65%2C51.2%2C5.7%2C51.25",
+"boxes_asked": [
+[
+5.65,
+51.2,
+5.7,
+51.25
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:27:02+00:00",
+"rows": 3026,
+"holes": [],
+"file": "113_1024.ndjson.gz",
+"bytes": 75669,
+"sha256": "81bb7e22a70cf9097bed2ebcc64b4ea7d5c711b5e0732333c23fa8d76b02b01a",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 3026
+},
+{
+"cell": [
+114,
+1024
+],
+"box": [
+5.7,
+51.2,
+5.75,
+51.25
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.7%2C51.2%2C5.75%2C51.25",
+"boxes_asked": [
+[
+5.7,
+51.2,
+5.75,
+51.25
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:30:09+00:00",
+"rows": 6549,
+"holes": [],
+"file": "114_1024.ndjson.gz",
+"bytes": 157921,
+"sha256": "35d9a39e3a04c465ce88f49a65cac13643268e1cb6ce7aba617d9b2b4c5f542c",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 6549
+},
+{
+"cell": [
+115,
+1024
+],
+"box": [
+5.75,
+51.2,
+5.8,
+51.25
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.75%2C51.2%2C5.8%2C51.25",
+"boxes_asked": [
+[
+5.75,
+51.2,
+5.8,
+51.25
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:27:00+00:00",
+"rows": 1135,
+"holes": [],
+"file": "115_1024.ndjson.gz",
+"bytes": 30021,
+"sha256": "c02c9a169cb8edff6bd718e852d9f215ffed766d5437e11c22d1feef760d348f",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 1135
+},
+{
+"cell": [
+116,
+1024
+],
+"box": [
+5.8,
+51.2,
+5.85,
+51.25
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.8%2C51.2%2C5.85%2C51.25",
+"boxes_asked": [
+[
+5.8,
+51.2,
+5.85,
+51.25
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:27:02+00:00",
+"rows": 1159,
+"holes": [],
+"file": "116_1024.ndjson.gz",
+"bytes": 31239,
+"sha256": "4a566f9199700ae04d201da3d76b9f0356d4b24d2d92385aef0b7f4c39e2de05",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 1159
+},
+{
+"cell": [
+117,
+1024
+],
+"box": [
+5.85,
+51.2,
+5.9,
+51.25
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.85%2C51.2%2C5.9%2C51.25",
+"boxes_asked": [
+[
+5.85,
+51.2,
+5.9,
+51.25
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:26:59+00:00",
+"rows": 2753,
+"holes": [],
+"file": "117_1024.ndjson.gz",
+"bytes": 72567,
+"sha256": "72e9f78ad48dd35d636a6e3cb7458f862c5ca8dfc6790e905a6e8a2b57777dba",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 2753
+},
+{
+"cell": [
+118,
+1024
+],
+"box": [
+5.9,
+51.2,
+5.95,
+51.25
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.9%2C51.2%2C5.95%2C51.25",
+"boxes_asked": [
+[
+5.9,
+51.2,
+5.95,
+51.25
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:27:02+00:00",
+"rows": 2840,
+"holes": [],
+"file": "118_1024.ndjson.gz",
+"bytes": 74278,
+"sha256": "dc57be9533bb306bc274e743fb32c690edff00ef350923504eacf246988353d7",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 2840
+},
+{
+"cell": [
+119,
+1024
+],
+"box": [
+5.95,
+51.2,
+6.0,
+51.25
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.95%2C51.2%2C6.0%2C51.25",
+"boxes_asked": [
+[
+5.95,
+51.2,
+6.0,
+51.25
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:29:35+00:00",
+"rows": 3957,
+"holes": [],
+"file": "119_1024.ndjson.gz",
+"bytes": 104170,
+"sha256": "21e3e944dc30386d860e127d11e0eeba706b271324a8d585a522bdb990782d10",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 3957
+},
+{
+"cell": [
+120,
+1024
+],
+"box": [
+6.0,
+51.2,
+6.05,
+51.25
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.0%2C51.2%2C6.05%2C51.25",
+"boxes_asked": [
+[
+6.0,
+51.2,
+6.05,
+51.25
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:29:43+00:00",
+"rows": 6815,
+"holes": [],
+"file": "120_1024.ndjson.gz",
+"bytes": 180852,
+"sha256": "259c4b90d4c41acf5019dee0de7aa070f297b10b7f8aeba59b12fcf530535333",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 6815
+},
+{
+"cell": [
+121,
+1024
+],
+"box": [
+6.05,
+51.2,
+6.1,
+51.25
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.05%2C51.2%2C6.1%2C51.25",
+"boxes_asked": [
+[
+6.05,
+51.2,
+6.1,
+51.25
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:27:02+00:00",
+"rows": 631,
+"holes": [],
+"file": "121_1024.ndjson.gz",
+"bytes": 17242,
+"sha256": "b2e926a9c3b4151f3d2492718d579099fdcb3d4adfffa4a17fcbce8a17bdf98a",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 631
+},
+{
+"cell": [
+122,
+1024
+],
+"box": [
+6.1,
+51.2,
+6.15,
+51.25
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.1%2C51.2%2C6.15%2C51.25",
+"boxes_asked": [
+[
+6.1,
+51.2,
+6.15,
+51.25
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:16:55+00:00",
+"rows": 0,
+"holes": [],
+"file": "122_1024.ndjson.gz",
+"bytes": 49,
+"sha256": "21e7db69289cc64aa7e4fb06133f5614ac4bfc61b70db9a0043a69513fcf28b9",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+123,
+1024
+],
+"box": [
+6.15,
+51.2,
+6.2,
+51.25
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.15%2C51.2%2C6.2%2C51.25",
+"boxes_asked": [
+[
+6.15,
+51.2,
+6.2,
+51.25
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:16:55+00:00",
+"rows": 0,
+"holes": [],
+"file": "123_1024.ndjson.gz",
+"bytes": 49,
+"sha256": "8b3457de42353ee66409f4f8c30b8d0bab9b1cbc41257aee6adc1d67980f820b",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+124,
+1024
+],
+"box": [
+6.2,
+51.2,
+6.25,
+51.25
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.2%2C51.2%2C6.25%2C51.25",
+"boxes_asked": [
+[
+6.2,
+51.2,
+6.25,
+51.25
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:16:55+00:00",
+"rows": 0,
+"holes": [],
+"file": "124_1024.ndjson.gz",
+"bytes": 49,
+"sha256": "baa4ee9ba4b1a26028c5e0090dddc0f7c0ca51520c97d9ecba1b31d9fe26f807",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+111,
+1025
+],
+"box": [
+5.55,
+51.25,
+5.6,
+51.3
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.55%2C51.25%2C5.6%2C51.3",
+"boxes_asked": [
+[
+5.55,
+51.25,
+5.6,
+51.3
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:31:14+00:00",
+"rows": 6571,
+"holes": [],
+"file": "111_1025.ndjson.gz",
+"bytes": 176305,
+"sha256": "86eec31591c38ab09c059e7791206fa954892bf7a3c12c13358e8db4a74aa243",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+112,
+1025
+],
+"box": [
+5.6,
+51.25,
+5.65,
+51.3
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.6%2C51.25%2C5.65%2C51.3",
+"boxes_asked": [
+[
+5.6,
+51.25,
+5.65,
+51.3
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:27:08+00:00",
+"rows": 609,
+"holes": [],
+"file": "112_1025.ndjson.gz",
+"bytes": 15886,
+"sha256": "fc3fcbdd09d8d5d866e07c86ca1631886c28a9d3e6510545a5b0ea54bbf809b1",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 445
+},
+{
+"cell": [
+113,
+1025
+],
+"box": [
+5.65,
+51.25,
+5.7,
+51.3
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.65%2C51.25%2C5.7%2C51.3",
+"boxes_asked": [
+[
+5.65,
+51.25,
+5.7,
+51.3
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:28:15+00:00",
+"rows": 4552,
+"holes": [],
+"file": "113_1025.ndjson.gz",
+"bytes": 115952,
+"sha256": "ea64120323e66ffce49631356a87ff4309b1a79770baf65314bd5a5f34298b7f",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 4552
+},
+{
+"cell": [
+114,
+1025
+],
+"box": [
+5.7,
+51.25,
+5.75,
+51.3
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.7%2C51.25%2C5.75%2C51.3",
+"boxes_asked": [
+[
+5.7,
+51.25,
+5.75,
+51.3
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:28:03+00:00",
+"rows": 15528,
+"holes": [],
+"file": "114_1025.ndjson.gz",
+"bytes": 375307,
+"sha256": "106fb8a586068762136c09a33570de22d54557235d3da36ff7b658189c8b9552",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 15528
+},
+{
+"cell": [
+115,
+1025
+],
+"box": [
+5.75,
+51.25,
+5.8,
+51.3
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.75%2C51.25%2C5.8%2C51.3",
+"boxes_asked": [
+[
+5.75,
+51.25,
+5.8,
+51.3
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:29:48+00:00",
+"rows": 3825,
+"holes": [],
+"file": "115_1025.ndjson.gz",
+"bytes": 102210,
+"sha256": "0f66d44282ae32ec0c7a7dfdfa2faf4224b26da429f2f78b917cdf9a7c29d544",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 3825
+},
+{
+"cell": [
+116,
+1025
+],
+"box": [
+5.8,
+51.25,
+5.85,
+51.3
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.8%2C51.25%2C5.85%2C51.3",
+"boxes_asked": [
+[
+5.8,
+51.25,
+5.85,
+51.3
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:28:15+00:00",
+"rows": 285,
+"holes": [],
+"file": "116_1025.ndjson.gz",
+"bytes": 8166,
+"sha256": "9281489c20fae4a047c1b7bd147cb0f6c31d814098748210c3b60b1e48ef0472",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 285
+},
+{
+"cell": [
+117,
+1025
+],
+"box": [
+5.85,
+51.25,
+5.9,
+51.3
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.85%2C51.25%2C5.9%2C51.3",
+"boxes_asked": [
+[
+5.85,
+51.25,
+5.9,
+51.3
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:28:47+00:00",
+"rows": 1801,
+"holes": [],
+"file": "117_1025.ndjson.gz",
+"bytes": 47252,
+"sha256": "4f7fd8d47217bfe7f940522efb5b202bc1a921e56dadf28795faa48bd829d7b6",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 1801
+},
+{
+"cell": [
+118,
+1025
+],
+"box": [
+5.9,
+51.25,
+5.95,
+51.3
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.9%2C51.25%2C5.95%2C51.3",
+"boxes_asked": [
+[
+5.9,
+51.25,
+5.95,
+51.3
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:29:57+00:00",
+"rows": 3107,
+"holes": [],
+"file": "118_1025.ndjson.gz",
+"bytes": 81554,
+"sha256": "ad6e062972718522ee2861390d16aeaf7635f1ab53d1c81ccde8540f638641f5",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 3107
+},
+{
+"cell": [
+119,
+1025
+],
+"box": [
+5.95,
+51.25,
+6.0,
+51.3
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.95%2C51.25%2C6.0%2C51.3",
+"boxes_asked": [
+[
+5.95,
+51.25,
+6.0,
+51.3
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:29:58+00:00",
+"rows": 1713,
+"holes": [],
+"file": "119_1025.ndjson.gz",
+"bytes": 45087,
+"sha256": "64cdd74455c8d123d71a0b2ccff2c967a62c971d1d1a2462b04e9baff00e6012",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 1713
+},
+{
+"cell": [
+120,
+1025
+],
+"box": [
+6.0,
+51.25,
+6.05,
+51.3
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.0%2C51.25%2C6.05%2C51.3",
+"boxes_asked": [
+[
+6.0,
+51.25,
+6.05,
+51.3
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:30:10+00:00",
+"rows": 2262,
+"holes": [],
+"file": "120_1025.ndjson.gz",
+"bytes": 61778,
+"sha256": "5caa0da4e6d64445a8c5552595031f28a4dcdca3e3918d4834957166fe5f2c8c",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 2262
+},
+{
+"cell": [
+121,
+1025
+],
+"box": [
+6.05,
+51.25,
+6.1,
+51.3
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.05%2C51.25%2C6.1%2C51.3",
+"boxes_asked": [
+[
+6.05,
+51.25,
+6.1,
+51.3
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:35:52+00:00",
+"rows": 7790,
+"holes": [],
+"file": "121_1025.ndjson.gz",
+"bytes": 213458,
+"sha256": "a84251fd8a9b956ab789dc3046fbf4dd8bc0ad4115b85f5718d5b803552effa4",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 7790
+},
+{
+"cell": [
+122,
+1025
+],
+"box": [
+6.1,
+51.25,
+6.15,
+51.3
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.1%2C51.25%2C6.15%2C51.3",
+"boxes_asked": [
+[
+6.1,
+51.25,
+6.15,
+51.3
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:16:56+00:00",
+"rows": 148,
+"holes": [],
+"file": "122_1025.ndjson.gz",
+"bytes": 4474,
+"sha256": "95cbcb4e83d9b830f09567c8e9e3ded8bd5d4192d6a1a5406592d80867c92919",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 148
+},
+{
+"cell": [
+123,
+1025
+],
+"box": [
+6.15,
+51.25,
+6.2,
+51.3
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.15%2C51.25%2C6.2%2C51.3",
+"boxes_asked": [
+[
+6.15,
+51.25,
+6.2,
+51.3
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:16:56+00:00",
+"rows": 0,
+"holes": [],
+"file": "123_1025.ndjson.gz",
+"bytes": 49,
+"sha256": "02c4d54f43ddd6f53f2461e5fd07a3c2f0e57141da2cdfb06e34cc118e9c4d5e",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+124,
+1025
+],
+"box": [
+6.2,
+51.25,
+6.25,
+51.3
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.2%2C51.25%2C6.25%2C51.3",
+"boxes_asked": [
+[
+6.2,
+51.25,
+6.25,
+51.3
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:16:56+00:00",
+"rows": 0,
+"holes": [],
+"file": "124_1025.ndjson.gz",
+"bytes": 49,
+"sha256": "a7b6c03e203a0c4c0c51d4dfb383b6182246ad46e4eea040714996b47d5158f0",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+111,
+1026
+],
+"box": [
+5.55,
+51.3,
+5.6,
+51.35
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.55%2C51.3%2C5.6%2C51.35",
+"boxes_asked": [
+[
+5.55,
+51.3,
+5.6,
+51.35
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:31:06+00:00",
+"rows": 1785,
+"holes": [],
+"file": "111_1026.ndjson.gz",
+"bytes": 47058,
+"sha256": "b5b4564a6ee204e0150bdc7ea66e4ea97b01ac8e20ad7b94f9c2e50164c63d8b",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+112,
+1026
+],
+"box": [
+5.6,
+51.3,
+5.65,
+51.35
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.6%2C51.3%2C5.65%2C51.35",
+"boxes_asked": [
+[
+5.6,
+51.3,
+5.65,
+51.35
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:31:59+00:00",
+"rows": 3103,
+"holes": [],
+"file": "112_1026.ndjson.gz",
+"bytes": 81492,
+"sha256": "28dae2aee98a6e08cab5ff7ed5dcae6fe00962e454913fd6d58889f0b8fdbfed",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+113,
+1026
+],
+"box": [
+5.65,
+51.3,
+5.7,
+51.35
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.65%2C51.3%2C5.7%2C51.35",
+"boxes_asked": [
+[
+5.65,
+51.3,
+5.7,
+51.35
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:31:08+00:00",
+"rows": 349,
+"holes": [],
+"file": "113_1026.ndjson.gz",
+"bytes": 9712,
+"sha256": "b86a14aac6152bcbb75c6bf695f0064ead9190b33d29e3ce91eebf79ac231a62",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 2
+},
+{
+"cell": [
+114,
+1026
+],
+"box": [
+5.7,
+51.3,
+5.75,
+51.35
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.7%2C51.3%2C5.75%2C51.35",
+"boxes_asked": [
+[
+5.7,
+51.3,
+5.75,
+51.35
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:31:07+00:00",
+"rows": 416,
+"holes": [],
+"file": "114_1026.ndjson.gz",
+"bytes": 11822,
+"sha256": "70e62077f7b3a1d35b3e89c547c482ff4ed375cfe1f78f1b92c0b4de58e0bd60",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 110
+},
+{
+"cell": [
+115,
+1026
+],
+"box": [
+5.75,
+51.3,
+5.8,
+51.35
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.75%2C51.3%2C5.8%2C51.35",
+"boxes_asked": [
+[
+5.75,
+51.3,
+5.8,
+51.35
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:31:22+00:00",
+"rows": 802,
+"holes": [],
+"file": "115_1026.ndjson.gz",
+"bytes": 22104,
+"sha256": "ef7aad88c5a3cb827adbc68a3c9e686b4eebe2a7bbb4bb2877a224cd2dba7d90",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 763
+},
+{
+"cell": [
+116,
+1026
+],
+"box": [
+5.8,
+51.3,
+5.85,
+51.35
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.8%2C51.3%2C5.85%2C51.35",
+"boxes_asked": [
+[
+5.8,
+51.3,
+5.85,
+51.35
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:31:08+00:00",
+"rows": 328,
+"holes": [],
+"file": "116_1026.ndjson.gz",
+"bytes": 9255,
+"sha256": "5d06fdda0867595cf401d0cadc07951188b3f703be654b98d61723044cb1576f",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 328
+},
+{
+"cell": [
+117,
+1026
+],
+"box": [
+5.85,
+51.3,
+5.9,
+51.35
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.85%2C51.3%2C5.9%2C51.35",
+"boxes_asked": [
+[
+5.85,
+51.3,
+5.9,
+51.35
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:31:53+00:00",
+"rows": 3354,
+"holes": [],
+"file": "117_1026.ndjson.gz",
+"bytes": 85815,
+"sha256": "27370396e287564ba00565c0694297fa9f1f1c36192d87831918ffa06af36d66",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 3354
+},
+{
+"cell": [
+118,
+1026
+],
+"box": [
+5.9,
+51.3,
+5.95,
+51.35
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.9%2C51.3%2C5.95%2C51.35",
+"boxes_asked": [
+[
+5.9,
+51.3,
+5.95,
+51.35
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:31:47+00:00",
+"rows": 1141,
+"holes": [],
+"file": "118_1026.ndjson.gz",
+"bytes": 30738,
+"sha256": "f483984fe33f7c10cefd766b50472bc20adf477bcc2a10ec19d73c641cbbe701",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 1141
+},
+{
+"cell": [
+119,
+1026
+],
+"box": [
+5.95,
+51.3,
+6.0,
+51.35
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.95%2C51.3%2C6.0%2C51.35",
+"boxes_asked": [
+[
+5.95,
+51.3,
+6.0,
+51.35
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:38:27+00:00",
+"rows": 7854,
+"holes": [],
+"file": "119_1026.ndjson.gz",
+"bytes": 200850,
+"sha256": "05cb17c890be9d6b8f1f2ba0ae31475b2355846aface2f38738e0e5651ec527b",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 7854
+},
+{
+"cell": [
+120,
+1026
+],
+"box": [
+6.0,
+51.3,
+6.05,
+51.35
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.0%2C51.3%2C6.05%2C51.35",
+"boxes_asked": [
+[
+6.0,
+51.3,
+6.05,
+51.35
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:31:47+00:00",
+"rows": 1236,
+"holes": [],
+"file": "120_1026.ndjson.gz",
+"bytes": 32751,
+"sha256": "f7335e293bfc79e6d3ca0e594d62d1b47c9147aee28f61ae2d2cadbd9d1f7692",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 1236
+},
+{
+"cell": [
+121,
+1026
+],
+"box": [
+6.05,
+51.3,
+6.1,
+51.35
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.05%2C51.3%2C6.1%2C51.35",
+"boxes_asked": [
+[
+6.05,
+51.3,
+6.1,
+51.35
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:33:58+00:00",
+"rows": 3373,
+"holes": [],
+"file": "121_1026.ndjson.gz",
+"bytes": 88336,
+"sha256": "0fb3908e9793adf6f1aeb8ca46bcf0ce7a762ddc3fbd4d5ade36378c6ae5630a",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 3373
+},
+{
+"cell": [
+122,
+1026
+],
+"box": [
+6.1,
+51.3,
+6.15,
+51.35
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.1%2C51.3%2C6.15%2C51.35",
+"boxes_asked": [
+[
+6.1,
+51.3,
+6.15,
+51.35
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:18:29+00:00",
+"rows": 11983,
+"holes": [],
+"file": "122_1026.ndjson.gz",
+"bytes": 352363,
+"sha256": "b0007f1c68d2ee3a56cc9f101b38f619837296d4bfac124abcaa6d3e76cfc65f",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 11983
+},
+{
+"cell": [
+123,
+1026
+],
+"box": [
+6.15,
+51.3,
+6.2,
+51.35
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.15%2C51.3%2C6.2%2C51.35",
+"boxes_asked": [
+[
+6.15,
+51.3,
+6.2,
+51.35
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:18:52+00:00",
+"rows": 2819,
+"holes": [],
+"file": "123_1026.ndjson.gz",
+"bytes": 79208,
+"sha256": "7ca5809fe1fb3233d998d780b1d86d380a1efd3133b1d167ab83a475a1f06967",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 2819
+},
+{
+"cell": [
+124,
+1026
+],
+"box": [
+6.2,
+51.3,
+6.25,
+51.35
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.2%2C51.3%2C6.25%2C51.35",
+"boxes_asked": [
+[
+6.2,
+51.3,
+6.25,
+51.35
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:17:03+00:00",
+"rows": 7,
+"holes": [],
+"file": "124_1026.ndjson.gz",
+"bytes": 432,
+"sha256": "ac37ce6a102629fc5a0495c5ac9f9404f396ddb9c480372312574b0e2d95e228",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 7
+},
+{
+"cell": [
+111,
+1027
+],
+"box": [
+5.55,
+51.35,
+5.6,
+51.4
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.55%2C51.35%2C5.6%2C51.4",
+"boxes_asked": [
+[
+5.55,
+51.35,
+5.6,
+51.4
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:43:14+00:00",
+"rows": 6664,
+"holes": [],
+"file": "111_1027.ndjson.gz",
+"bytes": 175569,
+"sha256": "c4c6271151589043b179766cff32b55230bdbf1e121ec833708f4e3448c6fe49",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+112,
+1027
+],
+"box": [
+5.6,
+51.35,
+5.65,
+51.4
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.6%2C51.35%2C5.65%2C51.4",
+"boxes_asked": [
+[
+5.6,
+51.35,
+5.65,
+51.4
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:37:33+00:00",
+"rows": 679,
+"holes": [],
+"file": "112_1027.ndjson.gz",
+"bytes": 18266,
+"sha256": "b053c65d94a8cba198045032f506d76dd04f441ebb381ac0e87703f44ecf6342",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+113,
+1027
+],
+"box": [
+5.65,
+51.35,
+5.7,
+51.4
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.65%2C51.35%2C5.7%2C51.4",
+"boxes_asked": [
+[
+5.65,
+51.35,
+5.7,
+51.4
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:37:34+00:00",
+"rows": 1109,
+"holes": [],
+"file": "113_1027.ndjson.gz",
+"bytes": 30193,
+"sha256": "07c32289fc8d618787a56ee53296321fbc43ae20f7d82826742f6030aee1176f",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+114,
+1027
+],
+"box": [
+5.7,
+51.35,
+5.75,
+51.4
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.7%2C51.35%2C5.75%2C51.4",
+"boxes_asked": [
+[
+5.7,
+51.35,
+5.75,
+51.4
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:38:03+00:00",
+"rows": 8670,
+"holes": [],
+"file": "114_1027.ndjson.gz",
+"bytes": 227029,
+"sha256": "4fbd596467e51c61407b428549a5ab34542f3e33ea51409de34a355d815f6a06",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+115,
+1027
+],
+"box": [
+5.75,
+51.35,
+5.8,
+51.4
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.75%2C51.35%2C5.8%2C51.4",
+"boxes_asked": [
+[
+5.75,
+51.35,
+5.8,
+51.4
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:38:12+00:00",
+"rows": 1707,
+"holes": [],
+"file": "115_1027.ndjson.gz",
+"bytes": 46003,
+"sha256": "6aad7e5d46845dad371a1e0f4964e8429369d5dd66823907a222c9a51654a268",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+116,
+1027
+],
+"box": [
+5.8,
+51.35,
+5.85,
+51.4
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.8%2C51.35%2C5.85%2C51.4",
+"boxes_asked": [
+[
+5.8,
+51.35,
+5.85,
+51.4
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:38:05+00:00",
+"rows": 181,
+"holes": [],
+"file": "116_1027.ndjson.gz",
+"bytes": 5437,
+"sha256": "65bd750ee5ca936474a6c58b2977f049286c51a0dd8b9f65851977cda036ea86",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+117,
+1027
+],
+"box": [
+5.85,
+51.35,
+5.9,
+51.4
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.85%2C51.35%2C5.9%2C51.4",
+"boxes_asked": [
+[
+5.85,
+51.35,
+5.9,
+51.4
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:38:36+00:00",
+"rows": 1421,
+"holes": [],
+"file": "117_1027.ndjson.gz",
+"bytes": 40137,
+"sha256": "0c2d2b1c1d20b8a5de523bf592e830e1d179a0a0d2e57c76fc3820cc6a23395d",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 439
+},
+{
+"cell": [
+118,
+1027
+],
+"box": [
+5.9,
+51.35,
+5.95,
+51.4
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.9%2C51.35%2C5.95%2C51.4",
+"boxes_asked": [
+[
+5.9,
+51.35,
+5.95,
+51.4
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:38:34+00:00",
+"rows": 1174,
+"holes": [],
+"file": "118_1027.ndjson.gz",
+"bytes": 31981,
+"sha256": "7dbaeacecfe05dba4218c672f4c8d8a68c02d9c9dfd5ed1fa7b4e518a733983c",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 743
+},
+{
+"cell": [
+119,
+1027
+],
+"box": [
+5.95,
+51.35,
+6.0,
+51.4
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.95%2C51.35%2C6.0%2C51.4",
+"boxes_asked": [
+[
+5.95,
+51.35,
+6.0,
+51.4
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:38:36+00:00",
+"rows": 1152,
+"holes": [],
+"file": "119_1027.ndjson.gz",
+"bytes": 30218,
+"sha256": "288e7f81e3c0b5faddf1f497d2a08c4112daaf1ce401bc7bfc3fcb5306b8b289",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 1152
+},
+{
+"cell": [
+120,
+1027
+],
+"box": [
+6.0,
+51.35,
+6.05,
+51.4
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.0%2C51.35%2C6.05%2C51.4",
+"boxes_asked": [
+[
+6.0,
+51.35,
+6.05,
+51.4
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:39:22+00:00",
+"rows": 2213,
+"holes": [],
+"file": "120_1027.ndjson.gz",
+"bytes": 58040,
+"sha256": "a6e963a0e8acf644f14dba2d86cdcc32a1ff379e450cceff8f3bc78d064b666f",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 2213
+},
+{
+"cell": [
+121,
+1027
+],
+"box": [
+6.05,
+51.35,
+6.1,
+51.4
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.05%2C51.35%2C6.1%2C51.4",
+"boxes_asked": [
+[
+6.05,
+51.35,
+6.1,
+51.4
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:38:58+00:00",
+"rows": 2354,
+"holes": [],
+"file": "121_1027.ndjson.gz",
+"bytes": 62349,
+"sha256": "19f32740552494e6bba38833ed7fc434cfda268622cbbf6e903354eae96e6b25",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 2354
+},
+{
+"cell": [
+122,
+1027
+],
+"box": [
+6.1,
+51.35,
+6.15,
+51.4
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.1%2C51.35%2C6.15%2C51.4",
+"boxes_asked": [
+[
+6.1,
+51.35,
+6.15,
+51.4
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:18:31+00:00",
+"rows": 13285,
+"holes": [],
+"file": "122_1027.ndjson.gz",
+"bytes": 393772,
+"sha256": "db1179b44c15f93b59aa15fdf57fc6fb5ab3b90de679e9fb6cf6a553528dea1e",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 13285
+},
+{
+"cell": [
+123,
+1027
+],
+"box": [
+6.15,
+51.35,
+6.2,
+51.4
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.15%2C51.35%2C6.2%2C51.4",
+"boxes_asked": [
+[
+6.15,
+51.35,
+6.2,
+51.4
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:21:15+00:00",
+"rows": 29069,
+"holes": [],
+"file": "123_1027.ndjson.gz",
+"bytes": 887083,
+"sha256": "049a8b109ff31280eb5a2bd4cd1d997d7811ebc9d421c6233c56c4cb64443522",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 29069
+},
+{
+"cell": [
+124,
+1027
+],
+"box": [
+6.2,
+51.35,
+6.25,
+51.4
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.2%2C51.35%2C6.25%2C51.4",
+"boxes_asked": [
+[
+6.2,
+51.35,
+6.25,
+51.4
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:18:54+00:00",
+"rows": 661,
+"holes": [],
+"file": "124_1027.ndjson.gz",
+"bytes": 19086,
+"sha256": "e174da9968d9ce1a9bf31845b96d999a9370aa091f1f777b320c35013c0d15ae",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 661
+},
+{
+"cell": [
+111,
+1028
+],
+"box": [
+5.55,
+51.4,
+5.6,
+51.45
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.55%2C51.4%2C5.6%2C51.45",
+"boxes_asked": [
+[
+5.55,
+51.4,
+5.6,
+51.45
+]
+],
+"served_at": null,
+"written": "2026-11-25T20:45:53+00:00",
+"rows": 13198,
+"holes": [],
+"file": "111_1028.ndjson.gz",
+"bytes": 354253,
+"sha256": "67af823c3128ea3c250dee263da03e2b77e266c1f8dafea55be167c0c56fddea",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+112,
+1028
+],
+"box": [
+5.6,
+51.4,
+5.65,
+51.45
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.6%2C51.4%2C5.65%2C51.45",
+"boxes_asked": [
+[
+5.6,
+51.4,
+5.65,
+51.45
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:10:28+00:00",
+"rows": 5279,
+"holes": [],
+"file": "112_1028.ndjson.gz",
+"bytes": 148345,
+"sha256": "f377f87989f764d8d4237205c8894ba0eb0bf29b23810a2eb47cc984f9ff396e",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+113,
+1028
+],
+"box": [
+5.65,
+51.4,
+5.7,
+51.45
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.65%2C51.4%2C5.7%2C51.45",
+"boxes_asked": [
+[
+5.65,
+51.4,
+5.7,
+51.45
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:08:32+00:00",
+"rows": 1179,
+"holes": [],
+"file": "113_1028.ndjson.gz",
+"bytes": 31775,
+"sha256": "44bb91f74135110093fa3f9a98c8df9c87a9e3f556ab261850d7db96f0fde724",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+114,
+1028
+],
+"box": [
+5.7,
+51.4,
+5.75,
+51.45
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.7%2C51.4%2C5.75%2C51.45",
+"boxes_asked": [
+[
+5.7,
+51.4,
+5.75,
+51.45
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:12:15+00:00",
+"rows": 3855,
+"holes": [],
+"file": "114_1028.ndjson.gz",
+"bytes": 101942,
+"sha256": "fcc6010c87f735f5a8513cc6a9e89cb21dcdffa68266b86d920967e59eaabc31",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+115,
+1028
+],
+"box": [
+5.75,
+51.4,
+5.8,
+51.45
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.75%2C51.4%2C5.8%2C51.45",
+"boxes_asked": [
+[
+5.75,
+51.4,
+5.8,
+51.45
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:14:57+00:00",
+"rows": 4848,
+"holes": [],
+"file": "115_1028.ndjson.gz",
+"bytes": 128951,
+"sha256": "5830bbe51fd64d9bb120acca7f3ebb6f797189f209005ef9f376213fbba60756",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+116,
+1028
+],
+"box": [
+5.8,
+51.4,
+5.85,
+51.45
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.8%2C51.4%2C5.85%2C51.45",
+"boxes_asked": [
+[
+5.8,
+51.4,
+5.85,
+51.45
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:09:58+00:00",
+"rows": 1976,
+"holes": [],
+"file": "116_1028.ndjson.gz",
+"bytes": 57374,
+"sha256": "930c23cf2b8a332837292522b2faa5fc33046554393ce80e2abe643d5626566c",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+117,
+1028
+],
+"box": [
+5.85,
+51.4,
+5.9,
+51.45
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.85%2C51.4%2C5.9%2C51.45",
+"boxes_asked": [
+[
+5.85,
+51.4,
+5.9,
+51.45
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:08:38+00:00",
+"rows": 296,
+"holes": [],
+"file": "117_1028.ndjson.gz",
+"bytes": 8325,
+"sha256": "4c0b1b562d1d11edf7439a3c1327e694b84b7ea6bf74ae9e70980e6e9b8c1adb",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 252
+},
+{
+"cell": [
+118,
+1028
+],
+"box": [
+5.9,
+51.4,
+5.95,
+51.45
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.9%2C51.4%2C5.95%2C51.45",
+"boxes_asked": [
+[
+5.9,
+51.4,
+5.95,
+51.45
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:08:38+00:00",
+"rows": 144,
+"holes": [],
+"file": "118_1028.ndjson.gz",
+"bytes": 4347,
+"sha256": "a5e2942de785b1db875bb99051a251becda7ade3ebc2847fb83ff3e66972ad0d",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 104
+},
+{
+"cell": [
+119,
+1028
+],
+"box": [
+5.95,
+51.4,
+6.0,
+51.45
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.95%2C51.4%2C6.0%2C51.45",
+"boxes_asked": [
+[
+5.95,
+51.4,
+6.0,
+51.45
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:10:13+00:00",
+"rows": 1824,
+"holes": [],
+"file": "119_1028.ndjson.gz",
+"bytes": 47863,
+"sha256": "226d77cd57d5777084e9b4c167d12d926e1cdc088affd2770a7f68a36ec05717",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 1824
+},
+{
+"cell": [
+120,
+1028
+],
+"box": [
+6.0,
+51.4,
+6.05,
+51.45
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.0%2C51.4%2C6.05%2C51.45",
+"boxes_asked": [
+[
+6.0,
+51.4,
+6.05,
+51.45
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:17:35+00:00",
+"rows": 4881,
+"holes": [],
+"file": "120_1028.ndjson.gz",
+"bytes": 129047,
+"sha256": "5f38d1b3dde69c5ea4c67fdd91cb1c11bb7f823c1f62a82fd5c5f2b6fba29ba4",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 4881
+},
+{
+"cell": [
+121,
+1028
+],
+"box": [
+6.05,
+51.4,
+6.1,
+51.45
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.05%2C51.4%2C6.1%2C51.45",
+"boxes_asked": [
+[
+6.05,
+51.4,
+6.1,
+51.45
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:13:21+00:00",
+"rows": 2107,
+"holes": [],
+"file": "121_1028.ndjson.gz",
+"bytes": 54139,
+"sha256": "69812b9175417e3e071c64f2538f14e846dcc737d29006a0193f2ef8550700c2",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 2107
+},
+{
+"cell": [
+122,
+1028
+],
+"box": [
+6.1,
+51.4,
+6.15,
+51.45
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.1%2C51.4%2C6.15%2C51.45",
+"boxes_asked": [
+[
+6.1,
+51.4,
+6.15,
+51.45
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:19:44+00:00",
+"rows": 3338,
+"holes": [],
+"file": "122_1028.ndjson.gz",
+"bytes": 85273,
+"sha256": "b1caa661c3496fa9e5565b8e57f2ca5fb793ef9e7effc33d273990b5ec600591",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 3338
+},
+{
+"cell": [
+123,
+1028
+],
+"box": [
+6.15,
+51.4,
+6.2,
+51.45
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.15%2C51.4%2C6.2%2C51.45",
+"boxes_asked": [
+[
+6.15,
+51.4,
+6.2,
+51.45
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:20:35+00:00",
+"rows": 3281,
+"holes": [],
+"file": "123_1028.ndjson.gz",
+"bytes": 94609,
+"sha256": "b6d16f9a94915efac7b067cee5f6b17c95ac6434b4fe3e1899781ef0788aecd8",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 3281
+},
+{
+"cell": [
+124,
+1028
+],
+"box": [
+6.2,
+51.4,
+6.25,
+51.45
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.2%2C51.4%2C6.25%2C51.45",
+"boxes_asked": [
+[
+6.2,
+51.4,
+6.25,
+51.45
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:19:24+00:00",
+"rows": 28,
+"holes": [],
+"file": "124_1028.ndjson.gz",
+"bytes": 1066,
+"sha256": "5d4d81403375c5a53bc6139acffa92e265d56de84b54d58a6dffb6e572110347",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 28
+},
+{
+"cell": [
+111,
+1029
+],
+"box": [
+5.55,
+51.45,
+5.6,
+51.5
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.55%2C51.45%2C5.6%2C51.5",
+"boxes_asked": [
+[
+5.55,
+51.45,
+5.6,
+51.5
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:24:45+00:00",
+"rows": 7148,
+"holes": [],
+"file": "111_1029.ndjson.gz",
+"bytes": 186479,
+"sha256": "2913cf04a08330726cdc2e27eae4ee1d853dd42522c832c78792688f195e3673",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+112,
+1029
+],
+"box": [
+5.6,
+51.45,
+5.65,
+51.5
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.6%2C51.45%2C5.65%2C51.5",
+"boxes_asked": [
+[
+5.6,
+51.45,
+5.65,
+51.5
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:23:51+00:00",
+"rows": 18564,
+"holes": [],
+"file": "112_1029.ndjson.gz",
+"bytes": 501633,
+"sha256": "321fa187337ce09807554f8fbfed6ad20206a71b66fabd20bd05e90a1a6c9e46",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+113,
+1029
+],
+"box": [
+5.65,
+51.45,
+5.7,
+51.5
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.65%2C51.45%2C5.7%2C51.5",
+"boxes_asked": [
+[
+5.65,
+51.45,
+5.7,
+51.5
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:25:04+00:00",
+"rows": 29718,
+"holes": [],
+"file": "113_1029.ndjson.gz",
+"bytes": 785543,
+"sha256": "8980f3db6cc508a769c4c9d16cde5f449146cc23ea315951e42d90e481e95a8a",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+114,
+1029
+],
+"box": [
+5.7,
+51.45,
+5.75,
+51.5
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.7%2C51.45%2C5.75%2C51.5",
+"boxes_asked": [
+[
+5.7,
+51.45,
+5.75,
+51.5
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:28:58+00:00",
+"rows": 6901,
+"holes": [],
+"file": "114_1029.ndjson.gz",
+"bytes": 176940,
+"sha256": "13e365c1742d6e184a054abd33633dc8039c7be6f308d0f23b144af61dabe1c0",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+115,
+1029
+],
+"box": [
+5.75,
+51.45,
+5.8,
+51.5
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.75%2C51.45%2C5.8%2C51.5",
+"boxes_asked": [
+[
+5.75,
+51.45,
+5.8,
+51.5
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:38:04+00:00",
+"rows": 7622,
+"holes": [],
+"file": "115_1029.ndjson.gz",
+"bytes": 225218,
+"sha256": "2cc9bd2844b736e003347d8bf6337896e420a362eb6d8a2ec259e94a7a355985",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+116,
+1029
+],
+"box": [
+5.8,
+51.45,
+5.85,
+51.5
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.8%2C51.45%2C5.85%2C51.5",
+"boxes_asked": [
+[
+5.8,
+51.45,
+5.85,
+51.5
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:28:10+00:00",
+"rows": 5777,
+"holes": [],
+"file": "116_1029.ndjson.gz",
+"bytes": 179692,
+"sha256": "459348fba533e3b400ee707b710f64db8f0026a4cd6864fe2f46c4bae13a81b5",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+117,
+1029
+],
+"box": [
+5.85,
+51.45,
+5.9,
+51.5
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.85%2C51.45%2C5.9%2C51.5",
+"boxes_asked": [
+[
+5.85,
+51.45,
+5.9,
+51.5
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:25:06+00:00",
+"rows": 886,
+"holes": [],
+"file": "117_1029.ndjson.gz",
+"bytes": 23996,
+"sha256": "55722cae940ae576e399f3f8e4913bf02b4f940761228b4dfb3e3982f48f5488",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 818
+},
+{
+"cell": [
+118,
+1029
+],
+"box": [
+5.9,
+51.45,
+5.95,
+51.5
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.9%2C51.45%2C5.95%2C51.5",
+"boxes_asked": [
+[
+5.9,
+51.45,
+5.95,
+51.5
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:24:47+00:00",
+"rows": 512,
+"holes": [],
+"file": "118_1029.ndjson.gz",
+"bytes": 14226,
+"sha256": "2281e569cdd038509cb4d186f37fcdeae5ef43a3506555e07f128aeb304cc8ff",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 512
+},
+{
+"cell": [
+119,
+1029
+],
+"box": [
+5.95,
+51.45,
+6.0,
+51.5
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.95%2C51.45%2C6.0%2C51.5",
+"boxes_asked": [
+[
+5.95,
+51.45,
+6.0,
+51.5
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:24:51+00:00",
+"rows": 968,
+"holes": [],
+"file": "119_1029.ndjson.gz",
+"bytes": 25638,
+"sha256": "1da3df614a55f6beff2954ba283597a1878585ebcee0f7408c3cf23f2b096201",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 968
+},
+{
+"cell": [
+120,
+1029
+],
+"box": [
+6.0,
+51.45,
+6.05,
+51.5
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.0%2C51.45%2C6.05%2C51.5",
+"boxes_asked": [
+[
+6.0,
+51.45,
+6.05,
+51.5
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:26:27+00:00",
+"rows": 3697,
+"holes": [],
+"file": "120_1029.ndjson.gz",
+"bytes": 94624,
+"sha256": "5910a7b8bec79002517ced8b43d7f74238e576d3f2074907b6c623f901fbc130",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 3697
+},
+{
+"cell": [
+121,
+1029
+],
+"box": [
+6.05,
+51.45,
+6.1,
+51.5
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.05%2C51.45%2C6.1%2C51.5",
+"boxes_asked": [
+[
+6.05,
+51.45,
+6.1,
+51.5
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:27:10+00:00",
+"rows": 4810,
+"holes": [],
+"file": "121_1029.ndjson.gz",
+"bytes": 123621,
+"sha256": "96e61688d99f024ffee2e1834959efa1e2fa275333705cf5bd19933ee9fab0ea",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 4810
+},
+{
+"cell": [
+122,
+1029
+],
+"box": [
+6.1,
+51.45,
+6.15,
+51.5
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.1%2C51.45%2C6.15%2C51.5",
+"boxes_asked": [
+[
+6.1,
+51.45,
+6.15,
+51.5
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:19:32+00:00",
+"rows": 911,
+"holes": [],
+"file": "122_1029.ndjson.gz",
+"bytes": 25156,
+"sha256": "8e152100773103b1e914037ff4df99814b3bf0fe7af63de4b98f707a21609be4",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 911
+},
+{
+"cell": [
+123,
+1029
+],
+"box": [
+6.15,
+51.45,
+6.2,
+51.5
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.15%2C51.45%2C6.2%2C51.5",
+"boxes_asked": [
+[
+6.15,
+51.45,
+6.2,
+51.5
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:20:32+00:00",
+"rows": 3590,
+"holes": [],
+"file": "123_1029.ndjson.gz",
+"bytes": 96289,
+"sha256": "04ea0858c4f5ac3f7939d91afb53ad4820c7a8c5acfe2bcc917e705322bf3dba",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 3590
+},
+{
+"cell": [
+124,
+1029
+],
+"box": [
+6.2,
+51.45,
+6.25,
+51.5
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.2%2C51.45%2C6.25%2C51.5",
+"boxes_asked": [
+[
+6.2,
+51.45,
+6.25,
+51.5
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:19:44+00:00",
+"rows": 1043,
+"holes": [],
+"file": "124_1029.ndjson.gz",
+"bytes": 26565,
+"sha256": "7c889d0db10222f4617b38cabaee09941abebd52a986ec464ae66182aeb7323f",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 1043
+},
+{
+"cell": [
+111,
+1030
+],
+"box": [
+5.55,
+51.5,
+5.6,
+51.55
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.55%2C51.5%2C5.6%2C51.55",
+"boxes_asked": [
+[
+5.55,
+51.5,
+5.6,
+51.55
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:37:32+00:00",
+"rows": 2923,
+"holes": [],
+"file": "111_1030.ndjson.gz",
+"bytes": 79025,
+"sha256": "d3638b4db0ed6a715ab30d87466a69698d8165022a2caf2d5f140fcf9598be4f",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+112,
+1030
+],
+"box": [
+5.6,
+51.5,
+5.65,
+51.55
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.6%2C51.5%2C5.65%2C51.55",
+"boxes_asked": [
+[
+5.6,
+51.5,
+5.65,
+51.55
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:39:52+00:00",
+"rows": 8842,
+"holes": [],
+"file": "112_1030.ndjson.gz",
+"bytes": 239179,
+"sha256": "fa4d82b1715e6ab18fb74e5b84078604b315d89f54a1c660ab9f678909c44fbd",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+113,
+1030
+],
+"box": [
+5.65,
+51.5,
+5.7,
+51.55
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.65%2C51.5%2C5.7%2C51.55",
+"boxes_asked": [
+[
+5.65,
+51.5,
+5.7,
+51.55
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:38:11+00:00",
+"rows": 1336,
+"holes": [],
+"file": "113_1030.ndjson.gz",
+"bytes": 35548,
+"sha256": "4bf21945bfdb4d766102b160961b74c85b01104a674f26da4eb10e4a2ab71755",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+114,
+1030
+],
+"box": [
+5.7,
+51.5,
+5.75,
+51.55
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.7%2C51.5%2C5.75%2C51.55",
+"boxes_asked": [
+[
+5.7,
+51.5,
+5.75,
+51.55
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:38:11+00:00",
+"rows": 2837,
+"holes": [],
+"file": "114_1030.ndjson.gz",
+"bytes": 74012,
+"sha256": "e317310b8aaa025aeb3cdb3d1c61ddcbfba29e7941542c971ec5a1290857e0da",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+115,
+1030
+],
+"box": [
+5.75,
+51.5,
+5.8,
+51.55
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.75%2C51.5%2C5.8%2C51.55",
+"boxes_asked": [
+[
+5.75,
+51.5,
+5.8,
+51.55
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:38:10+00:00",
+"rows": 1253,
+"holes": [],
+"file": "115_1030.ndjson.gz",
+"bytes": 32603,
+"sha256": "99cfaa61d1b5a82183a3153295763941be1c2e3caf91a4d33aa4f98b749e1282",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+116,
+1030
+],
+"box": [
+5.8,
+51.5,
+5.85,
+51.55
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.8%2C51.5%2C5.85%2C51.55",
+"boxes_asked": [
+[
+5.8,
+51.5,
+5.85,
+51.55
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:38:11+00:00",
+"rows": 390,
+"holes": [],
+"file": "116_1030.ndjson.gz",
+"bytes": 10549,
+"sha256": "8dff40994f71ab8d0cbd2f97c8ec52d47dcd3b43c43c1715def6c3efcfc28156",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+117,
+1030
+],
+"box": [
+5.85,
+51.5,
+5.9,
+51.55
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.85%2C51.5%2C5.9%2C51.55",
+"boxes_asked": [
+[
+5.85,
+51.5,
+5.9,
+51.55
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:38:11+00:00",
+"rows": 165,
+"holes": [],
+"file": "117_1030.ndjson.gz",
+"bytes": 4829,
+"sha256": "3c67185e9905fa5e82cceb64fe9eeacf6712ed06eb1787a761f331875aaf50ac",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 164
+},
+{
+"cell": [
+118,
+1030
+],
+"box": [
+5.9,
+51.5,
+5.95,
+51.55
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.9%2C51.5%2C5.95%2C51.55",
+"boxes_asked": [
+[
+5.9,
+51.5,
+5.95,
+51.55
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:38:12+00:00",
+"rows": 827,
+"holes": [],
+"file": "118_1030.ndjson.gz",
+"bytes": 23286,
+"sha256": "a66613bd09d05776115b7aebc08989552730a8e1fa95cd3179fcf690c19753f7",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 827
+},
+{
+"cell": [
+119,
+1030
+],
+"box": [
+5.95,
+51.5,
+6.0,
+51.55
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.95%2C51.5%2C6.0%2C51.55",
+"boxes_asked": [
+[
+5.95,
+51.5,
+6.0,
+51.55
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:40:17+00:00",
+"rows": 17578,
+"holes": [],
+"file": "119_1030.ndjson.gz",
+"bytes": 464060,
+"sha256": "5ac479dcf1120eb2165dfaf24ce801c064396da69dc6516de9f4dbae6aa4a1ea",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 17578
+},
+{
+"cell": [
+120,
+1030
+],
+"box": [
+6.0,
+51.5,
+6.05,
+51.55
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.0%2C51.5%2C6.05%2C51.55",
+"boxes_asked": [
+[
+6.0,
+51.5,
+6.05,
+51.55
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:38:44+00:00",
+"rows": 2356,
+"holes": [],
+"file": "120_1030.ndjson.gz",
+"bytes": 62796,
+"sha256": "924109b9ae4805118421b3ff33f7631e9a368e83bdee4fc40ae202c9ebde6399",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 2356
+},
+{
+"cell": [
+121,
+1030
+],
+"box": [
+6.05,
+51.5,
+6.1,
+51.55
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.05%2C51.5%2C6.1%2C51.55",
+"boxes_asked": [
+[
+6.05,
+51.5,
+6.1,
+51.55
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:39:41+00:00",
+"rows": 2409,
+"holes": [],
+"file": "121_1030.ndjson.gz",
+"bytes": 64110,
+"sha256": "f797f1a83a53761d9887012d9aac6fc9ff9336ec0131a839b094c7a9e680bbb8",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 2409
+},
+{
+"cell": [
+122,
+1030
+],
+"box": [
+6.1,
+51.5,
+6.15,
+51.55
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.1%2C51.5%2C6.15%2C51.55",
+"boxes_asked": [
+[
+6.1,
+51.5,
+6.15,
+51.55
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:19:54+00:00",
+"rows": 1432,
+"holes": [],
+"file": "122_1030.ndjson.gz",
+"bytes": 38844,
+"sha256": "9a8d0a143c95f155ae570b648c45e6b43ea63cf994eca68a53cb8edc0ff1ebd8",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 1432
+},
+{
+"cell": [
+123,
+1030
+],
+"box": [
+6.15,
+51.5,
+6.2,
+51.55
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.15%2C51.5%2C6.2%2C51.55",
+"boxes_asked": [
+[
+6.15,
+51.5,
+6.2,
+51.55
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:19:49+00:00",
+"rows": 520,
+"holes": [],
+"file": "123_1030.ndjson.gz",
+"bytes": 13820,
+"sha256": "5ca4f15841a979260857b43bdc4d447d0b8726127fb55855a46407347fcd5332",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 520
+},
+{
+"cell": [
+124,
+1030
+],
+"box": [
+6.2,
+51.5,
+6.25,
+51.55
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.2%2C51.5%2C6.25%2C51.55",
+"boxes_asked": [
+[
+6.2,
+51.5,
+6.25,
+51.55
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:19:50+00:00",
+"rows": 21,
+"holes": [],
+"file": "124_1030.ndjson.gz",
+"bytes": 892,
+"sha256": "08aff5c4f977020c3bfc56348b8e45b9e1570d3415997da518bde9688ae1900d",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 21
+},
+{
+"cell": [
+111,
+1031
+],
+"box": [
+5.55,
+51.55,
+5.6,
+51.6
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.55%2C51.55%2C5.6%2C51.6",
+"boxes_asked": [
+[
+5.55,
+51.55,
+5.6,
+51.6
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:51:34+00:00",
+"rows": 939,
+"holes": [],
+"file": "111_1031.ndjson.gz",
+"bytes": 25371,
+"sha256": "62ece40d2facc1524f157156e80cd41c321aed174201de3e908fb236f4ace8ab",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+112,
+1031
+],
+"box": [
+5.6,
+51.55,
+5.65,
+51.6
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.6%2C51.55%2C5.65%2C51.6",
+"boxes_asked": [
+[
+5.6,
+51.55,
+5.65,
+51.6
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:52:40+00:00",
+"rows": 1626,
+"holes": [],
+"file": "112_1031.ndjson.gz",
+"bytes": 43082,
+"sha256": "9191190059e1919023ceb984e6d0e340d37a673abd458a9d3825aacf497091ca",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+113,
+1031
+],
+"box": [
+5.65,
+51.55,
+5.7,
+51.6
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.65%2C51.55%2C5.7%2C51.6",
+"boxes_asked": [
+[
+5.65,
+51.55,
+5.7,
+51.6
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:53:26+00:00",
+"rows": 8494,
+"holes": [],
+"file": "113_1031.ndjson.gz",
+"bytes": 220196,
+"sha256": "7bc6c7c2319d03db4fcde58836ed761185c739d39c0f575dbca15808f70552d7",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+114,
+1031
+],
+"box": [
+5.7,
+51.55,
+5.75,
+51.6
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.7%2C51.55%2C5.75%2C51.6",
+"boxes_asked": [
+[
+5.7,
+51.55,
+5.75,
+51.6
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:58:48+00:00",
+"rows": 3389,
+"holes": [],
+"file": "114_1031.ndjson.gz",
+"bytes": 89244,
+"sha256": "2d8d3970ded81041b6c1fc4e1cbf237067ec3088ebfe3cdd2965dbf0aae54f83",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+115,
+1031
+],
+"box": [
+5.75,
+51.55,
+5.8,
+51.6
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.75%2C51.55%2C5.8%2C51.6",
+"boxes_asked": [
+[
+5.75,
+51.55,
+5.8,
+51.6
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:52:41+00:00",
+"rows": 806,
+"holes": [],
+"file": "115_1031.ndjson.gz",
+"bytes": 21757,
+"sha256": "53f1b2d02bc26fd85b3d0fd2e18ab8e4866c456ea5bdde362fbe0631c9cce296",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+116,
+1031
+],
+"box": [
+5.8,
+51.55,
+5.85,
+51.6
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.8%2C51.55%2C5.85%2C51.6",
+"boxes_asked": [
+[
+5.8,
+51.55,
+5.85,
+51.6
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:52:45+00:00",
+"rows": 399,
+"holes": [],
+"file": "116_1031.ndjson.gz",
+"bytes": 10536,
+"sha256": "64db697808b0691cf615f83653e579193ed6e5d26febfa33ec15f8f39e31e0d3",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 6
+},
+{
+"cell": [
+117,
+1031
+],
+"box": [
+5.85,
+51.55,
+5.9,
+51.6
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.85%2C51.55%2C5.9%2C51.6",
+"boxes_asked": [
+[
+5.85,
+51.55,
+5.9,
+51.6
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:52:45+00:00",
+"rows": 463,
+"holes": [],
+"file": "117_1031.ndjson.gz",
+"bytes": 12954,
+"sha256": "e5d55fa68648ce4c1b875a2da41893e540d21fc7c8c76dd1417e3e76962f2f5e",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 33
+},
+{
+"cell": [
+118,
+1031
+],
+"box": [
+5.9,
+51.55,
+5.95,
+51.6
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.9%2C51.55%2C5.95%2C51.6",
+"boxes_asked": [
+[
+5.9,
+51.55,
+5.95,
+51.6
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:53:28+00:00",
+"rows": 1743,
+"holes": [],
+"file": "118_1031.ndjson.gz",
+"bytes": 45874,
+"sha256": "22f8b24c4035a5d627a3403d89c44bd1ef4a51820cae59e6967fd9debfe8d6fc",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 5
+},
+{
+"cell": [
+119,
+1031
+],
+"box": [
+5.95,
+51.55,
+6.0,
+51.6
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.95%2C51.55%2C6.0%2C51.6",
+"boxes_asked": [
+[
+5.95,
+51.55,
+6.0,
+51.6
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:53:58+00:00",
+"rows": 939,
+"holes": [],
+"file": "119_1031.ndjson.gz",
+"bytes": 25221,
+"sha256": "58266927e3e4b2f041655f06c0aeab4a3112aca5e6f805cb69f44e66cfc50d5e",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 48
+},
+{
+"cell": [
+120,
+1031
+],
+"box": [
+6.0,
+51.55,
+6.05,
+51.6
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.0%2C51.55%2C6.05%2C51.6",
+"boxes_asked": [
+[
+6.0,
+51.55,
+6.05,
+51.6
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:55:39+00:00",
+"rows": 2428,
+"holes": [],
+"file": "120_1031.ndjson.gz",
+"bytes": 64818,
+"sha256": "5899e505a369a17da209e0856db4ea64cddf95843a3b9feee1d79d015318c2df",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 433
+},
+{
+"cell": [
+121,
+1031
+],
+"box": [
+6.05,
+51.55,
+6.1,
+51.6
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.05%2C51.55%2C6.1%2C51.6",
+"boxes_asked": [
+[
+6.05,
+51.55,
+6.1,
+51.6
+]
+],
+"served_at": null,
+"written": "2026-11-26T11:53:30+00:00",
+"rows": 1629,
+"holes": [],
+"file": "121_1031.ndjson.gz",
+"bytes": 46564,
+"sha256": "be48bf82b0548d0b96da190ba5e305d1670aeeffdb807c48e7f1c22c2da1cd17",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 1629
+},
+{
+"cell": [
+122,
+1031
+],
+"box": [
+6.1,
+51.55,
+6.15,
+51.6
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.1%2C51.55%2C6.15%2C51.6",
+"boxes_asked": [
+[
+6.1,
+51.55,
+6.15,
+51.6
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:19:53+00:00",
+"rows": 94,
+"holes": [],
+"file": "122_1031.ndjson.gz",
+"bytes": 2992,
+"sha256": "26f8240af458877519027fbbce1206ce3d44b87ebe052f82ea6c66476fcaf8cd",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 94
+},
+{
+"cell": [
+123,
+1031
+],
+"box": [
+6.15,
+51.55,
+6.2,
+51.6
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.15%2C51.55%2C6.2%2C51.6",
+"boxes_asked": [
+[
+6.15,
+51.55,
+6.2,
+51.6
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:19:53+00:00",
+"rows": 19,
+"holes": [],
+"file": "123_1031.ndjson.gz",
+"bytes": 785,
+"sha256": "64181cb01fecb091038c611abbfb91716077cf047c5a4f6b7b1930bf9a00c724",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 19
+},
+{
+"cell": [
+124,
+1031
+],
+"box": [
+6.2,
+51.55,
+6.25,
+51.6
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.2%2C51.55%2C6.25%2C51.6",
+"boxes_asked": [
+[
+6.2,
+51.55,
+6.25,
+51.6
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:19:54+00:00",
+"rows": 0,
+"holes": [],
+"file": "124_1031.ndjson.gz",
+"bytes": 49,
+"sha256": "c181adba8585298dfa6f7a8c1ee118c8914536a718e0d1b7b261b8b4d642e0c4",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+111,
+1032
+],
+"box": [
+5.55,
+51.6,
+5.6,
+51.65
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.55%2C51.6%2C5.6%2C51.65",
+"boxes_asked": [
+[
+5.55,
+51.6,
+5.6,
+51.65
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:03:34+00:00",
+"rows": 9101,
+"holes": [],
+"file": "111_1032.ndjson.gz",
+"bytes": 233230,
+"sha256": "099ff1625e62496444f014d55f0bb492e78a686b13bf6c2018a5cc1a5753665b",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+112,
+1032
+],
+"box": [
+5.6,
+51.6,
+5.65,
+51.65
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.6%2C51.6%2C5.65%2C51.65",
+"boxes_asked": [
+[
+5.6,
+51.6,
+5.65,
+51.65
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:06:45+00:00",
+"rows": 4923,
+"holes": [],
+"file": "112_1032.ndjson.gz",
+"bytes": 131335,
+"sha256": "7d0eaf2de4cdc3d4d5d1b9fb6ef907556e9d14435b35ed70ef75fa043107b8b8",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+113,
+1032
+],
+"box": [
+5.65,
+51.6,
+5.7,
+51.65
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.65%2C51.6%2C5.7%2C51.65",
+"boxes_asked": [
+[
+5.65,
+51.6,
+5.7,
+51.65
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:03:53+00:00",
+"rows": 5335,
+"holes": [],
+"file": "113_1032.ndjson.gz",
+"bytes": 140158,
+"sha256": "cf51dfe121483046ab67ebb867d25fc5e16a197c86b19fff4fd5af8d3b47eb79",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+114,
+1032
+],
+"box": [
+5.7,
+51.6,
+5.75,
+51.65
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.7%2C51.6%2C5.75%2C51.65",
+"boxes_asked": [
+[
+5.7,
+51.6,
+5.75,
+51.65
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:03:41+00:00",
+"rows": 1726,
+"holes": [],
+"file": "114_1032.ndjson.gz",
+"bytes": 46608,
+"sha256": "e8393ca37a62a015f8219f7ca8f24baf04332db01c41062bdd171797e324563b",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+115,
+1032
+],
+"box": [
+5.75,
+51.6,
+5.8,
+51.65
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.75%2C51.6%2C5.8%2C51.65",
+"boxes_asked": [
+[
+5.75,
+51.6,
+5.8,
+51.65
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:03:34+00:00",
+"rows": 466,
+"holes": [],
+"file": "115_1032.ndjson.gz",
+"bytes": 12986,
+"sha256": "b3f11c956117d4a09c2991bb424db6910cdcdc365263bf41796757aea4cc325d",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+116,
+1032
+],
+"box": [
+5.8,
+51.6,
+5.85,
+51.65
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.8%2C51.6%2C5.85%2C51.65",
+"boxes_asked": [
+[
+5.8,
+51.6,
+5.85,
+51.65
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:03:34+00:00",
+"rows": 151,
+"holes": [],
+"file": "116_1032.ndjson.gz",
+"bytes": 4567,
+"sha256": "672da3c923cbca86ce85bfeecc77fbbe5846da6369f9bb859988bcfcf5382792",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+117,
+1032
+],
+"box": [
+5.85,
+51.6,
+5.9,
+51.65
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.85%2C51.6%2C5.9%2C51.65",
+"boxes_asked": [
+[
+5.85,
+51.6,
+5.9,
+51.65
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:05:55+00:00",
+"rows": 3449,
+"holes": [],
+"file": "117_1032.ndjson.gz",
+"bytes": 91767,
+"sha256": "d999d73567afc322a1eb99d041293b70cb2f4fc11baeb9f58b8d75b792c41f34",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+118,
+1032
+],
+"box": [
+5.9,
+51.6,
+5.95,
+51.65
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.9%2C51.6%2C5.95%2C51.65",
+"boxes_asked": [
+[
+5.9,
+51.6,
+5.95,
+51.65
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:05:18+00:00",
+"rows": 3109,
+"holes": [],
+"file": "118_1032.ndjson.gz",
+"bytes": 81776,
+"sha256": "31ccdebbe762d282f2e4563406c8ebc8816de0240f06cea4826af565dff07532",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+119,
+1032
+],
+"box": [
+5.95,
+51.6,
+6.0,
+51.65
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.95%2C51.6%2C6.0%2C51.65",
+"boxes_asked": [
+[
+5.95,
+51.6,
+6.0,
+51.65
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:06:35+00:00",
+"rows": 3412,
+"holes": [],
+"file": "119_1032.ndjson.gz",
+"bytes": 91878,
+"sha256": "a18b4283463215d3127fa77694df3f210a1a4ff1795bf741aec51c065e466808",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 11
+},
+{
+"cell": [
+120,
+1032
+],
+"box": [
+6.0,
+51.6,
+6.05,
+51.65
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.0%2C51.6%2C6.05%2C51.65",
+"boxes_asked": [
+[
+6.0,
+51.6,
+6.05,
+51.65
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:05:17+00:00",
+"rows": 1743,
+"holes": [],
+"file": "120_1032.ndjson.gz",
+"bytes": 49994,
+"sha256": "7f004d123c0de8c881a7eabd2a19eed5532c88378d3d15cc95e7278e6fcf6f13",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 1670
+},
+{
+"cell": [
+121,
+1032
+],
+"box": [
+6.05,
+51.6,
+6.1,
+51.65
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.05%2C51.6%2C6.1%2C51.65",
+"boxes_asked": [
+[
+6.05,
+51.6,
+6.1,
+51.65
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:05:49+00:00",
+"rows": 1789,
+"holes": [],
+"file": "121_1032.ndjson.gz",
+"bytes": 52878,
+"sha256": "650239a69673806f26a5e9d340eea41618933dc10f792f29743486fe37ba925e",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 1789
+},
+{
+"cell": [
+122,
+1032
+],
+"box": [
+6.1,
+51.6,
+6.15,
+51.65
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.1%2C51.6%2C6.15%2C51.65",
+"boxes_asked": [
+[
+6.1,
+51.6,
+6.15,
+51.65
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:19:55+00:00",
+"rows": 265,
+"holes": [],
+"file": "122_1032.ndjson.gz",
+"bytes": 7392,
+"sha256": "7efa99d20e790ae13113ee3b227220b2c90e06830323d28ccd66e82e69397c1e",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 265
+},
+{
+"cell": [
+123,
+1032
+],
+"box": [
+6.15,
+51.6,
+6.2,
+51.65
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.15%2C51.6%2C6.2%2C51.65",
+"boxes_asked": [
+[
+6.15,
+51.6,
+6.2,
+51.65
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:19:54+00:00",
+"rows": 0,
+"holes": [],
+"file": "123_1032.ndjson.gz",
+"bytes": 49,
+"sha256": "2ea567f47e99325f1ca24e44d2ad7d3071b7832562413a8b31133665aedca65a",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+124,
+1032
+],
+"box": [
+6.2,
+51.6,
+6.25,
+51.65
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.2%2C51.6%2C6.25%2C51.65",
+"boxes_asked": [
+[
+6.2,
+51.6,
+6.25,
+51.65
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:19:55+00:00",
+"rows": 0,
+"holes": [],
+"file": "124_1032.ndjson.gz",
+"bytes": 49,
+"sha256": "ef8d15772ee7a8d5b9e73b2e710004c105465434cfa1e162b142f0aa661b5b39",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+111,
+1033
+],
+"box": [
+5.55,
+51.65,
+5.6,
+51.7
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.55%2C51.65%2C5.6%2C51.7",
+"boxes_asked": [
+[
+5.55,
+51.65,
+5.6,
+51.7
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:09:08+00:00",
+"rows": 1858,
+"holes": [],
+"file": "111_1033.ndjson.gz",
+"bytes": 51209,
+"sha256": "31caa30b54c2704a1c3d498d63d8280d169c3a06dd823edb10c53e62ca982782",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+112,
+1033
+],
+"box": [
+5.6,
+51.65,
+5.65,
+51.7
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.6%2C51.65%2C5.65%2C51.7",
+"boxes_asked": [
+[
+5.6,
+51.65,
+5.65,
+51.7
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:10:24+00:00",
+"rows": 17697,
+"holes": [],
+"file": "112_1033.ndjson.gz",
+"bytes": 486841,
+"sha256": "c8fabad7df401aaf1c8461a5975a739d9e737d5cb39168379a474c9515677678",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+113,
+1033
+],
+"box": [
+5.65,
+51.65,
+5.7,
+51.7
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.65%2C51.65%2C5.7%2C51.7",
+"boxes_asked": [
+[
+5.65,
+51.65,
+5.7,
+51.7
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:10:17+00:00",
+"rows": 3326,
+"holes": [],
+"file": "113_1033.ndjson.gz",
+"bytes": 89461,
+"sha256": "aa593207ea3a75e6aef0f2817c09a303b79bd65d9291df74e115304223846555",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+114,
+1033
+],
+"box": [
+5.7,
+51.65,
+5.75,
+51.7
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.7%2C51.65%2C5.75%2C51.7",
+"boxes_asked": [
+[
+5.7,
+51.65,
+5.75,
+51.7
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:08:59+00:00",
+"rows": 532,
+"holes": [],
+"file": "114_1033.ndjson.gz",
+"bytes": 14971,
+"sha256": "331e6afab35a26bccd96589a1185a2510e0215ff79f75f44b27bd91977e2ffcd",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+115,
+1033
+],
+"box": [
+5.75,
+51.65,
+5.8,
+51.7
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.75%2C51.65%2C5.8%2C51.7",
+"boxes_asked": [
+[
+5.75,
+51.65,
+5.8,
+51.7
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:10:24+00:00",
+"rows": 4022,
+"holes": [],
+"file": "115_1033.ndjson.gz",
+"bytes": 108700,
+"sha256": "f6d11642e1c2a80002313ce545591bf7876ffd14169a0f1ed0c850b7f66b4a11",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+116,
+1033
+],
+"box": [
+5.8,
+51.65,
+5.85,
+51.7
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.8%2C51.65%2C5.85%2C51.7",
+"boxes_asked": [
+[
+5.8,
+51.65,
+5.85,
+51.7
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:09:56+00:00",
+"rows": 2281,
+"holes": [],
+"file": "116_1033.ndjson.gz",
+"bytes": 60807,
+"sha256": "eb09fea2feb6da71aac1a4c54cdfcdac3f58310b4b176ab7478aad83054eadec",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+117,
+1033
+],
+"box": [
+5.85,
+51.65,
+5.9,
+51.7
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.85%2C51.65%2C5.9%2C51.7",
+"boxes_asked": [
+[
+5.85,
+51.65,
+5.9,
+51.7
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:10:25+00:00",
+"rows": 2217,
+"holes": [],
+"file": "117_1033.ndjson.gz",
+"bytes": 58404,
+"sha256": "583c395e03770d9153aaab75bbf07ad4cabf66789aabb7dc918d8e748239d416",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+118,
+1033
+],
+"box": [
+5.9,
+51.65,
+5.95,
+51.7
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.9%2C51.65%2C5.95%2C51.7",
+"boxes_asked": [
+[
+5.9,
+51.65,
+5.95,
+51.7
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:12:07+00:00",
+"rows": 4565,
+"holes": [],
+"file": "118_1033.ndjson.gz",
+"bytes": 121191,
+"sha256": "58ea63f28adaca217d7b67ffe26f860a333464255ef7a7e6b04450ed971daf6d",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+119,
+1033
+],
+"box": [
+5.95,
+51.65,
+6.0,
+51.7
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.95%2C51.65%2C6.0%2C51.7",
+"boxes_asked": [
+[
+5.95,
+51.65,
+6.0,
+51.7
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:13:33+00:00",
+"rows": 6344,
+"holes": [],
+"file": "119_1033.ndjson.gz",
+"bytes": 164574,
+"sha256": "214e3dceb98d95c2714e7e683dd374141a387ef8617090a77ca7099f3dce3f83",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 6016
+},
+{
+"cell": [
+120,
+1033
+],
+"box": [
+6.0,
+51.65,
+6.05,
+51.7
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.0%2C51.65%2C6.05%2C51.7",
+"boxes_asked": [
+[
+6.0,
+51.65,
+6.05,
+51.7
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:10:41+00:00",
+"rows": 638,
+"holes": [],
+"file": "120_1033.ndjson.gz",
+"bytes": 16910,
+"sha256": "9f2b63afd67d6433d661a640e8d61865f560845ca5d97f5c11c3f0d5ad3fa1fb",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 638
+},
+{
+"cell": [
+121,
+1033
+],
+"box": [
+6.05,
+51.65,
+6.1,
+51.7
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.05%2C51.65%2C6.1%2C51.7",
+"boxes_asked": [
+[
+6.05,
+51.65,
+6.1,
+51.7
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:10:25+00:00",
+"rows": 211,
+"holes": [],
+"file": "121_1033.ndjson.gz",
+"bytes": 6226,
+"sha256": "1ea384669ca258cd70b80d7ae55361a3bf8275041a7e5f1da005c227054e74a9",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 211
+},
+{
+"cell": [
+122,
+1033
+],
+"box": [
+6.1,
+51.65,
+6.15,
+51.7
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.1%2C51.65%2C6.15%2C51.7",
+"boxes_asked": [
+[
+6.1,
+51.65,
+6.15,
+51.7
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:19:56+00:00",
+"rows": 388,
+"holes": [],
+"file": "122_1033.ndjson.gz",
+"bytes": 10731,
+"sha256": "621064699712e0456b355074d139e5ade77aa388bb42234d06451283439a1657",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 388
+},
+{
+"cell": [
+123,
+1033
+],
+"box": [
+6.15,
+51.65,
+6.2,
+51.7
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.15%2C51.65%2C6.2%2C51.7",
+"boxes_asked": [
+[
+6.15,
+51.65,
+6.2,
+51.7
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:19:55+00:00",
+"rows": 0,
+"holes": [],
+"file": "123_1033.ndjson.gz",
+"bytes": 49,
+"sha256": "04982d61d8e27aa2cff62c338cb58637e685bc6b734fd32f62de75bf5e510e95",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+124,
+1033
+],
+"box": [
+6.2,
+51.65,
+6.25,
+51.7
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.2%2C51.65%2C6.25%2C51.7",
+"boxes_asked": [
+[
+6.2,
+51.65,
+6.25,
+51.7
+]
+],
+"served_at": null,
+"written": "2026-11-26T12:19:55+00:00",
+"rows": 0,
+"holes": [],
+"file": "124_1033.ndjson.gz",
+"bytes": 49,
+"sha256": "07ac7e9dad2d3d7776da1236e63982544ec22d4557c6f1867d343b6822fb2f18",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+111,
+1034
+],
+"box": [
+5.55,
+51.7,
+5.6,
+51.75
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.55%2C51.7%2C5.6%2C51.75",
+"boxes_asked": [
+[
+5.55,
+51.7,
+5.6,
+51.75
+]
+],
+"served_at": null,
+"written": "2026-11-25T18:38:03+00:00",
+"rows": 2813,
+"holes": [],
+"file": "111_1034.ndjson.gz",
+"bytes": 76406,
+"sha256": "12b5cc8d1be139fae0a2904ab54654f5b7860bdef0c66d11cc2115e3bcdc94a8",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+112,
+1034
+],
+"box": [
+5.6,
+51.7,
+5.65,
+51.75
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.6%2C51.7%2C5.65%2C51.75",
+"boxes_asked": [
+[
+5.6,
+51.7,
+5.65,
+51.75
+]
+],
+"served_at": null,
+"written": "2026-11-25T18:40:33+00:00",
+"rows": 3749,
+"holes": [],
+"file": "112_1034.ndjson.gz",
+"bytes": 100293,
+"sha256": "bca5cbe468f34a522cd9d451dd354e695ccf1dcb8ab866bfec837f8c790b852f",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+113,
+1034
+],
+"box": [
+5.65,
+51.7,
+5.7,
+51.75
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.65%2C51.7%2C5.7%2C51.75",
+"boxes_asked": [
+[
+5.65,
+51.7,
+5.7,
+51.75
+]
+],
+"served_at": null,
+"written": "2026-11-26T07:19:38+00:00",
+"rows": 1934,
+"holes": [],
+"file": "113_1034.ndjson.gz",
+"bytes": 53007,
+"sha256": "1764457a8fe397b1c4bd3b7b8ba98bc42802d435da27905a7f07af6a1ce30dce",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+114,
+1034
+],
+"box": [
+5.7,
+51.7,
+5.75,
+51.75
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.7%2C51.7%2C5.75%2C51.75",
+"boxes_asked": [
+[
+5.7,
+51.7,
+5.75,
+51.75
+]
+],
+"served_at": null,
+"written": "2026-11-26T07:19:46+00:00",
+"rows": 2472,
+"holes": [],
+"file": "114_1034.ndjson.gz",
+"bytes": 66500,
+"sha256": "085f4cf896ab1b07370aaeb210b2cf5b834ed40ef65035d17d416bcf6e4f16fd",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+115,
+1034
+],
+"box": [
+5.75,
+51.7,
+5.8,
+51.75
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.75%2C51.7%2C5.8%2C51.75",
+"boxes_asked": [
+[
+5.75,
+51.7,
+5.8,
+51.75
+]
+],
+"served_at": null,
+"written": "2026-11-26T07:19:36+00:00",
+"rows": 1036,
+"holes": [],
+"file": "115_1034.ndjson.gz",
+"bytes": 28398,
+"sha256": "034eee6ee7542c974021689994d7588704ea285abbea6088102ce04af4585d11",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+116,
+1034
+],
+"box": [
+5.8,
+51.7,
+5.85,
+51.75
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.8%2C51.7%2C5.85%2C51.75",
+"boxes_asked": [
+[
+5.8,
+51.7,
+5.85,
+51.75
+]
+],
+"served_at": null,
+"written": "2026-11-26T07:19:47+00:00",
+"rows": 1314,
+"holes": [],
+"file": "116_1034.ndjson.gz",
+"bytes": 35721,
+"sha256": "8a84c9cca66b0de7e17cf677a67b90e69b51b7ae984553b5644aacf792eb8ac0",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+117,
+1034
+],
+"box": [
+5.85,
+51.7,
+5.9,
+51.75
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.85%2C51.7%2C5.9%2C51.75",
+"boxes_asked": [
+[
+5.85,
+51.7,
+5.9,
+51.75
+]
+],
+"served_at": null,
+"written": "2026-11-26T07:20:29+00:00",
+"rows": 12497,
+"holes": [],
+"file": "117_1034.ndjson.gz",
+"bytes": 331606,
+"sha256": "03f854a6f41c6fc7e51e38d38b930de43f8e66ae555a7e41d8f57222d9369e8b",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 554
+},
+{
+"cell": [
+118,
+1034
+],
+"box": [
+5.9,
+51.7,
+5.95,
+51.75
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.9%2C51.7%2C5.95%2C51.75",
+"boxes_asked": [
+[
+5.9,
+51.7,
+5.95,
+51.75
+]
+],
+"served_at": null,
+"written": "2026-11-26T07:20:32+00:00",
+"rows": 2452,
+"holes": [],
+"file": "118_1034.ndjson.gz",
+"bytes": 65630,
+"sha256": "cbd8909f51a310d2a7c61220cb7e2c69ecbdeb7ac60f435ac50d1ca066c32371",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 1786
+},
+{
+"cell": [
+119,
+1034
+],
+"box": [
+5.95,
+51.7,
+6.0,
+51.75
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.95%2C51.7%2C6.0%2C51.75",
+"boxes_asked": [
+[
+5.95,
+51.7,
+6.0,
+51.75
+]
+],
+"served_at": null,
+"written": "2026-11-26T07:20:01+00:00",
+"rows": 2306,
+"holes": [],
+"file": "119_1034.ndjson.gz",
+"bytes": 60576,
+"sha256": "2407069f8940488d7f840ef24119c04bbecc1a3635354714c5f8502f2ccb3c4e",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 2303
+},
+{
+"cell": [
+120,
+1034
+],
+"box": [
+6.0,
+51.7,
+6.05,
+51.75
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.0%2C51.7%2C6.05%2C51.75",
+"boxes_asked": [
+[
+6.0,
+51.7,
+6.05,
+51.75
+]
+],
+"served_at": null,
+"written": "2026-11-26T07:20:02+00:00",
+"rows": 456,
+"holes": [],
+"file": "120_1034.ndjson.gz",
+"bytes": 12355,
+"sha256": "e864cf68cf90a10e9582d93ef9cb04e7dcb5a1592a0f9467b31b167e2f04e177",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 456
+},
+{
+"cell": [
+121,
+1034
+],
+"box": [
+6.05,
+51.7,
+6.1,
+51.75
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.05%2C51.7%2C6.1%2C51.75",
+"boxes_asked": [
+[
+6.05,
+51.7,
+6.1,
+51.75
+]
+],
+"served_at": null,
+"written": "2026-11-26T07:20:02+00:00",
+"rows": 0,
+"holes": [],
+"file": "121_1034.ndjson.gz",
+"bytes": 49,
+"sha256": "a6cfdaacd419a0675727fb50fe36f7d63719ef6390027b0d31b03f0f686d62fc",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+122,
+1034
+],
+"box": [
+6.1,
+51.7,
+6.15,
+51.75
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.1%2C51.7%2C6.15%2C51.75",
+"boxes_asked": [
+[
+6.1,
+51.7,
+6.15,
+51.75
+]
+],
+"served_at": null,
+"written": "2026-11-26T07:20:02+00:00",
+"rows": 0,
+"holes": [],
+"file": "122_1034.ndjson.gz",
+"bytes": 49,
+"sha256": "b64f380f88fdd1d05dbee0093f4764fa46f0793b78b5b1fd2c6bda6c0a7fab6a",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+123,
+1034
+],
+"box": [
+6.15,
+51.7,
+6.2,
+51.75
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.15%2C51.7%2C6.2%2C51.75",
+"boxes_asked": [
+[
+6.15,
+51.7,
+6.2,
+51.75
+]
+],
+"served_at": null,
+"written": "2026-11-26T07:20:02+00:00",
+"rows": 0,
+"holes": [],
+"file": "123_1034.ndjson.gz",
+"bytes": 49,
+"sha256": "cc2fa044dd582cd4e4be6520155186641c4f6a29593f6b0e179d73d4659cc0c7",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+124,
+1034
+],
+"box": [
+6.2,
+51.7,
+6.25,
+51.75
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.2%2C51.7%2C6.25%2C51.75",
+"boxes_asked": [
+[
+6.2,
+51.7,
+6.25,
+51.75
+]
+],
+"served_at": null,
+"written": "2026-11-26T07:20:03+00:00",
+"rows": 0,
+"holes": [],
+"file": "124_1034.ndjson.gz",
+"bytes": 49,
+"sha256": "1869985dd494c6da23ef3b4ab20cdb1baabf449d1e7a72eeb3635ca5060c951d",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+111,
+1035
+],
+"box": [
+5.55,
+51.75,
+5.6,
+51.8
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.55%2C51.75%2C5.6%2C51.8",
+"boxes_asked": [
+[
+5.55,
+51.75,
+5.6,
+51.8
+]
+],
+"served_at": null,
+"written": "2026-11-26T07:23:48+00:00",
+"rows": 6316,
+"holes": [],
+"file": "111_1035.ndjson.gz",
+"bytes": 189387,
+"sha256": "95b39b65e83aed8e0cbeb7f6147d9713554d6f792fbb85102d3f09fd12d812de",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+112,
+1035
+],
+"box": [
+5.6,
+51.75,
+5.65,
+51.8
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.6%2C51.75%2C5.65%2C51.8",
+"boxes_asked": [
+[
+5.6,
+51.75,
+5.65,
+51.8
+]
+],
+"served_at": null,
+"written": "2026-11-26T07:22:08+00:00",
+"rows": 3200,
+"holes": [],
+"file": "112_1035.ndjson.gz",
+"bytes": 92954,
+"sha256": "3ef9bcd3d08a20a7ed175e003850d1435a66ac18477f365206118e0d716733c3",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+113,
+1035
+],
+"box": [
+5.65,
+51.75,
+5.7,
+51.8
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.65%2C51.75%2C5.7%2C51.8",
+"boxes_asked": [
+[
+5.65,
+51.75,
+5.7,
+51.8
+]
+],
+"served_at": null,
+"written": "2026-11-26T07:22:06+00:00",
+"rows": 1658,
+"holes": [],
+"file": "113_1035.ndjson.gz",
+"bytes": 48641,
+"sha256": "ae07ba0cbb683b556946f9203d75203b1523f44ae84bf0932b92eaea065987c0",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+114,
+1035
+],
+"box": [
+5.7,
+51.75,
+5.75,
+51.8
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.7%2C51.75%2C5.75%2C51.8",
+"boxes_asked": [
+[
+5.7,
+51.75,
+5.75,
+51.8
+]
+],
+"served_at": null,
+"written": "2026-11-26T07:24:06+00:00",
+"rows": 9236,
+"holes": [],
+"file": "114_1035.ndjson.gz",
+"bytes": 236633,
+"sha256": "3af2e59721cd00c8c0097a800e622b36862e0ce83316e76d39e2a2e9c281fc38",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+115,
+1035
+],
+"box": [
+5.75,
+51.75,
+5.8,
+51.8
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.75%2C51.75%2C5.8%2C51.8",
+"boxes_asked": [
+[
+5.75,
+51.75,
+5.8,
+51.8
+]
+],
+"served_at": null,
+"written": "2026-11-26T07:22:19+00:00",
+"rows": 2120,
+"holes": [],
+"file": "115_1035.ndjson.gz",
+"bytes": 55836,
+"sha256": "0c60466a40bcaf98daace848aca2a72f4d3f7ec3bd5ded1c8c0dac860714c5a8",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+116,
+1035
+],
+"box": [
+5.8,
+51.75,
+5.85,
+51.8
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.8%2C51.75%2C5.85%2C51.8",
+"boxes_asked": [
+[
+5.8,
+51.75,
+5.85,
+51.8
+]
+],
+"served_at": null,
+"written": "2026-11-26T07:22:43+00:00",
+"rows": 3495,
+"holes": [],
+"file": "116_1035.ndjson.gz",
+"bytes": 88895,
+"sha256": "1047e547e01be7a3d60d5ebd448c27ae413bf44890e7155535ed4a715bde2414",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+117,
+1035
+],
+"box": [
+5.85,
+51.75,
+5.9,
+51.8
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.85%2C51.75%2C5.9%2C51.8",
+"boxes_asked": [
+[
+5.85,
+51.75,
+5.9,
+51.8
+]
+],
+"served_at": null,
+"written": "2026-11-26T07:24:41+00:00",
+"rows": 8262,
+"holes": [],
+"file": "117_1035.ndjson.gz",
+"bytes": 217186,
+"sha256": "5180868efde1dcea37b439efb18501064fd18740b9f93813f5c6fe5c2a44bf0c",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 3307
+},
+{
+"cell": [
+118,
+1035
+],
+"box": [
+5.9,
+51.75,
+5.95,
+51.8
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.9%2C51.75%2C5.95%2C51.8",
+"boxes_asked": [
+[
+5.9,
+51.75,
+5.95,
+51.8
+]
+],
+"served_at": null,
+"written": "2026-11-26T07:23:46+00:00",
+"rows": 8631,
+"holes": [],
+"file": "118_1035.ndjson.gz",
+"bytes": 226121,
+"sha256": "63f35b03374d157cdcc59d8eb36c8bc86cb25c305d9fa89ccb89e653837420e8",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 142
+},
+{
+"cell": [
+119,
+1035
+],
+"box": [
+5.95,
+51.75,
+6.0,
+51.8
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=5.95%2C51.75%2C6.0%2C51.8",
+"boxes_asked": [
+[
+5.95,
+51.75,
+6.0,
+51.8
+]
+],
+"served_at": null,
+"written": "2026-11-26T07:23:02+00:00",
+"rows": 882,
+"holes": [],
+"file": "119_1035.ndjson.gz",
+"bytes": 23468,
+"sha256": "58d193b28615208ada8b0216c22491cc48b6f9bb8256b1825c784af539d949d8",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+120,
+1035
+],
+"box": [
+6.0,
+51.75,
+6.05,
+51.8
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.0%2C51.75%2C6.05%2C51.8",
+"boxes_asked": [
+[
+6.0,
+51.75,
+6.05,
+51.8
+]
+],
+"served_at": null,
+"written": "2026-11-26T07:23:02+00:00",
+"rows": 0,
+"holes": [],
+"file": "120_1035.ndjson.gz",
+"bytes": 49,
+"sha256": "04f0d19b3b388339cb12070502ca77cbd84f7a52266f936aae144815529df0e5",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+121,
+1035
+],
+"box": [
+6.05,
+51.75,
+6.1,
+51.8
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.05%2C51.75%2C6.1%2C51.8",
+"boxes_asked": [
+[
+6.05,
+51.75,
+6.1,
+51.8
+]
+],
+"served_at": null,
+"written": "2026-11-26T07:23:03+00:00",
+"rows": 0,
+"holes": [],
+"file": "121_1035.ndjson.gz",
+"bytes": 49,
+"sha256": "1c399d50d4a254c93c67f708877c8434f97547ea237294c8cc964dc38a0971d4",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+122,
+1035
+],
+"box": [
+6.1,
+51.75,
+6.15,
+51.8
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.1%2C51.75%2C6.15%2C51.8",
+"boxes_asked": [
+[
+6.1,
+51.75,
+6.15,
+51.8
+]
+],
+"served_at": null,
+"written": "2026-11-26T07:23:03+00:00",
+"rows": 0,
+"holes": [],
+"file": "122_1035.ndjson.gz",
+"bytes": 49,
+"sha256": "26a9643342de7ed35db225b2ce84214ea5782e333e352582a4398f6f7c6c990e",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+123,
+1035
+],
+"box": [
+6.15,
+51.75,
+6.2,
+51.8
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.15%2C51.75%2C6.2%2C51.8",
+"boxes_asked": [
+[
+6.15,
+51.75,
+6.2,
+51.8
+]
+],
+"served_at": null,
+"written": "2026-11-26T07:23:03+00:00",
+"rows": 0,
+"holes": [],
+"file": "123_1035.ndjson.gz",
+"bytes": 49,
+"sha256": "d946edd24336fe05f2be09d4536a2eb0eff83b5be89d2988610d1f61b71e4630",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+},
+{
+"cell": [
+124,
+1035
+],
+"box": [
+6.2,
+51.75,
+6.25,
+51.8
+],
+"request": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items?f=json&limit=1000&bbox=6.2%2C51.75%2C6.25%2C51.8",
+"boxes_asked": [
+[
+6.2,
+51.75,
+6.25,
+51.8
+]
+],
+"served_at": null,
+"written": "2026-11-26T07:23:03+00:00",
+"rows": 0,
+"holes": [],
+"file": "124_1035.ndjson.gz",
+"bytes": 49,
+"sha256": "96b1aee966ee6c7fd7aa1332bab596bad4d09ad35363ebe666519434520530fb",
+"saved_as": "one JSON line per address, the fields build reads; a cell split after HTTP 500s was asked by quarters, down to about 200 m",
+"kept": 0
+}
+]
+}

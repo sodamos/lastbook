@@ -1,0 +1,188 @@
+{
+ "region": "NL-ZE",
+ "province": "Zeeland",
+ "built": "2026-11-26T13:36:12",
+ "bbox": [
+  3.2979,
+  51.1902,
+  4.2874,
+  51.7915
+ ],
+ "sources": {
+  "fetched": "2026-11-26T11:07:44+00:00",
+  "files": {
+   "osm.gpkg.zip": {
+    "url": "https://download.geofabrik.de/europe/netherlands/zeeland-261124-free.gpkg.zip",
+    "name": "zeeland-261124-free.gpkg.zip",
+    "data_as_of": "2026-11-24T21:21:23Z",
+    "licence": "Open Database License 1.0 (ODbL)",
+    "attribution": "© OpenStreetMap contributors",
+    "bytes": 81164090,
+    "sha256": "b928dfaffd0f31a7cd73191165c53523babb771ddc882a34aca7d074dc357f27",
+    "cut": {
+     "by": "Geofabrik's own outline of the province (its extract)",
+     "extract": "zeeland-261124-free.gpkg.zip",
+     "outline": {
+      "url": "https://download.geofabrik.de/europe/netherlands/zeeland.poly",
+      "file": "source/osm.poly",
+      "bytes": 2743,
+      "sha256": "d2db7d25eb62957e3d391672a54c46a6c965ac94515231b5e53f18469ca6d743",
+      "last_modified": "Sat, 28 Nov 2026 02:24:06 GMT",
+      "fetched": "2026-11-28T16:53:09+00:00"
+     },
+     "places_labelled_by": "the official outlines, Kadaster BRK Bestuurlijke Gebieden provinciegebied (CC BY 4.0, served 2026-11-28T16:52:14Z)",
+     "outside_label": "outside the Dutch provinces",
+     "help_points": "kept as the extract has them: a help point across the border is still one"
+    }
+   },
+   "bag": {
+    "url": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items",
+    "collection": "adres",
+    "province": "Zeeland",
+    "box": [
+     3.2979,
+     51.1902,
+     4.2874,
+     51.7915
+    ],
+    "cells": 273,
+    "served_at": null,
+    "rows": 291893,
+    "holes": [],
+    "licence": "Public domain (PDOK: Public Domain Mark 1.0; BAG downloads: CC0 1.0)",
+    "attribution": "Kadaster, Basisregistratie Adressen en Gebouwen (BAG)",
+    "cut": {
+     "by": "the record's own province field, not the box",
+     "field": "provincie_afkorting",
+     "value": "ZE",
+     "compared": "without case",
+     "as_written": "Ze",
+     "or_field": "provincie_naam",
+     "or_value": "Zeeland",
+     "or_compared": "without case or accents",
+     "or_as_written": "Zeeland",
+     "box_used_for": "which BAG cells to ask for"
+    },
+    "cell_receipts": {
+     "file": "bag-cells.json",
+     "cells": 273,
+     "rows_in_cells": 355679,
+     "kept": 291893,
+     "served_at": null,
+     "cells_without_served_time": 273,
+     "bytes": 161550,
+     "sha256": "26a6c0681dabeccefc2859f7410b5b5cebb9b67b260e3141e9b1e025cdc642bd"
+    }
+   },
+   "boundary": {
+    "url": "https://api.pdok.nl/kadaster/brk-bestuurlijke-gebieden/ogc/v1/collections/provinciegebied/items",
+    "licence": "CC BY 4.0 (Kadaster, BRK Bestuurlijke Gebieden)",
+    "served_at": "2026-11-28T16:52:14Z",
+    "used_for": "the box of BAG cells to fetch, and which province an OpenStreetMap place is in",
+    "official_box": true,
+    "fetched": "2026-11-28T16:52:14+00:00",
+    "answer": {
+     "file": "NL-shared/boundaries-answer.json",
+     "request": "https://api.pdok.nl/kadaster/brk-bestuurlijke-gebieden/ogc/v1/collections/provinciegebied/items?f=json&limit=50",
+     "bytes": 5469895,
+     "sha256": "2646564af72061366c38978a8f2989ac42fb50b9553013b930a85089b735d095",
+     "features": 12
+    },
+    "outlines": {
+     "file": "NL-shared/outlines.json",
+     "bytes": 5467349,
+     "sha256": "914a42fd4fee52eb8793605776837b13b37b2b1b517f5273d274c1c4c595d1e8"
+    }
+   },
+   "aeds.json": {
+    "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+    "osm_as_of": "2026-11-28T16:44:38Z",
+    "fetched": "2026-11-28T16:46:34+00:00",
+    "licence": "Open Database License 1.0 (ODbL)",
+    "attribution": "© OpenStreetMap contributors",
+    "not_public_left_out": 1,
+    "query": "[out:json][timeout:180];area[\"ISO3166-2\"=\"NL-ZE\"][\"boundary\"=\"administrative\"]->.province;nwr[\"emergency\"=\"defibrillator\"](area.province);out center tags;",
+    "points": 109,
+    "file": "source/aeds.json",
+    "bytes": 5871,
+    "sha256": "25c61895159c98b146fe2f4c76394915934d700802cd1744b8655444594b87ae",
+    "answer": {
+     "file": "source/aeds-answer.json",
+     "bytes": 26454,
+     "sha256": "8d67fe1f5a456b5d4672343bef44254a5600f685a6c09abef006771a8d4e9385",
+     "elements": 110
+    }
+   },
+   "seh.xlsx": {
+    "url": "https://data.rivm.nl/meta/srv/api/records/afbdf4b9-00f0-4d4e-a67e-fd3bbc8c833c/attachments/Antwoorden%20vragenlijst%202026%20tbv%20data.rivm.nl.zip",
+    "title": "RIVM, Vragenlijst aanbod SEH's en Acute Verloskunde 2026",
+    "licence": "Public Domain Mark 1.0",
+    "file": "Antwoorden vragenlijst 2026 tbv data.rivm.nl.xlsx",
+    "fetched": "2026-11-26T19:18:46+00:00",
+    "locations": 79,
+    "archive": {
+     "file": "NL-shared/seh.zip",
+     "bytes": 106628,
+     "sha256": "f9a77dd58d85d59c5f80af18cc827a4518bece364b6ef7b526fe7fadf33ce433"
+    },
+    "xlsx": {
+     "file": "NL-shared/seh.xlsx",
+     "bytes": 112300,
+     "sha256": "20de0ebc46281038300c45e83f16dcf4ca8dabe7c9f19ff55def5f5a2bc641ee"
+    }
+   }
+  }
+ },
+ "counts": {
+  "ferry_terminals": 53,
+  "transport_layer": true,
+  "points_outside_dropped": 0,
+  "addresses": 291893,
+  "address_records_without_house_number_or_point": 0,
+  "addresses_without_postcode": 21836,
+  "addresses_with_malformed_postcode": 0,
+  "places": {
+   "place": 127,
+   "municipality": 13,
+   "postcode_area": 153,
+   "postcode": 14606,
+   "street": 9556,
+   "osm_point": 1839,
+   "osm_place": 413
+  },
+  "aeds": 109,
+  "seh": 2,
+  "osm_places_outside": {
+   "other_province": 1,
+   "outside_provinces": 31
+  },
+  "exclaves": {}
+ },
+ "outputs": {
+  "derived/geo/addresses/NL-ZE.sqlite": {
+   "bytes": 38076416,
+   "sha256": "9af4b78b830a84e654ac5f8b25d8b9aa2f9558a58e1ee3b5f4c8eb6042504d63"
+  },
+  "derived/geo/map.sqlite": {
+   "bytes": 32768,
+   "sha256": "2e1897d63e348a205b0a7b1aee29afe863b30a59d8b178c77ddd3ba71418c27c"
+  },
+  "derived/geo/national.sqlite": {
+   "bytes": 110080000,
+   "sha256": "5978e239d83b6099c5a6a7af8891d915dd0002b3e9d2a0481e763fe6cc27b42d"
+  },
+  "derived/geo/places.sqlite": {
+   "bytes": 2744320,
+   "sha256": "7a7a438e0c666c0fd9ac684d13972f669f81a41c10a71e669e2dde6c42443ccf"
+  },
+  "map-set.json": {
+   "bytes": 191,
+   "sha256": "d335a413afa014f3fc7b76a456806a81ad4e1e54c017840bb7a3c14140f02745"
+  },
+  "bag-cells.json": {
+   "bytes": 161550,
+   "sha256": "26a6c0681dabeccefc2859f7410b5b5cebb9b67b260e3141e9b1e025cdc642bd"
+  }
+ },
+ "note": "map-set.json lists the map files; the address index is a separate sidecar, as for US states."
+}

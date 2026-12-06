@@ -1,0 +1,228 @@
+{
+ "region": "NL-NB",
+ "province": "Noord-Brabant",
+ "built": "2026-11-26T13:37:18",
+ "bbox": [
+  4.1801,
+  51.2109,
+  6.0581,
+  51.8407
+ ],
+ "sources": {
+  "fetched": "2026-11-26T11:07:45+00:00",
+  "files": {
+   "osm.gpkg.zip": {
+    "url": "https://download.geofabrik.de/europe/netherlands/noord-brabant-latest-free.gpkg.zip",
+    "name": "noord-brabant-latest-free.gpkg.zip",
+    "data_as_of": "2026-11-24T21:21:23Z",
+    "licence": "Open Database License 1.0 (ODbL)",
+    "attribution": "© OpenStreetMap contributors",
+    "bytes": 356991247,
+    "sha256": "cd5d8dfaf9ca5955746dfbe2a765f8020b5131e82a10c5a217637e49f2ba17bb",
+    "cut": {
+     "by": "Geofabrik's own outline of the province (its extract)",
+     "extract": "noord-brabant-latest-free.gpkg.zip",
+     "outline": {
+      "url": "https://download.geofabrik.de/europe/netherlands/noord-brabant.poly",
+      "file": "source/osm.poly",
+      "bytes": 7300,
+      "sha256": "57606a04004c3054d6c386733a0461dbd4ef329517f69ef2ae04f7d6a8c7b362",
+      "last_modified": "Sat, 28 Nov 2026 02:24:06 GMT",
+      "fetched": "2026-11-28T16:53:11+00:00"
+     },
+     "places_labelled_by": "the official outlines, Kadaster BRK Bestuurlijke Gebieden provinciegebied (CC BY 4.0, served 2026-11-28T16:52:14Z)",
+     "outside_label": "outside the Dutch provinces",
+     "help_points": "kept as the extract has them: a help point across the border is still one"
+    }
+   },
+   "bag": {
+    "url": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/adres/items",
+    "collection": "adres",
+    "province": "Noord-Brabant",
+    "box": [
+     4.1801,
+     51.2109,
+     6.0581,
+     51.8407
+    ],
+    "cells": 507,
+    "served_at": "2026-11-26T12:10:40Z",
+    "rows": 1556918,
+    "holes": [],
+    "licence": "Public domain (PDOK: Public Domain Mark 1.0; BAG downloads: CC0 1.0)",
+    "attribution": "Kadaster, Basisregistratie Adressen en Gebouwen (BAG)",
+    "cut": {
+     "by": "the record's own province field, not the box",
+     "field": "provincie_afkorting",
+     "value": "NB",
+     "compared": "without case",
+     "as_written": "NB",
+     "or_field": "provincie_naam",
+     "or_value": "Noord-Brabant",
+     "or_compared": "without case or accents",
+     "or_as_written": "Noord-Brabant",
+     "box_used_for": "which BAG cells to ask for"
+    },
+    "cell_receipts": {
+     "file": "bag-cells.json",
+     "cells": 507,
+     "rows_in_cells": 2226990,
+     "kept": 1556918,
+     "served_at": null,
+     "cells_without_served_time": 507,
+     "bytes": 301620,
+     "sha256": "db4b504cae809ca5b11e39c961608b44a69fb6fdca15c992c0e5731f9e4e92f3"
+    }
+   },
+   "boundary": {
+    "url": "https://api.pdok.nl/kadaster/brk-bestuurlijke-gebieden/ogc/v1/collections/provinciegebied/items",
+    "licence": "CC BY 4.0 (Kadaster, BRK Bestuurlijke Gebieden)",
+    "served_at": "2026-11-28T16:52:14Z",
+    "used_for": "the box of BAG cells to fetch, and which province an OpenStreetMap place is in",
+    "official_box": true,
+    "fetched": "2026-11-28T16:52:14+00:00",
+    "answer": {
+     "file": "NL-shared/boundaries-answer.json",
+     "request": "https://api.pdok.nl/kadaster/brk-bestuurlijke-gebieden/ogc/v1/collections/provinciegebied/items?f=json&limit=50",
+     "bytes": 5469895,
+     "sha256": "2646564af72061366c38978a8f2989ac42fb50b9553013b930a85089b735d095",
+     "features": 12
+    },
+    "outlines": {
+     "file": "NL-shared/outlines.json",
+     "bytes": 5467349,
+     "sha256": "914a42fd4fee52eb8793605776837b13b37b2b1b517f5273d274c1c4c595d1e8"
+    }
+   },
+   "aeds.json": {
+    "url": "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+    "osm_as_of": "2026-11-28T16:49:48Z",
+    "fetched": "2026-11-28T16:51:43+00:00",
+    "licence": "Open Database License 1.0 (ODbL)",
+    "attribution": "© OpenStreetMap contributors",
+    "not_public_left_out": 11,
+    "query": "[out:json][timeout:180];area[\"ISO3166-2\"=\"NL-NB\"][\"boundary\"=\"administrative\"]->.province;nwr[\"emergency\"=\"defibrillator\"](area.province);out center tags;",
+    "points": 821,
+    "file": "source/aeds.json",
+    "bytes": 46108,
+    "sha256": "eeda9eb97b806a02d56f482c70824c314f106d32d3e679335462aaedf858d16c",
+    "answer": {
+     "file": "source/aeds-answer.json",
+     "bytes": 240734,
+     "sha256": "9ac9c6068551c4105935214cbcc41244aa9fdddd4b16ea24b8d8c635721d0d8c",
+     "elements": 832
+    }
+   },
+   "seh.xlsx": {
+    "url": "https://data.rivm.nl/meta/srv/api/records/afbdf4b9-00f0-4d4e-a67e-fd3bbc8c833c/attachments/Antwoorden%20vragenlijst%202026%20tbv%20data.rivm.nl.zip",
+    "title": "RIVM, Vragenlijst aanbod SEH's en Acute Verloskunde 2026",
+    "licence": "Public Domain Mark 1.0",
+    "file": "Antwoorden vragenlijst 2026 tbv data.rivm.nl.xlsx",
+    "fetched": "2026-11-26T19:18:46+00:00",
+    "locations": 79,
+    "archive": {
+     "file": "NL-shared/seh.zip",
+     "bytes": 106628,
+     "sha256": "f9a77dd58d85d59c5f80af18cc827a4518bece364b6ef7b526fe7fadf33ce433"
+    },
+    "xlsx": {
+     "file": "NL-shared/seh.xlsx",
+     "bytes": 112300,
+     "sha256": "20de0ebc46281038300c45e83f16dcf4ca8dabe7c9f19ff55def5f5a2bc641ee"
+    }
+   }
+  }
+ },
+ "counts": {
+  "ferry_terminals": 78,
+  "transport_layer": true,
+  "points_outside_dropped": 0,
+  "addresses": 1556918,
+  "address_records_without_house_number_or_point": 0,
+  "addresses_without_postcode": 77905,
+  "addresses_with_malformed_postcode": 0,
+  "places": {
+   "place": 279,
+   "municipality": 56,
+   "postcode_area": 520,
+   "postcode": 67702,
+   "street": 42315,
+   "osm_point": 6525,
+   "osm_place": 1352
+  },
+  "aeds": 821,
+  "seh": 11,
+  "osm_places_outside": {
+   "other_province": 32,
+   "outside_provinces": 23
+  },
+  "exclaves": {
+   "Baarle-Hertog": {
+    "country": "Belgium",
+    "box": [
+     4.88,
+     51.415,
+     4.99,
+     51.475
+    ],
+    "how": "ground in the box that no Dutch province outline holds; a map feature by the centre of its box",
+    "map_features": {
+     "bldg": 2070,
+     "land": 177,
+     "place": 3,
+     "road": 315,
+     "water": 17,
+     "waterway": 4,
+     "wet": 6
+    },
+    "aeds": 0,
+    "help_points": {
+     "bicycle_shop": 2,
+     "community_centre": 1,
+     "garden_centre": 1,
+     "park": 4,
+     "pharmacy": 1,
+     "post_office": 1,
+     "school": 2,
+     "shelter": 1,
+     "town_hall": 1,
+     "wastewater_plant": 1
+    },
+    "bag_addresses": 0,
+    "place_finder": {
+     "osm_labelled_outside": 12,
+     "osm_labelled_as_province": 0,
+     "osm_other": 0,
+     "bag": 0
+    }
+   }
+  }
+ },
+ "outputs": {
+  "derived/geo/addresses/NL-NB.sqlite": {
+   "bytes": 202326016,
+   "sha256": "291113b5044fb73add09e286736e88d78371796a405bbad61af8b3ca968e63e3"
+  },
+  "derived/geo/map.sqlite": {
+   "bytes": 32768,
+   "sha256": "145e743c65e30506d9b294552310c49c6404156cd192c4de40ca113e78e36b12"
+  },
+  "derived/geo/national.sqlite": {
+   "bytes": 510132224,
+   "sha256": "3ca440947c0d3049742df73b4c3fc0dcc1412351db988b7c53da7fd2221ba021"
+  },
+  "derived/geo/places.sqlite": {
+   "bytes": 13438976,
+   "sha256": "7678e21ec3866a8f5bc405626fa1c6e057e10456f44adf3b94738af319a37118"
+  },
+  "map-set.json": {
+   "bytes": 192,
+   "sha256": "c0a3d97c542db98d9aba4b68c9e7bf440fb321853ec856f58b8163d0343beb27"
+  },
+  "bag-cells.json": {
+   "bytes": 301620,
+   "sha256": "db4b504cae809ca5b11e39c961608b44a69fb6fdca15c992c0e5731f9e4e92f3"
+  }
+ },
+ "note": "map-set.json lists the map files; the address index is a separate sidecar, as for US states."
+}
