@@ -117,12 +117,12 @@ class PlaceFinderRoute(unittest.TestCase):
         import server
         with tempfile.TemporaryDirectory() as tmp:
             make_index(tmp)
-            with mock.patch.object(server, 'MAP_DIR', tmp), \
-                    mock.patch.object(server.address_search, 'find_addresses') as us:
+            with mock.patch.object(server, 'MAP_DIR', tmp), mock.patch.object(server, 'PLACEDB', Path(tmp) / 'none.sqlite'):
                 self.assertEqual(server.places('Dorpsstraat 12A')[0]['name'], 'Dorpsstraat 12A')
                 self.assertEqual(server.places('Dorpsstraat 12A')[0]['source'], 'Kadaster BAG')
-                server.places('12 Main St')
-                us.assert_not_called()
+                # A US-style query goes on to the US lookup, which leaves the Dutch index alone: nothing is found.
+                self.assertEqual(server.places('12 Main St'), [])
+                self.assertEqual(server.places('1 Burgemeester Voorbeeldlaan Voorbeeldum'), [])
 
     def test_no_such_house_goes_on_to_the_place_finder(self):
         import server

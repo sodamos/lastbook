@@ -114,6 +114,16 @@ def find_addresses(query, geo_directory, limit=8, near=None):
     return []
 
 
+def _reads_as_us(connection):
+    """An index this lookup can read. A region index that records its own normalization in meta (norm = nl-1, de-1,
+    pt-1) is written for another lookup and another way of writing addresses, so it is left to that lookup: read with
+    the US rules it would match by chance and show its houses as US addresses. The US indexes record no norm."""
+    try:
+        return not any(value for (value,) in connection.execute("SELECT value FROM meta WHERE key = 'norm'"))
+    except sqlite3.Error:
+        return True   # no meta table: the older US and legacy indexes
+
+
 def _lookup(number, words, state, postcode, plain, town, geo_directory, limit, near):
     if not words:
         return []
@@ -128,9 +138,13 @@ def _lookup(number, words, state, postcode, plain, town, geo_directory, limit, n
     try:
         for path in paths:
             try:
-                connections.append(sqlite3.connect(ro_uri(path), uri=True))
+                connection = sqlite3.connect(ro_uri(path), uri=True)
             except sqlite3.Error:
                 continue
+            if _reads_as_us(connection):
+                connections.append(connection)
+            else:
+                connection.close()
         for count in range(len(words), 0 if town else len(words) - 1, -1):
             street = ' '.join(words[:count])
             if all(word in set(WORDS.values()) for word in words[:count]):

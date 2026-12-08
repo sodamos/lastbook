@@ -1472,14 +1472,18 @@ def water_places(q, limit=10, near=None):
 
 
 def places(q, limit=20, near=None):
-    if address_nl.has_index(geo_dir()):
-        # A Dutch map: 'Dorpsstraat 12 Leeuwarden' or '8911 HG 12'. No such house: the place finder still finds the
-        # street, the place or the postcode.
+    dutch = address_nl.has_index(geo_dir())
+    if dutch:
+        # A Dutch index: 'Dorpsstraat 12 Leeuwarden' or '8911 HG 12'. No such house: the US lookup and then the place
+        # finder still get the query, so a US map installed beside it keeps its addresses, and the street, the place or
+        # the postcode is still found.
         found = address_nl.find(q, geo_dir(), limit=min(limit, 8), near=near)
         if found:
             return found
-    elif address_search.is_address_query(q):
-        return address_search.find_addresses(q, geo_dir(), limit=min(limit, 8), near=near)
+    if address_search.is_address_query(q):
+        found = address_search.find_addresses(q, geo_dir(), limit=min(limit, 8), near=near)
+        if found or not dutch:   # without a Dutch index, exactly as before: a US address query ends here
+            return found
     if not PLACEDB.exists():
         return []
     db = sqlite3.connect(ro_uri(PLACEDB), uri=True)
