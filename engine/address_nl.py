@@ -180,6 +180,11 @@ def _find(street_words, number, letter, addition, code, place_words, indexes, li
             db.close()
     if not rows:
         return []
+    if len(wanted) > 1:
+        # '12-I' as typed names the house 12-I; 12I is only the other way some write it. Where that street (in the same
+        # place and postcode) has the house as typed, its 12I is another house, so it is no answer to this query.
+        as_typed = {(row[2], row[3], row[4]) for row in rows if row[0].upper() == exact}
+        rows = [row for row in rows if row[0].upper() == exact or (row[2], row[3], row[4]) not in as_typed]
 
     def rank(row):
         km = 0

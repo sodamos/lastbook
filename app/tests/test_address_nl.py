@@ -1,6 +1,6 @@
 """Dutch addresses (engine/address_nl.py, indexes whose meta norm is nl-1): the Flevoland pilot asked for in #31.
 
-The Dutch rows are the seven invented Flevoland addresses of app/tests/fixtures/nl_fl_queries.json (their streets and
+The Dutch rows are the nine invented Flevoland addresses of app/tests/fixtures/nl_fl_queries.json (their streets and
 postcodes are not in the BAG); the US rows are invented here; the German rows are the DE-BE fixture. The checks are the
 ones in #31: a Dutch query gives one BAG result, every US and German answer is the same before and after the Dutch index
 is installed, and taking the index away again leaves the map's files as they were.
@@ -144,6 +144,19 @@ class FlevolandFixture(unittest.TestCase):
             with self.subTest(query=query):
                 self.assertEqual(self.found(query), [])
         self.assertEqual(self.found('1309 ZX 12 a Almere'), ['proef-12a'])   # a letter that is no addition: only 12A
+
+    def test_the_spelling_as_typed_wins_where_a_street_has_both_12I_and_12_I(self):
+        """Proefweg has 12I and 12-I, as 195 streets do in the BAG (48A and 48-A on one street and postcode): '12-I'
+        names 12-I only, '12I' and '12 i' 12I only. Where a street has just one of them (Proefstraat: 12-I, no 12I),
+        either spelling still finds it."""
+        for query, expected in (('Proefweg 12-I Almere', ['proefweg-12-i']), ('1309 ZW 12-I', ['proefweg-12-i']),
+                                ('1309 ZW 12-i Almere', ['proefweg-12-i']), ('Proefweg 12I Almere', ['proefweg-12i']),
+                                ('1309ZW12I', ['proefweg-12i']), ('Proefweg 12 i Almere', ['proefweg-12i']),
+                                ('1309 ZW 12 i Almere', ['proefweg-12i']), ('Proefweg 12 Almere', ['proefweg-12i', 'proefweg-12-i']),
+                                ('Proefstraat 12-I Almere', ['proef-12-i']), ('1309 ZX 12 i Almere', ['proef-12-i']),
+                                ('Proefweg 12-I Lelystad', [])):
+            with self.subTest(query=query):
+                self.assertEqual(self.found(query), expected)
 
     def test_each_hit_is_a_street_address_credited_to_the_index(self):
         for hit in find_addresses('Proefstraat 12', self.geo):
